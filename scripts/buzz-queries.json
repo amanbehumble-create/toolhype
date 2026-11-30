@@ -320,5 +320,13 @@
   "extraorbital": "(extraorbital OR url:extraorbital.dev) -is:retweet",
   "bifura": "(bifura OR url:bifura.ai) -is:retweet",
   "gigachat-4": "(\"GigaChat 4\" OR GigaChat4 OR \"GigaChat4-708B\" OR \"GigaChat4-37B\") -is:retweet",
-  "citedby": "(citedby OR url:citedby.eu) -is:retweet"
+  "citedby": "(citedby OR url:citedby.eu) -is:retweet",
+  "skillland": "(skillland OR url:skillland.io) -is:retweet",
+  "pushary": "(pushary OR url:pushary.com) -is:retweet",
+  "voice-cursor": "(\"voice cursor\" OR voicecursor OR url:voicecursor.ai) -is:retweet",
+  "overads": "(overads OR url:overads.io) -is:retweet",
+  "easi-run": "(\"easi.run\" OR url:easi.run OR \"easi run\") -is:retweet",
+  "valmera": "(valmera OR url:valmera.io) -is:retweet",
+  "voicefleet": "(voicefleet OR \"voice fleet\" OR url:voicefleet.ai) -is:retweet",
+  "proofforge": "(proofforge OR \"proof forge\" OR url:proofforge.live) -is:retweet"
 }

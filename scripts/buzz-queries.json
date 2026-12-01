@@ -328,5 +328,13 @@
   "easi-run": "(\"easi.run\" OR url:easi.run OR \"easi run\") -is:retweet",
   "valmera": "(valmera OR url:valmera.io) -is:retweet",
   "voicefleet": "(voicefleet OR \"voice fleet\" OR url:voicefleet.ai) -is:retweet",
-  "proofforge": "(proofforge OR \"proof forge\" OR url:proofforge.live) -is:retweet"
+  "proofforge": "(proofforge OR \"proof forge\" OR url:proofforge.live) -is:retweet",
+  "episode": "(url:useepisode.com OR useepisode OR @useepisode OR @episodeai) -is:retweet",
+  "superserve": "(url:superserve.ai OR \"superserve.ai\" OR (superserve (sandbox OR sandboxes OR microvm OR firecracker))) -is:retweet",
+  "aeosome": "(aeosome OR url:aeosome.com) -is:retweet",
+  "cadyam": "(cadyam OR url:cadyam.com OR \"cad yam\") -is:retweet",
+  "thunai-edge": "(\"thunai edge\" OR \"Thunai Edge\") -is:retweet",
+  "pic2svg": "(pic2svg OR url:pic2svg.com) -is:retweet",
+  "theoremos": "(theoremos OR \"TheoremOS\" OR \"theorem os\" OR url:theoremos.top) -is:retweet",
+  "the-engine": "(url:theengine.dev OR \"theengine.dev\" OR @theenginelabs OR @TheEngineHQ) -is:retweet"
 }

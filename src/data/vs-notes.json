@@ -169,14 +169,14 @@
     ]
   },
   "cursor-vs-github-copilot": {
-    "title": "Cursor vs GitHub Copilot (2026): pricing, agents & which to pick",
-    "description": "Cursor vs GitHub Copilot compared with checked Oct 2026 pricing: Cursor is sold on The X Subscription (Plus $8, Premium $30, Super $100, Ultra $200/mo). Copilot Pro is $10/mo, Pro+ $39/mo, Max $100/mo with GitHub AI Credits.",
-    "checked": "Oct 22, 2026 HKT",
-    "bottomLine": "Pick GitHub Copilot if you already live in GitHub issues/PRs and want the cheapest paid coding assistant (Pro $10/mo) with unlimited completions. Pick Cursor (The X Subscription Premium $30/mo or higher) if you want an agent-first IDE with cloud agents, Origin code hosting and Bugbot—know that third-party models on Cursor bill at API list price from prepaid credit, and Plus ($8) is Grok models only.",
+    "title": "Cursor (now Grok Build) vs GitHub Copilot (2026): pricing, agents & which to pick",
+    "description": "Cursor (now Grok Build) vs GitHub Copilot. Cursor's public pricing on 1 Dec 2026 is the Grok plans at grok.com/pricing, which cursor.com/pricing redirects to: Free, Plus $8, Premium $30, Super $100, Ultra $200/mo. Copilot Pro is $10/mo, Pro+ $39/mo, Max $100/mo with GitHub AI Credits (Copilot figures last checked Oct 22, 2026).",
+    "checked": "Dec 1, 2026 HKT (Cursor); Oct 22, 2026 HKT (Copilot)",
+    "bottomLine": "Pick GitHub Copilot if you already live in GitHub issues/PRs and want the cheapest paid coding assistant (Pro $10/mo, last checked Oct 22, 2026) with unlimited completions. Pick Cursor, which the maker now ships as the Grok Build desktop app, if you want that agent IDE on a Grok plan (Premium $30/mo or higher for cloud agents). Third-party models in Grok Build are billed separately. Plus is $8/month.",
     "rows": [
       [
         "Cheapest paid individual plan",
-        "Plus $8/mo (Grok models only in Cursor); Premium $30/mo is the recommended AI tier",
+        "Plus $8/mo (includes Grok Build); Premium $30/mo adds cloud agents",
         "Pro $10/mo"
       ],
       [
@@ -186,17 +186,17 @@
       ],
       [
         "Free tier",
-        "Free plan with limited agent/chat usage",
+        "Free plan with limited Grok Build agent requests",
         "Free: limited chat/agent usage and 2,000 completions/month"
       ],
       [
         "How usage is metered",
-        "Weekly shared pool for Cursor models (shared with Grok on The X Subscription); third-party models at API list price from prepaid credit on Premium+",
+        "Grok plans meter a shared usage pool; third-party models in Grok Build are billed separately. Checked 1 Dec 2026 on grok.com/pricing.",
         "GitHub AI Credits for agent/chat/CLI (1 credit = $0.01); completions unlimited on paid plans"
       ],
       [
         "Editor / surface",
-        "Cursor IDE (fork of VS Code) plus cloud agents",
+        "Grok Build desktop app (formerly the Cursor IDE) plus a terminal app and cloud agents",
         "VS Code, JetBrains, Neovim, Xcode, Eclipse, CLI, github.com, mobile, desktop app"
       ],
       [
@@ -206,19 +206,19 @@
       ],
       [
         "Company / bundle",
-        "Anysphere Cursor sold as part of The X Subscription (with Grok and X benefits)",
+        "30 Nov 2026: Cursor's desktop app is now Grok Build, billed on Grok plans (grok.com/pricing)",
         "GitHub (Microsoft)"
       ],
       [
         "Legacy note",
-        "Older Hobby/Pro/Pro+/Ultra Cursor plans still work for existing subscribers; new customers get The X Subscription",
+        "cursor.com/pricing now redirects to grok.com/pricing, which does not list a separate $20 Cursor Pro",
         "Plans use AI Credits; amounts and flex allotments can change—check github.com/features/copilot/plans"
       ]
     ],
     "faq": [
       [
         "Is Cursor still $20/month Pro?",
-        "New customers buy The X Subscription (Plus $8, Premium $30, Super $100, Ultra $200). Legacy Cursor Pro at $20/mo continues for existing subscribers until they switch. Prices checked Oct 22, 2026 from cursor.com/help/account-and-billing/pricing."
+        "On 1 Dec 2026, cursor.com/pricing redirected to grok.com/pricing. That page lists Free at $0, Plus at $8/month, Premium at $30/month, Super at $100/month and Ultra at $200/month, and does not list a separate $20 Cursor Pro. A 30 Nov 2026 post says the Cursor desktop app is now Grok Build."
       ],
       [
         "Does Copilot Pro include unlimited completions?",
@@ -226,17 +226,17 @@
       ],
       [
         "Which is cheaper to start?",
-        "GitHub Copilot Pro at $10/mo is the cheapest paid coding plan in this pair. Cursor Plus is $8 but only unlocks Grok models inside Cursor; for multi-model agent work Cursor recommends Premium at $30/mo."
+        "GitHub Copilot Pro at $10/mo was the cheapest paid coding plan in this pair when Copilot's page was checked on Oct 22, 2026. Grok Plus is $8/month and includes Grok Build; Premium at $30/month is the tier that adds cloud agents."
       ]
     ],
     "sources": [
       [
-        "Cursor pricing help",
-        "https://cursor.com/help/account-and-billing/pricing"
+        "Grok plans and pricing (cursor.com/pricing redirects here)",
+        "https://grok.com/pricing"
       ],
       [
-        "Cursor models & pricing",
-        "https://cursor.com/docs/models-and-pricing"
+        "Cursor is now Grok Build",
+        "https://grok.com/news/cursor-is-now-grok-build"
       ],
       [
         "GitHub Copilot plans",

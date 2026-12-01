@@ -1266,7 +1266,7 @@
   },
   {
     "slug": "cursor",
-    "name": "Cursor",
+    "name": "Cursor (now Grok Build)",
     "url": "https://cursor.com",
     "affiliateUrl": null,
     "category": "coding",
@@ -1275,8 +1275,8 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "AI-first code editor (VS Code fork) with strong agent and tab completion.",
-    "useThisIf": "you code daily and want AI built into the editor.",
+    "verdict": "Cursor's coding agent, which the maker now ships as Grok Build. A 30 Nov 2026 post at grok.com/news/cursor-is-now-grok-build says SpaceXSI's and Cursor's coding products come together under that name: Cursor becomes the Grok Build desktop app, the IDE, agent sessions and third-party models stay, and the Grok Build terminal app uses Cursor's agent harness. The cursor.com homepage on 1 Dec 2026 said \"Cursor is now Grok Build,\" and cursor.com/pricing redirected to grok.com/pricing. That pricing page listed Free at $0 (limited Grok Build agent requests), Plus at $8/month (Grok Chat, Grok Build, Grok API access and X Premium features), Premium at $30/month (4× the Plus usage, Grok Bot, image and video generation, code and app hosting, AI code review, and cloud agents), Super at $100/month (15× Plus usage) and Ultra at $200/month (50× Plus usage). Prices exclude tax. Third-party models in Grok Build are billed separately. No separate Cursor plan price was listed. From 7 Dec 2026 the same post says to tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira; command-line and API automations that call the agent keep working.",
+    "useThisIf": "you want the Cursor desktop coding agent, now shipped as Grok Build, and you are fine starting on the free Grok plan or Plus at $8/month.",
     "alternatives": [
       "windsurf",
       "github-copilot",
@@ -9246,5 +9246,238 @@
       "updatedAt": null
     },
     "logo": "/logos/proofforge.png"
+  },
+  {
+    "slug": "episode",
+    "name": "Episode",
+    "url": "https://www.useepisode.com/",
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Turns a URL, Figma file, design export or prompt into on-brand landing pages and matching ads, then lets you edit them visually and test up to three variants on real visitors. The site says it only names a winner at 95% confidence. Pricing checked 1 Dec 2026 on useepisode.com/pricing: Free is $0/month, no card, with 2,500 one-time credits, unlimited Episodes, search and up to 5 articles, image generation and editing, 30 days of analytics and 1 workspace. Basic is $59/month, billed monthly: 5,000 credits a month, unlimited team members, unlimited articles published to your own CMS, full analytics and heatmaps, 5 custom domains, and removal of the Episode badge. Pro is $159/month with a 7-day trial that requires a card: 12,000 credits a month, 5 workspaces, unlimited custom domains, experiments and audience personalization, account signals, Salesforce and ad platform integrations, and priority support on WhatsApp and Slack. Scale starts at $499/month, with a 7-day trial, and is quoted by sales. Every plan includes unlimited pages, search, articles and image generation, hosting, the full Studio editor and the full AI agent. Paid plans can buy extra credits from $20 for 1,000. Privacy, terms and a contact page are on the site.",
+    "useThisIf": "you want one place to turn a URL, Figma file or prompt into landing pages and ads, and a free plan with 2,500 one-time credits is enough to try it.",
+    "alternatives": [
+      "overads",
+      "jasper",
+      "copy-ai"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/episode.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "superserve",
+    "name": "Superserve",
+    "url": "https://www.superserve.ai/",
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "freemium",
+    "verdict": "Virtual machines for long-running agents. You can pause and resume with state kept, and fork another path from a saved snapshot. The site says it is backed by Y Combinator. The TypeScript and Python SDKs, the CLI and an MCP server are Apache-2.0 at github.com/superserve-ai/superserve. The npm package @superserve/mcp (0.7.0 when checked on 1 Dec 2026) runs locally with npx and a Superserve API key. Pricing checked that day on superserve.ai/pricing: start free, no card. Developer is $20/month and includes $20 of usage, up to 100 concurrent sandboxes, up to 4 vCPU and 16 GiB, email support, and Auto Reload that adds $5 when the balance drops under $2. Pro is $250/month and includes $250 of usage, up to 2,000 concurrent sandboxes, up to 16 vCPU and 64 GiB, extra usage billed at the end of the period, and priority Slack and email with a first response to P1 issues within 24 hours. Enterprise is custom, including a deploy in your own VPC on AWS, GCP or Azure for early partners. Usage rates on every plan: compute $0.0504 per vCPU-hour and memory $0.0162 per GiB-hour, billed per second while a sandbox is running; storage $0.000108 per GiB-hour for a shared template once plus each sandbox's retained changes, including while paused. The site says it is HIPAA compliant and that SOC 2 Type II is in audit.",
+    "useThisIf": "you want agent sandboxes you can pause, resume and fork, and you can start on the no-card trial before the $20/month Developer plan.",
+    "alternatives": [
+      "sandscale",
+      "easi-run",
+      "claude-code"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/superserve.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "aeosome",
+    "name": "AEOsome",
+    "url": "https://aeosome.com/",
+    "category": "marketing",
+    "useCases": [
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "Answer-engine optimization for Shopify and WooCommerce: see whether ChatGPT and Google AI Mode name your products, and get fixes. On 1 Dec 2026 the site still said \"Welcome, Product Hunters\" and \"We're live today.\" Pricing checked that day on aeosome.com/pricing: Free is $0 with no card (10 products, 3 shopper questions per product, 1 AI engine, monthly re-checks, 30 days of history, 1 seat, the top 3 fixes, and a ChatGPT and Google feed preview). Starter is $39/month (85 products, 2 engines, weekly re-checks, 90 days of history, 2 seats). Growth is $99/month (210 products, unlimited history, 5 seats). Scale is $249/month (530 products, 10 seats). Agency is $499/month (1,075 products across 10 workspaces, 20 seats). Paying yearly saves $78, $198, $498 and $998 respectively versus twelve monthly payments. On Starter, a hosted ChatGPT and Google feed is $9/month for up to 1,000 products or $19/month for up to 5,000. Catalog answers, on Starter and above, are $29/month for up to 1,000 products. The site also links an AppSumo lifetime offer; that deal's price was not on the AEOsome pricing page. Privacy policy and terms are on the site.",
+    "useThisIf": "you sell on Shopify or WooCommerce and want to see whether ChatGPT and Google AI Mode recommend your products, starting with 10 products free.",
+    "alternatives": [
+      "citedby",
+      "bifura",
+      "akii-seo-optimizer"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/aeosome.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "cadyam",
+    "name": "CadYam",
+    "url": "https://cadyam.com/",
+    "category": "design",
+    "useCases": [
+      "design",
+      "productivity"
+    ],
+    "pricing": "free",
+    "operatingSystem": "macOS, Windows, Linux",
+    "verdict": "Desktop app for designing homes, gardens, clothes, furniture, 3D prints, videos and data stories by describing them. You connect your own AI agent (the site's examples are Claude or Codex), then drop pins and notes to steer changes. Designs export to interactive HTML. It runs on macOS 11 or later, Windows 10 or 11, and 64-bit Linux (.deb or AppImage). cadyam.com redirects to the download page at codeyam.com/apps/cadyam, which on 1 Dec 2026 said \"Free (for now).\" There is no CadYam paid plan on that page. You pay whatever your connected agent subscription costs. Built with CodeYam. The maker's account posted a Product Hunt launch on 30 Nov 2026.",
+    "useThisIf": "you want to design a house, garden, garment or 3D print by describing it to an AI agent you already pay for, and a free desktop app is enough.",
+    "alternatives": [
+      "cadprops",
+      "figma",
+      "canva"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/cadyam.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "thunai-edge",
+    "name": "Thunai Edge",
+    "url": "https://www.thunai.ai/edge",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "pricing not published",
+    "operatingSystem": "Windows, macOS",
+    "verdict": "Local-first voice and screen assistant for contact-center desktops. It runs offline on the agent's machine, with speech and AI on the device, and works with the apps already on screen (the page shows Salesforce). Windows and Mac are available; Linux is marked coming soon. The Edge page says it is free to install and includes 10 days of premium features. No regular list price was published on 1 Dec 2026: the page offered a demo, and a Black Friday banner showed 25% off with code EDGE25, which is a promotion rather than a list price. The same page lists SOC 2 Type II, GDPR, ISO 42001 and HIPAA, and says an independent auditor checked the SOC 2 Type II controls. Privacy policy and terms are on thunai.ai. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, no wallet or impersonation). The thunai.ai domain was registered 11 Nov 2024.",
+    "useThisIf": "you want a contact-center desktop assistant that runs on the agent's own machine, and you can use the 10 days of premium access before asking sales for a price.",
+    "alternatives": [
+      "hai",
+      "voicefleet",
+      "elevenlabs"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/thunai-edge.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "pic2svg",
+    "name": "pic2svg",
+    "url": "https://pic2svg.com/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "design"
+    ],
+    "pricing": "freemium",
+    "verdict": "Traces PNG, JPG, WebP, GIF and other images (the site also lists TIFF, BMP and ICO) into SVG paths. SVG download is free with no account. Images are uploaded to pic2svg's server, and larger ones are scaled to about 0.6 megapixels. A remote MCP server at pic2svg.com/api/mcp (tool trace_image_to_svg) and the public API at api.pic2svg.com/api/v1/trace need no account. Tracing is free within a daily allowance of 50 traces per client. The local pic2svg-mcp package was still not on npm on 1 Dec 2026. Pricing checked that day on pic2svg.com/pricing, shown as yearly by default, with VAT and sales tax included: every new account gets 7 days of Pro free, no card, and after that SVG stays free. Starter is $6.58/month billed $79/year (200 PDF exports per billing period, personal-use licence). Pro is $13.25/month billed $159/year (unlimited exports of SVG, PDF, EPS, AI and DXF, commercial licence). Advanced is $33.25/month billed $399/year (resale rights and extra-smooth DXF). Checkout is with Waffo, and the store name may show as any2svg. A first-time subscriber can request a full refund within 7 days of the first charge. Failed exports go back to the allowance. Contact is support@pic2svg.com, with a privacy policy and terms on the site. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The pic2svg.com domain was registered 26 Sep 2026.",
+    "useThisIf": "you want a real SVG trace of a logo or drawing, free with no account, and you only need PDF, EPS or DXF if you later pay.",
+    "alternatives": [
+      "svgicons",
+      "figma",
+      "canva"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/pic2svg.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "theoremos",
+    "name": "TheoremOS",
+    "url": "https://theoremos.top/en/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "productivity"
+    ],
+    "pricing": "free",
+    "verdict": "Research workbench from WestlakeNLP at Westlake University. You pose a problem in natural language or TeX, review the Lean 4 statement, follow proof attempts and keep the verification record. The browser workbench needs no local Lean install, and the site offers \"Try it without a key.\" The platform is $0 in beta; you bring your own API key and the model provider bills the calls. Request access is an allowlist beta. The open-source workbench and CLI are AGPL-3.0-only at github.com/HuggingMath/theorem-os; that repo's guide describes a local Linux run with Bun and Lean, and a Linux Docker Compose deploy of the web workbench. The product site and proof archive are in github.com/HuggingMath/TheoremOS. Privacy and terms, updated 17 Nov 2026, are at theoremos.top/en/privacy, and the workbench links to its own notice at app.theoremos.top. Contact is liuzhenhao@westlake.edu.cn. Submitted by the maker; passed our read-only safety check (HTTPS, privacy and terms, public GitHub, no wallet or impersonation). The theoremos.top domain was registered 27 Oct 2026.",
+    "useThisIf": "you want to turn a math problem into a Lean 4 statement and keep a verification record in the browser, and you can bring your own model API key.",
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "claude-code"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/theoremos.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "the-engine",
+    "name": "The Engine",
+    "url": "https://theengine.dev/",
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "paid ($197/mo)",
+    "verdict": "Revenue automation from Engine Labs Inc. A Content Engine makes posts and ads, a Marketing Engine runs campaigns, and Jessica, an AI sales agent, calls, texts, emails, qualifies and books. Pricing checked 1 Dec 2026 on theengine.dev/pricing: a 7-day trial includes 300 credits and needs no card. Those credits work across all three engines, and the page says nothing is charged when the trial ends until you choose a plan. Basic is $197/month (1,600 credits, 1 phone number). Growth is $397/month (3,500 credits, 2 numbers). Scale is $697/month (7,000 credits, 3 numbers). Enterprise is custom. There are no annual prices. The privacy policy (effective 26 Nov 2026) and terms are on the site. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The theengine.dev domain was registered 22 Apr 2026.",
+    "useThisIf": "you want one product for social and ad content plus an AI agent that calls and texts leads, and a 7-day no-card trial is enough to test the $197/month plan.",
+    "alternatives": [
+      "overads",
+      "hai",
+      "voicefleet"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-01",
+    "logo": "/logos/the-engine.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
   }
 ]

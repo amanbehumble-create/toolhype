@@ -8,7 +8,7 @@ const APP_CAT: Record<string, string> = { coding: 'DeveloperApplication', agents
   chat: 'CommunicationApplication', fun: 'EntertainmentApplication', crypto: 'FinanceApplication' };
 export const appLd = (t: Tool) => ({
   '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: t.name, url: t.url, sameAs: t.url,
-  mainEntityOfPage: toolUrl(t), applicationCategory: APP_CAT[t.category] ?? 'UtilitiesApplication', applicationSubCategory: t.category, description: t.verdict, operatingSystem: 'Web',
+  mainEntityOfPage: toolUrl(t), applicationCategory: APP_CAT[t.category] ?? 'UtilitiesApplication', applicationSubCategory: t.category, description: t.verdict, operatingSystem: t.operatingSystem || 'Web',
   ...(t.logo ? { image: base() + t.logo } : {}), datePublished: t.addedAt,
   ...(['free', 'freemium', 'open-source'].includes(t.pricing) ? { offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', category: t.pricing } } : {}),
 });

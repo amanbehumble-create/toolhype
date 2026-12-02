@@ -22,6 +22,7 @@ export const OFFICIAL = {
   'inbox-zero': ['inboxzero_ai'], voicestudio: ['voicestudiosh'], glimpse: ['elorianai'], nitrostack: ['nitrostackai'],
   comfyui: ['comfyui'], 'fish-audio': ['fishaudio'], antigravity: ['antigravity'],
   episode: ['episodeai'], aeosome: ['aeosomeai'], cadyam: ['codeyam_ai'], 'the-engine': ['theenginelabs'], 'thunai-edge': ['thunaiai'],
+  hexby: ['hexbyai'], 'step-5': ['StepFun_ai'], 'cv-objective': ['CVobjective'], recpix: ['iamsrikanth_dev'],
 };
 // Generic "N AI tools you should know" list posts: only used when nothing better qualifies.
 export const LISTICLE = /^\W*\d+\s+(?:\S+\s+){0,3}(?:ai\s+)?(?:tools|links|websites|apps|courses)\b|\b\d+\s+(?:useful|must-use|free)\s+(?:ai\s+)?(?:tools|links|websites)\b|tools (?:you should know|nobody told you)/i;

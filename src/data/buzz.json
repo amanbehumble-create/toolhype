@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-12-01T01:23:45.743Z",
+ "computedAt": "2026-12-02T01:28:20.209Z",
  "method": "v1",
  "tools": {
   "inbox-zero": {
@@ -12079,6 +12079,271 @@
    "topPosts": [],
    "sampleAsOf": "2026-12-01T01:23:45.743Z",
    "computedAt": "2026-12-01T01:23:45.743Z"
+  },
+  "obvious": {
+   "status": "live",
+   "query": "(url:obvious.ai OR \"obvious.ai\") -is:retweet",
+   "mentions24h": 76,
+   "mentions7d": 78,
+   "priorDailyAvg": 0.3,
+   "velocity": 76,
+   "daily": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    76
+   ],
+   "peakDay": 76,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 22,
+    "reposts": 1,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 19,
+    "velocity": 23.6,
+    "engagement": 7.1
+   },
+   "score": 50,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-02T01:28:20.209Z",
+   "computedAt": "2026-12-02T01:28:20.209Z"
+  },
+  "one": {
+   "status": "live",
+   "query": "(url:withone.ai OR \"withone.ai\" OR \"withone ai\") -is:retweet",
+   "mentions24h": 4,
+   "mentions7d": 4,
+   "priorDailyAvg": 0,
+   "velocity": 4,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   "peakDay": 4,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 4,
+    "likes": 43,
+    "reposts": 6,
+    "replies": 3
+   },
+   "parts": {
+    "volume": 7,
+    "velocity": 8.7,
+    "engagement": 9.2
+   },
+   "score": 25,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-02T01:28:20.209Z",
+   "computedAt": "2026-12-02T01:28:20.209Z"
+  },
+  "hexby": {
+   "status": "live",
+   "query": "(hexby OR url:hexby.ai OR @hexbyai) -is:retweet",
+   "mentions24h": 33,
+   "mentions7d": 69,
+   "priorDailyAvg": 6,
+   "velocity": 5.5,
+   "daily": [
+    4,
+    12,
+    5,
+    2,
+    2,
+    11,
+    33
+   ],
+   "peakDay": 33,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 43,
+    "reposts": 3,
+    "replies": 28
+   },
+   "parts": {
+    "volume": 18.5,
+    "velocity": 19.1,
+    "engagement": 10.2
+   },
+   "score": 48,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-02T01:28:20.209Z",
+   "computedAt": "2026-12-02T01:28:20.209Z"
+  },
+  "recpix": {
+   "status": "live",
+   "query": "(recpix OR url:recpix.app) -is:retweet",
+   "mentions24h": 10,
+   "mentions7d": 20,
+   "priorDailyAvg": 1.7,
+   "velocity": 6,
+   "daily": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    3,
+    10
+   ],
+   "peakDay": 10,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 20,
+    "likes": 39,
+    "reposts": 0,
+    "replies": 46
+   },
+   "parts": {
+    "volume": 13.2,
+    "velocity": 13,
+    "engagement": 10.6
+   },
+   "score": 37,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-02T01:28:20.209Z",
+   "computedAt": "2026-12-02T01:28:20.209Z"
+  },
+  "step-5": {
+   "status": "live",
+   "query": "((\"step 5\" (stepfun OR @StepFun_ai OR hungerg)) OR url:stepfun.com/step-5 OR \"stepfun/step-5\" OR \"model id step-5\") -is:retweet",
+   "mentions24h": 578,
+   "mentions7d": 1154,
+   "priorDailyAvg": 96,
+   "velocity": 6.02,
+   "daily": [
+    19,
+    13,
+    4,
+    7,
+    5,
+    528,
+    578
+   ],
+   "peakDay": 578,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 308,
+    "reposts": 9,
+    "replies": 94
+   },
+   "parts": {
+    "volume": 30.6,
+    "velocity": 25,
+    "engagement": 13.6
+   },
+   "score": 69,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2127750315470618872",
+     "url": "https://x.com/StepFun_ai/status/2127750315470618872",
+     "author": "StepFun_ai",
+     "text": "Step 5 is now live on @OpenRouter!\n\nAlready building with Step 5 Preview? Switch to stepfun/step-5 to try it in the same workflow.\n\nThanks to the OpenRouter team. https://t.co/ynsBHHgRwI",
+     "created_at": "2026-12-01T13:03:01.000Z",
+     "likes": 112,
+     "reposts": 3,
+     "replies": 8,
+     "views": 6009,
+     "quotes": 3
+    }
+   ],
+   "sampleAsOf": "2026-12-02T01:28:20.209Z",
+   "computedAt": "2026-12-02T01:28:20.209Z"
+  },
+  "relai": {
+   "status": "live",
+   "query": "((relai (eval OR \"eval loop\" OR agent OR plugin OR apache)) OR url:relai.ai OR \"agent-eval-loop\" OR \"RELAI Agent Eval Loop\") -is:retweet",
+   "mentions24h": 30,
+   "mentions7d": 33,
+   "priorDailyAvg": 0.5,
+   "velocity": 30,
+   "daily": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    30
+   ],
+   "peakDay": 30,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 156,
+    "reposts": 32,
+    "replies": 50
+   },
+   "parts": {
+    "volume": 15.3,
+    "velocity": 18.6,
+    "engagement": 12.7
+   },
+   "score": 47,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-02T01:28:20.209Z",
+   "computedAt": "2026-12-02T01:28:20.209Z"
+  },
+  "cv-objective": {
+   "status": "live",
+   "query": "(cvobjective OR \"CV Objective\" OR \"cv objective\" OR url:cvobjective.com OR @CVobjective) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 2,
+   "priorDailyAvg": 0.3,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 2,
+   "sample": {
+    "posts": 2,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 4.8,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 5,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-02T01:28:20.209Z",
+   "computedAt": "2026-12-02T01:28:20.209Z"
   }
  }
 }

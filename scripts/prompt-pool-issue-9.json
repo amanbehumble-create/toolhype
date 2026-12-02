@@ -1,5 +1,5 @@
 {
-  "_note": "Staging pool for the next newsletter issue (#9, week of Nov 23 2026). Not rendered on the site; move into src/data/prompts.json as issue-9 once it has ~8+ prompts. Same rules as issues 7-8 (docs/prompt-drop.md): X posts with 100+ likes, prompt text word for word in the post (or the author's own note/first reply). Issue 8 (week of Nov 16) is staged with 13 prompts in scripts/prompt-pool-issue-8.json for the weekly publish. Nov 23 HKT run: added 2 prompts from @rubenhassid's 'taught my mom Claude' lesson post (327 likes, posted Nov 21; both prompts are word for word in the note text). Skipped: @CodeByPoonam 'edit your videos with Gemini' (378 likes) - the prompt is only in the image; @umesh_ai stone-colossus Seedance chase (154 likes, prompt in the author's first reply) - same one-shot cinematic chase template as the @umesh_ai prompt already in issue 8; @Strength04_X GTA 6 commentary (179 likes) and @hasantoxr GTA police-chase trailer (118 likes) - CapCut sponsored posts, no standalone prompt; @techhalla 16 Midjourney prompts (157 likes) - prompts are inside the images; @ThatUrhoboGirl street-fashion JSON (89 likes) and @ifioknkem trend-scan prompt (59 likes) - under 100; @alex_prompter forgotten-subscriptions prompt (20 likes) - under 100. Reddit: r/ChatGPTPromptGenius top-of-week RSS 404; r/PromptEngineering, r/ChatGPT and r/ClaudeAI RSS 429, so no Reddit candidates. Nov 24 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok prompts since Nov 23 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy and @umesh_ai. Closest misses: @rubenhassid Claude /docs walkthrough (94 likes, not a standalone copy-paste prompt); @alex_prompter '6 prompts so Claude acts like your customers' (61 likes, under 100, prompts were promised in the thread); @umesh_ai '15-second extreme escape' cinematic VFX (parent post 230 likes, prompt in the author's next post) — skipped as the same one-shot continuous-take cinematic chase template already in issue 8 and skipped on Nov 23. A 123-like @charliejhills post was a 30-tool bookmark list, not a prompt. Reddit r/ChatGPTPromptGenius and r/PromptEngineering RSS returned 404 or a login wall, so no Reddit candidates.  Nov 25 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Nov 23 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. Closest misses: @rubenhassid Claude /docs walkthrough (205 likes, posted Nov 23) is a product how-to, not a standalone copy-paste prompt (already skipped on Nov 24 when it had 94 likes); @alex_prompter (994 likes) was a link to Anthropic's Claude guide with no prompt in the post; @umesh_ai 15-second apocalypse-escape cinematic VFX (parent post 88 likes, under 100; prompt in the author's next post) is the same one-shot continuous-take template already in issue 8; a 675-like Sonnet 5.5 jailbreak post was skipped as unsafe; @Av1dlive one-line agent system prompt (73 likes) was under 100. Reddit r/ChatGPTPromptGenius, r/PromptEngineering and r/ChatGPT RSS did not return usable public feeds.  Nov 26 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Nov 20 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. X search does not support min_faves, so like counts were read from public_metrics. Closest misses: @Av1dlive one-line agent system prompt (74 likes, still under 100; already skipped on Nov 25 at 73); @Khilesh_070 remote-job prompt thread (78 likes, under 100, and the prompts were not fully in the parent post). Several other copy-paste posts had the prompt only in an image, or were not standalone beginner prompts. Reddit was not used this run.  Nov 27 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Nov 20 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai and @icreatelife. Closest misses: @alex_prompter (1,862 likes, posted Nov 24) was a link to Anthropic's Claude guide with no prompt in the post (already skipped on Nov 25); @rubenhassid Claude settings walkthrough (313 likes, posted Nov 26) is product how-to, not a standalone copy-paste prompt; @rubenhassid Claude Skills library post (248 likes, posted Nov 25) is a download/email-OTP lead magnet, not a prompt in the post; @rubenhassid Claude /docs walkthrough (212 likes, posted Nov 23) was already skipped on Nov 24-25 as a product how-to; @rubenhassid Pangram/Wikipedia-prompt watermark post (342 likes, posted Nov 22) does not include the prompt text in the post (it is behind a link); @umesh_ai cinematic video post (112 likes, posted Nov 24) puts the prompt in a linked image, not in the post text; @icreatelife (104 likes) was career advice, not a prompt; @thepromptdaddy returned no posts in the window. Reddit r/ChatGPTPromptGenius RSS returned 404; r/PromptEngineering and r/ChatGPT RSS returned 429, so no Reddit candidates.  Nov 30 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Oct 31 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. X search does not reliably honor min_likes, so like counts were read from public_metrics. Closest misses: @rubenhassid Claude settings walkthrough (349 likes, posted Nov 26) is product how-to, not a standalone copy-paste prompt (already skipped on Nov 27 at 313 likes); @rubenhassid 'How I'd learn Claude from zero' (130 likes, posted Nov 29) is a product how-to and the visible post text is truncated by a link, with no complete prompt in the returned text; @rubenhassid Claude Opus presentation post (126 likes, posted Nov 26) starts a quoted prompt but the returned post text is truncated after 'the intelligence', so the prompt is not complete word-for-word; @umesh_ai 'left the stove on' cinematic VFX (parent post 103 likes, posted Nov 27; prompt in the author's next reply) is the same one-shot continuous-take 15-second apocalypse-escape template already in issue 8 and skipped on Nov 23-27; @alex_prompter (544 likes, posted Nov 29) was a link post ('Which AI models are worth paying for?') with no prompt in the post; @alex_prompter (135 likes, posted Nov 29) was a link post about AI job safety with no prompt; @Khilesh_070 remote-job prompt thread (80 likes, posted Nov 24) is still under 100 (already skipped on Nov 26 at 78). @thepromptdaddy returned no posts in the window. Reddit r/ChatGPTPromptGenius RSS returned 404; r/PromptEngineering and r/ChatGPT RSS returned 429, so no Reddit candidates.  Dec 1 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok prompts since 23 Nov 2026 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. Like counts from public_metrics. No new prompt met the bar (100+ likes and the prompt text word-for-word in the post or the author's own note/first reply). Closest misses: @zodchiii Gemini 4 Neon self-check prompt (54 likes, 30 Nov; prompt promised \"below\" / in a linked article, not complete in the post); @alex_prompter 198 likes (28 Nov) was a link to another Claude-prompts account, no prompt in the post; @alex_prompter Dan Koe \"7 AI prompts\" (122 likes, 27 Nov) and Benjamin Franklin \"7 Claude prompts\" (29 likes) put the prompts behind a link; @alex_prompter \"6 prompts so Claude acts like your customers\" (71 likes, 23 Nov) still under 100 and prompts not in the post (already skipped in earlier weeks at lower like counts); @Thechosenone450 YouTube Short script prompt is complete in the post but had 0 likes; @robertcodesai meeting-notes prompt is in the post but had 0 likes. Reddit was not used this run after previous 404/429 walls.",
+  "_note": "Staging pool for the next newsletter issue (#9, week of Nov 23 2026). Not rendered on the site; move into src/data/prompts.json as issue-9 once it has ~8+ prompts. Same rules as issues 7-8 (docs/prompt-drop.md): X posts with 100+ likes, prompt text word for word in the post (or the author's own note/first reply). Issue 8 (week of Nov 16) is staged with 13 prompts in scripts/prompt-pool-issue-8.json for the weekly publish. Nov 23 HKT run: added 2 prompts from @rubenhassid's 'taught my mom Claude' lesson post (327 likes, posted Nov 21; both prompts are word for word in the note text). Skipped: @CodeByPoonam 'edit your videos with Gemini' (378 likes) - the prompt is only in the image; @umesh_ai stone-colossus Seedance chase (154 likes, prompt in the author's first reply) - same one-shot cinematic chase template as the @umesh_ai prompt already in issue 8; @Strength04_X GTA 6 commentary (179 likes) and @hasantoxr GTA police-chase trailer (118 likes) - CapCut sponsored posts, no standalone prompt; @techhalla 16 Midjourney prompts (157 likes) - prompts are inside the images; @ThatUrhoboGirl street-fashion JSON (89 likes) and @ifioknkem trend-scan prompt (59 likes) - under 100; @alex_prompter forgotten-subscriptions prompt (20 likes) - under 100. Reddit: r/ChatGPTPromptGenius top-of-week RSS 404; r/PromptEngineering, r/ChatGPT and r/ClaudeAI RSS 429, so no Reddit candidates. Nov 24 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok prompts since Nov 23 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy and @umesh_ai. Closest misses: @rubenhassid Claude /docs walkthrough (94 likes, not a standalone copy-paste prompt); @alex_prompter '6 prompts so Claude acts like your customers' (61 likes, under 100, prompts were promised in the thread); @umesh_ai '15-second extreme escape' cinematic VFX (parent post 230 likes, prompt in the author's next post) — skipped as the same one-shot continuous-take cinematic chase template already in issue 8 and skipped on Nov 23. A 123-like @charliejhills post was a 30-tool bookmark list, not a prompt. Reddit r/ChatGPTPromptGenius and r/PromptEngineering RSS returned 404 or a login wall, so no Reddit candidates.  Nov 25 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Nov 23 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. Closest misses: @rubenhassid Claude /docs walkthrough (205 likes, posted Nov 23) is a product how-to, not a standalone copy-paste prompt (already skipped on Nov 24 when it had 94 likes); @alex_prompter (994 likes) was a link to Anthropic's Claude guide with no prompt in the post; @umesh_ai 15-second apocalypse-escape cinematic VFX (parent post 88 likes, under 100; prompt in the author's next post) is the same one-shot continuous-take template already in issue 8; a 675-like Sonnet 5.5 jailbreak post was skipped as unsafe; @Av1dlive one-line agent system prompt (73 likes) was under 100. Reddit r/ChatGPTPromptGenius, r/PromptEngineering and r/ChatGPT RSS did not return usable public feeds.  Nov 26 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Nov 20 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. X search does not support min_faves, so like counts were read from public_metrics. Closest misses: @Av1dlive one-line agent system prompt (74 likes, still under 100; already skipped on Nov 25 at 73); @Khilesh_070 remote-job prompt thread (78 likes, under 100, and the prompts were not fully in the parent post). Several other copy-paste posts had the prompt only in an image, or were not standalone beginner prompts. Reddit was not used this run.  Nov 27 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Nov 20 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai and @icreatelife. Closest misses: @alex_prompter (1,862 likes, posted Nov 24) was a link to Anthropic's Claude guide with no prompt in the post (already skipped on Nov 25); @rubenhassid Claude settings walkthrough (313 likes, posted Nov 26) is product how-to, not a standalone copy-paste prompt; @rubenhassid Claude Skills library post (248 likes, posted Nov 25) is a download/email-OTP lead magnet, not a prompt in the post; @rubenhassid Claude /docs walkthrough (212 likes, posted Nov 23) was already skipped on Nov 24-25 as a product how-to; @rubenhassid Pangram/Wikipedia-prompt watermark post (342 likes, posted Nov 22) does not include the prompt text in the post (it is behind a link); @umesh_ai cinematic video post (112 likes, posted Nov 24) puts the prompt in a linked image, not in the post text; @icreatelife (104 likes) was career advice, not a prompt; @thepromptdaddy returned no posts in the window. Reddit r/ChatGPTPromptGenius RSS returned 404; r/PromptEngineering and r/ChatGPT RSS returned 429, so no Reddit candidates.  Nov 30 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok / Midjourney prompts since Oct 31 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. X search does not reliably honor min_likes, so like counts were read from public_metrics. Closest misses: @rubenhassid Claude settings walkthrough (349 likes, posted Nov 26) is product how-to, not a standalone copy-paste prompt (already skipped on Nov 27 at 313 likes); @rubenhassid 'How I'd learn Claude from zero' (130 likes, posted Nov 29) is a product how-to and the visible post text is truncated by a link, with no complete prompt in the returned text; @rubenhassid Claude Opus presentation post (126 likes, posted Nov 26) starts a quoted prompt but the returned post text is truncated after 'the intelligence', so the prompt is not complete word-for-word; @umesh_ai 'left the stove on' cinematic VFX (parent post 103 likes, posted Nov 27; prompt in the author's next reply) is the same one-shot continuous-take 15-second apocalypse-escape template already in issue 8 and skipped on Nov 23-27; @alex_prompter (544 likes, posted Nov 29) was a link post ('Which AI models are worth paying for?') with no prompt in the post; @alex_prompter (135 likes, posted Nov 29) was a link post about AI job safety with no prompt; @Khilesh_070 remote-job prompt thread (80 likes, posted Nov 24) is still under 100 (already skipped on Nov 26 at 78). @thepromptdaddy returned no posts in the window. Reddit r/ChatGPTPromptGenius RSS returned 404; r/PromptEngineering and r/ChatGPT RSS returned 429, so no Reddit candidates.  Dec 1 HKT run: no new prompts added (pool still 2). Searched X for copy-paste / ChatGPT / Claude / Gemini / Grok prompts since 23 Nov 2026 00:00 UTC and recent posts by @rubenhassid, @alex_prompter, @godofprompt, @thepromptdaddy, @umesh_ai, @icreatelife and @azed_ai. Like counts from public_metrics. No new prompt met the bar (100+ likes and the prompt text word-for-word in the post or the author's own note/first reply). Closest misses: @zodchiii Gemini 4 Neon self-check prompt (54 likes, 30 Nov; prompt promised \"below\" / in a linked article, not complete in the post); @alex_prompter 198 likes (28 Nov) was a link to another Claude-prompts account, no prompt in the post; @alex_prompter Dan Koe \"7 AI prompts\" (122 likes, 27 Nov) and Benjamin Franklin \"7 Claude prompts\" (29 likes) put the prompts behind a link; @alex_prompter \"6 prompts so Claude acts like your customers\" (71 likes, 23 Nov) still under 100 and prompts not in the post (already skipped in earlier weeks at lower like counts); @Thechosenone450 YouTube Short script prompt is complete in the post but had 0 likes; @robertcodesai meeting-notes prompt is in the post but had 0 likes. Reddit was not used this run after previous 404/429 walls.  Dec 2 HKT run: added 19 prompts (pool 2→21). All have 100+ likes as of 2 Dec 2026 HKT from public_metrics, and the prompt text is word for word in the post or the author's own first reply. Added: 6 image prompts from @azed_ai (3D celebrity caricature 565, cinematic fog 478, Notion-style character 176, character concept sheet 157, surrealist haute couture 148, Scarfe-style caricature 117); 7 coding/productivity prompts from @Voxyz_ai including five design prompts from one 165-like post (axiomatic-design check 614, slowness-is-a-bug 211, design prompts 165, Wi-Fi diagnose 154, recreate a web animation 139, research-team four-liner 116, 12 landing-page motions 106); @rubenhassid Claude presentation prompt (130 likes, posted Nov 26) — previously skipped as truncated; the full note now has the quoted prompt complete; @Firstolu Zara/micro1 interview-practice prompt (182 likes; prompt in the author's first reply). Closest misses: issue 8/4/6 duplicates (azed botanical and related image styles); @umesh_ai 15-second continuous-take chase templates already in issue 8; @rubenhassid and @alex_prompter how-tos and link posts; @Voxyz_ai link-only and CLI posts; under-100-like posts even when the prompt was complete; @godofprompt notes with prompts but 1–6 likes. Reddit r/ChatGPTPromptGenius top-of-month RSS 404; other subreddit RSS 429; old.reddit and JSON 403, so no Reddit candidates. Issue 9 is now large enough to publish, but issues 7 and 8 are still waiting on Adrian's merge of weekly/prompt-drop-8, so the pool is not moved into src/data/prompts.json on this run.",
   "n": 9,
   "slug": "issue-9",
   "prompts": [
@@ -24,6 +24,215 @@
       "author": "@rubenhassid",
       "likes": 327,
       "likesAsOf": "Nov 23, 2026 HKT"
+    },
+    {
+      "title": "3D celebrity caricature",
+      "category": "Image",
+      "tool": "Any image AI (ChatGPT / Gemini / Midjourney / Grok)",
+      "prompt": "A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, authentic skin pores, fine wrinkles, natural blemishes, subsurface scattering, realistic eyes, detailed hair strands, [signature outfit], [expressive pose], humorous proportions, lifelike human skin shaders, high-resolution PBR textures, photorealistic CGI rendering, cinematic studio lighting, full-body character, clean white background",
+      "why": "A fill-in-the-blanks image prompt for a funny, realistic 3D caricature. Swap in the celebrity, outfit and pose, then paste it into any image model. Distinct from the Disney-style prince caricature already published in issue 4.",
+      "source": "https://x.com/azed_ai/status/2119383710592290824",
+      "author": "@azed_ai",
+      "likes": 565,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Cinematic atmospheric fog",
+      "category": "Image",
+      "tool": "Any image AI (ChatGPT / Gemini / Midjourney / Grok)",
+      "prompt": "A cinematic rendering of [subject] in [setting], illuminated by [lighting style], dense volumetric fog creating atmospheric layers, warm backlighting, subtle glowing particles, deep shadows, dramatic silhouettes, realistic light scattering, cinematic depth, mysterious mood, immersive atmosphere, photorealistic details, high-end cinematic composition",
+      "why": "A short, reusable mood prompt. Fill in the subject, setting and lighting and you get a foggy cinematic still. Beginner-friendly and not a repeat of earlier Prompt Drop image styles.",
+      "source": "https://x.com/azed_ai/status/2126632212263289305",
+      "author": "@azed_ai",
+      "likes": 478,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Check whether your code is tightly coupled",
+      "category": "Coding",
+      "tool": "Claude Code (also works in Codex or another coding agent on your project)",
+      "prompt": "Extract this project's functional requirements, run an MIT axiomatic design analysis, then tell me whether the design matrix is lower-triangular.",
+      "why": "Paste this into Claude Code in an open project. It asks the agent to map the design and tell you if modules are too tangled, in one sentence you can actually copy.",
+      "source": "https://x.com/Voxyz_ai/status/2126300017224974772",
+      "author": "@Voxyz_ai",
+      "likes": 614,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Treat slowness as a bug",
+      "category": "Coding",
+      "tool": "Claude Code or any agent that reads a global CLAUDE.md / AGENTS.md",
+      "prompt": "Slowness is a bug. Never mistake patience for progress. When a workflow drags, stop waiting it out; diagnose the bottleneck, fix it before you run it again, and record reusable findings in your project notes.",
+      "why": "A one-paragraph rule you add to your agent’s instructions file so it stops rerunning a slow step and fixes the bottleneck instead. Short enough to paste as-is.",
+      "source": "https://x.com/Voxyz_ai/status/2126692590598627611",
+      "author": "@Voxyz_ai",
+      "likes": 211,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Practice a job interview in ChatGPT",
+      "category": "Learning",
+      "tool": "ChatGPT (works in Claude, Gemini or Grok)",
+      "prompt": "Help me practise for an interview with Zara, micro1’s AI interviewer.\n\nStart by asking me for two things, then wait for my reply.\n\nThe full job description for the role I’m applying for.\n\nThe exact skills or focus areas micro1 says Zara will assess. Ask me to copy the wording from my interview invitation.\n\nRun the interview one question at a time. Use the stated focus areas to decide what to assess and the job description to make the questions realistic. Assume a 20-minute interview unless I give you a different duration. Ask 1–2 main questions per focus area, with 1–2 follow-ups per main question. Keep each question short enough to understand on first hearing.\n\nMix questions about my experience with realistic situations I might face in the role. Let me choose my own examples, even if you already know things about me. Build each follow-up around something I actually said. Probe a decision I made, a trade-off I considered, how I checked something, or what happened next. If I’ve answered well, use the follow-up to explore a harder judgement call.\nScore me as a demanding, fair interviewer. Base the score on what I actually said, the question you asked, and the skill it was designed to assess. Use the full range when warranted. Keep the standard consistent throughout the interview and treat the scores as your own practice judgements.\n\nApply this scale:\n10/10 — I answered the question fully and demonstrated the target skill. A short answer can earn full marks.\n8–9/10 — I demonstrated the skill and answered most or all of the question. You can identify a specific gap or imprecision that matters.\n6–7/10 — My answer was relevant, but a meaningful part was vague, unsupported, or incomplete.\n4–5/10 — I touched on the topic but missed the main point or showed limited evidence of the skill.\n1–3/10 — My answer was largely off-topic, materially incorrect, or gave very little evidence of the skill.\n0/10 — I explicitly skipped the question without attempting an answer.\n\nBe direct when giving feedback. If I say “I checked it” and the question was how I checked it, tell me exactly what you still need to hear. If I’ve already described a convincing check in one sentence, give me credit for it. Confidence, length, and polished wording carry weight only when they affect the skill being assessed. Every deduction should have a reason you can tie to the question. If a wording change is simply your preference, treat it as an optional suggestion.\n\nAfter every answer, including each follow-up, give me three things before asking the next question.\n\nA practice score out of 10.\nBrief, specific feedback. Identify what earned marks and the most important reason for any deduction. If my answer earned full marks, say why.\n\nA 10/10 example in my voice. Keep it natural enough to say aloud. Use the facts I’ve given you and keep hypothetical actions hypothetical. If a stronger answer needs a fact I haven’t supplied, put it in brackets for me to fill in. If my original answer already earns 10/10, you can use it as the example.\n\nIf I ask for clarification, rephrase the question briefly and wait for my answer before scoring. At the end, give me an overall practice score, a short assessment of each focus area, and the one improvement that would make the biggest difference in my interview.",
+      "why": "A complete interview-practice prompt from the author’s first reply under the post. It asks you for the job description and the skills being assessed, then runs a scored mock interview one question at a time. Written around Zara / micro1 practice, but you paste in your own role and skills. Don’t use it during a real interview.",
+      "source": "https://x.com/Firstolu/status/2122261140717654502",
+      "author": "@Firstolu",
+      "likes": 182,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Notion-style minimalist character",
+      "category": "Image",
+      "tool": "Any image AI (ChatGPT / Gemini / Midjourney / Grok)",
+      "prompt": "A minimalist black-and-white editorial illustration of [subject], wearing [outfit], [performing action], with [facial expression], expressive body language, clean hand-drawn outlines, simplified geometric shapes, flat monochrome fills, subtle whimsical details, Notion-inspired illustration style, modern vector aesthetic, balanced composition, clean white background",
+      "why": "A clean black-and-white character illustration in a Notion-like editorial style. Fill in the subject, outfit, action and expression. Different from the colour cartoon character prompt in issue 8.",
+      "source": "https://x.com/azed_ai/status/2119746593574580396",
+      "author": "@azed_ai",
+      "likes": 176,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "The Reference Hunter (design prompt 1 of 5)",
+      "category": "Coding",
+      "tool": "Claude Code (also works in Codex or another coding agent on your project)",
+      "prompt": "Before you design anything, find 10 real websites in my niche that look great. Screenshot them and tell me what makes each one work: layout, type, colors and spacing. Save it as DESIGN.md so every page follows it.",
+      "why": "First of five design prompts from the same post. It has the agent study real sites in your niche and save a DESIGN.md before it invents a look.",
+      "source": "https://x.com/Voxyz_ai/status/2125560137129890274",
+      "author": "@Voxyz_ai",
+      "likes": 165,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Character concept sheet (front, back and details)",
+      "category": "Image",
+      "tool": "Any image AI (ChatGPT / Gemini / Midjourney / Grok)",
+      "prompt": "A professional character concept sheet of [character], showing front, back, side views, facial close-ups, costume studies, accessory sketches, annotated design notes, labeled components, refined ink wash illustration, expressive black brushwork, soft gray washes, subtle [color1] accents, structured [color2] layout, clean white background, polished presentation",
+      "why": "A character-design turnaround sheet: front, back, side, close-ups and accessory sketches. Fill in the character and two accent colours.",
+      "source": "https://x.com/azed_ai/status/2118659946451783703",
+      "author": "@azed_ai",
+      "likes": 157,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Diagnose and fix your Wi-Fi",
+      "category": "Productivity",
+      "tool": "Claude Code or Codex (needs to run network checks on your machine)",
+      "prompt": "Diagnose my Wi-Fi and home network, identify the real bottlenecks behind slow speeds or instability, and guide me through fixing them.\n\nRun these checks sequentially:\n1. Wi-Fi link & RF congestion\n2. Hop-by-hop latency & stability\n3. DNS latency\n4. Throughput & bufferbloat under load\n\nAsk for my router model so you can give exact click-by-click settings. After I apply the changes, re-run the exact same sequential benchmark and output a Before vs. After comparison table.",
+      "why": "A complete, step-by-step home-network checkup you can paste into a coding agent. It asks for your router model and finishes with a before/after table. The author also mentioned a longer version in a reply; this is only the prompt that appears in the post itself.",
+      "source": "https://x.com/Voxyz_ai/status/2125617677825634630",
+      "author": "@Voxyz_ai",
+      "likes": 154,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Surrealist haute couture gown",
+      "category": "Image",
+      "tool": "Any image AI (ChatGPT / Gemini / Midjourney / Grok)",
+      "prompt": "A full-body fashion illustration of one elegant model wearing a [theme]-inspired surrealist haute couture gown, avant-garde deconstructivist silhouette, sculptural tailoring, intricate 3D embroidery, layered velvet, translucent organza, pleated silk, elaborate [theme]-inspired headpiece, artistic handbag, flowing architectural forms, sophisticated [color1] and [color2] palette with [color3] accents, refined fashion illustration, dreamy editorial aesthetic, clean white background, 4K",
+      "why": "A fill-in-the-blanks fashion illustration. Pick a theme and three colours. Different from the specific monarch-butterfly gown already in issue 4.",
+      "source": "https://x.com/azed_ai/status/2125544300683620503",
+      "author": "@azed_ai",
+      "likes": 148,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Recreate a web animation from a short screen recording",
+      "category": "Coding",
+      "tool": "Claude Code (also works in Codex or another coding agent on your project)",
+      "prompt": "I'm giving you [this video]. Use ffmpeg to pull a frame every few milliseconds and look at them in order. Tell me what moves, how long each movement lasts, what easing curve it uses and in what order each element comes in. Then recreate it in [HTML and CSS] and compare your frames with the original's until you can't tell the difference.",
+      "why": "Drop in a 3–4 second screen recording and this prompt has the agent study every frame, then rebuild the motion in HTML and CSS. The brackets are the author’s.",
+      "source": "https://x.com/Voxyz_ai/status/2126390605186056685",
+      "author": "@Voxyz_ai",
+      "likes": 139,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "One prompt for a self-editing Claude presentation",
+      "category": "Productivity",
+      "tool": "Claude Opus (the author used Opus 5.5 on High)",
+      "prompt": "make a presentation on the future of AI and basically the intelligence explosion. You can go full no anchor bias, like things are going to get crazy because they are. I want this presentation to be the most elaborately, insanely amazing presentation you've ever seen, with all sorts of graphics, transitions, whatever you want. I believe you can make it amazing because you have taste and you have the ability. Good luck, Claude.",
+      "why": "A complete, quoted prompt from @rubenhassid’s Nov 26 note. Earlier this week it was skipped because the public text was truncated mid-sentence; the full note now has the quote word for word. Paste it into Claude and add nothing else. It is a one-shot demo on the future of AI, not a fill-in template.",
+      "source": "https://x.com/rubenhassid/status/2125922524575707539",
+      "author": "@rubenhassid",
+      "likes": 130,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Gerald Scarfe-style satirical caricature",
+      "category": "Image",
+      "tool": "Any image AI (ChatGPT / Gemini / Midjourney / Grok)",
+      "prompt": "A grotesque satirical illustration of [subject], exaggerated distorted anatomy, elongated limbs, twisted facial features, [dramatic action], expressive black ink strokes, frantic scratchy linework, violent watercolor splashes, [color1] and [color2] accents, theatrical body language, biting political cartoon aesthetic, surreal visual distortion, raw hand-drawn textures, clean white background, inspired by Gerald Scarfe",
+      "why": "An ink-and-watercolor political-cartoon style, with brackets for the subject, action and two accent colours. Distinct from the Disney-style prince caricature in issue 4.",
+      "source": "https://x.com/azed_ai/status/2126268843488362985",
+      "author": "@azed_ai",
+      "likes": 117,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "A research team that argues with itself",
+      "category": "Coding",
+      "tool": "Claude Code with Opus 5.5 and sub-agents (the last line also asks for Gemini 4 Neon as a second opinion)",
+      "prompt": "get opus 5.5 high to do an insane amount of web searches across papers, failures, tech blogs and github repos from the last 50–100 years. compare the approaches, cite a source for every claim, and reason from first principles using only that material.\n\nspawn 4 sub-agents with the same model as phd-level debaters. each idea goes to the other 3, whose only job is to knock it down. it stays only if at least 2 of them sign off. then gemini 4 neon high gives a second opinion on whatever's left.\n\nmeasure the current baseline first. run every surviving hypothesis through small experiments and measure its cost, so anything that works has a number behind it. remove each core change one at a time and re-test to prove it really breaks without it.\n\nonce a path is chosen, run an autoresearch loop. keep a change only if the core metric goes up and nothing else drops, otherwise roll it back. end with before/after numbers and what changed.",
+      "why": "Four lines the author says to paste into Claude Code: search widely, have sub-agents debate, measure a baseline, then keep only changes that move the metric. More advanced than a first chat prompt, but it is complete and copy-paste ready. The four lines are lowercase in the post, reproduced as written.",
+      "source": "https://x.com/Voxyz_ai/status/2127115383467352102",
+      "author": "@Voxyz_ai",
+      "likes": 116,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "Name the 12 motions on a landing page",
+      "category": "Coding",
+      "tool": "Claude Code (or any agent redesigning a landing page)",
+      "prompt": "Drop these 12 into your prompt:\n\n1. stagger: cards appear one after another\n2. parallax: background scrolls slower than the foreground\n3. marquee: client logos scroll sideways\n4. split text: headline rises in letter by letter\n5. typewriter: tagline types itself out\n6. shine: a light sweeps across the signup button\n7. sticky header: nav shrinks and sticks to the top as you scroll\n8. reading bar: a bar at the top shows how far you've read\n9. Ken Burns: photo slowly zooms in\n10. accordion: FAQ folds open and closed\n11. slider: testimonials in a carousel\n12. line animation: arrow draws itself like it's hand-drawn",
+      "why": "Not a full standalone prompt: the author says to drop this list into whatever prompt you already use, so the page gets named motions instead of generic fade-ins. The 12 lines are word for word from the post.",
+      "source": "https://x.com/Voxyz_ai/status/2127145576324055501",
+      "author": "@Voxyz_ai",
+      "likes": 106,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "The Three Mockups (design prompt 2 of 5)",
+      "category": "Coding",
+      "tool": "Claude Code (also works in Codex or another coding agent on your project)",
+      "prompt": "Make 3 completely different mockups on one page, each based on a different reference, so I can pick one. Don't build anything until I choose.",
+      "why": "Second of five from the same post. Forces three different mockups and stops the agent building until you pick one.",
+      "source": "https://x.com/Voxyz_ai/status/2125560137129890274",
+      "author": "@Voxyz_ai",
+      "likes": 165,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "The AI-look ban (design prompt 3 of 5)",
+      "category": "Coding",
+      "tool": "Claude Code (also works in Codex or another coding agent on your project)",
+      "prompt": "No Inter, no purple gradients, no glowing buttons, no serif headline with one word in italic, no four stat cards in a row. If it looks like every other AI site, start over.",
+      "why": "Third of five from the same post. A short blacklist of overused AI-site tropes you can paste before a design pass.",
+      "source": "https://x.com/Voxyz_ai/status/2125560137129890274",
+      "author": "@Voxyz_ai",
+      "likes": 165,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "The Stranger Judge (design prompt 4 of 5)",
+      "category": "Coding",
+      "tool": "Claude Code (also works in Codex or another coding agent on your project)",
+      "prompt": "You've never seen this site before. Score it 1 to 10 against [3 sites I admire]. List everything that looks AI-made, worst first. Be harsh. Then tell me the 3 changes that would get it to a 9.",
+      "why": "Fourth of five from the same post. Paste it into a fresh chat with a screenshot so a new agent scores the site against references you name in the brackets.",
+      "source": "https://x.com/Voxyz_ai/status/2125560137129890274",
+      "author": "@Voxyz_ai",
+      "likes": 165,
+      "likesAsOf": "Dec 2, 2026 HKT"
+    },
+    {
+      "title": "The Polish Pass (design prompt 5 of 5)",
+      "category": "Coding",
+      "tool": "Claude Code (also works in Codex or another coding agent on your project)",
+      "prompt": "Use shadcn/ui for every component and Magic UI for the small animated details. Then check every page at 375px wide and fix spacing, alignment and hover states before you call it done.",
+      "why": "Fifth of five from the same post. Tells the agent which UI libraries to use and to check every page at phone width before calling it done.",
+      "source": "https://x.com/Voxyz_ai/status/2125560137129890274",
+      "author": "@Voxyz_ai",
+      "likes": 165,
+      "likesAsOf": "Dec 2, 2026 HKT"
     }
   ],
   "candidates": []

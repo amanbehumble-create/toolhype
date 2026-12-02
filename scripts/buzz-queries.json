@@ -336,5 +336,12 @@
   "thunai-edge": "(\"thunai edge\" OR \"Thunai Edge\") -is:retweet",
   "pic2svg": "(pic2svg OR url:pic2svg.com) -is:retweet",
   "theoremos": "(theoremos OR \"TheoremOS\" OR \"theorem os\" OR url:theoremos.top) -is:retweet",
-  "the-engine": "(url:theengine.dev OR \"theengine.dev\" OR @theenginelabs OR @TheEngineHQ) -is:retweet"
+  "the-engine": "(url:theengine.dev OR \"theengine.dev\" OR @theenginelabs OR @TheEngineHQ) -is:retweet",
+  "obvious": "(url:obvious.ai OR \"obvious.ai\") -is:retweet",
+  "one": "(url:withone.ai OR \"withone.ai\" OR \"withone ai\") -is:retweet",
+  "hexby": "(hexby OR url:hexby.ai OR @hexbyai) -is:retweet",
+  "recpix": "(recpix OR url:recpix.app) -is:retweet",
+  "step-5": "((\"step 5\" (stepfun OR @StepFun_ai OR hungerg)) OR url:stepfun.com/step-5 OR \"stepfun/step-5\" OR \"model id step-5\") -is:retweet",
+  "relai": "((relai (eval OR \"eval loop\" OR agent OR plugin OR apache)) OR url:relai.ai OR \"agent-eval-loop\" OR \"RELAI Agent Eval Loop\") -is:retweet",
+  "cv-objective": "(cvobjective OR \"CV Objective\" OR \"cv objective\" OR url:cvobjective.com OR @CVobjective) -is:retweet"
 }

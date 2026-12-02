@@ -1189,8 +1189,8 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Google's assistant, best if you live in Gmail, Docs and Drive.",
-    "useThisIf": "you're deep in Google Workspace.",
+    "verdict": "Google's assistant at gemini.google.com, on the web and in official apps, with Gemini in Gmail, Docs and other Google apps on paid plans. Pricing checked 2 Dec 2026 on gemini.google/subscriptions and one.google.com/about/google-ai-plans (US figures). Free is $0 with a Google Account and includes Gemini 4 Hydrogen, image generation and editing, Deep Research, Gemini Live, Canvas, Skills, limited Google Flow (including limited Nano Banana Pro), Gemini Notebook, and 15 GB of storage across Gmail, Drive and Photos. Google AI Plus is $4.99/month with 2x the Free usage limits, Gemini 4 Hydrogen, video generation and Daily Brief, 200 Google Flow credits, Gemini in Gmail, Vids and Chrome, and 400 GB of storage. Google AI Pro is $19.99/month (an annual $199.99 option is shown on the Google One plans page) with Gemini 4 Neon and Hydrogen, 4x the Free usage limits, 1,000 Flow credits, entry rate limits in Google Antigravity, Gemini in Gmail, Docs, Vids and more, YouTube Premium Lite, Google Home Premium (Standard), and 5 TB of storage. Google AI Ultra is $99.99/month for 5x Pro usage limits and 20 TB of storage, or $199.99/month for 20x Pro limits and 30 TB, with the highest access to Gemini 4 Carbon, Neon and Hydrogen, higher Antigravity limits, and a YouTube Premium Family plan. Project Genie (Genie 3 interactive worlds) is listed under Ultra; the Google One plans page says it is limited to the Ultra 20x plan and is available in more than 140 countries. Availability and bundled extras vary by country.",
+    "useThisIf": "you already live in Gmail, Drive and Chrome and want Google's current Gemini 4 models in one subscription that also covers storage.",
     "alternatives": [
       "gemini-4-neon",
       "chatgpt",
@@ -9471,6 +9471,208 @@
     "source": "submission",
     "addedAt": "2026-12-01",
     "logo": "/logos/the-engine.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "obvious",
+    "name": "Obvious",
+    "url": "https://www.obvious.ai/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid ($199/seat/mo)",
+    "verdict": "A software factory for agent-written code: you set standards, approve a Blueprint, and specialist agents prototype, build, QA and open pull requests with evidence (recordings, tests, traces, a risk checklist) for you to sign. It was #1 on the 1 Dec 2026 Product Hunt daily board (score 301, 55 comments) when checked on 2 Dec 2026. Pricing checked that day on obvious.ai/pricing: Standard is $199 per seat per month with 1x Fusion usage and 100 GB storage; Pro is $499 per seat per month with 5x Fusion usage. After the included Fusion allowance you can keep going on other models and pay API rates; extra usage is optional. Every new workspace gets one shared 7-day trial of Standard or Pro; invited collaborators join that same trial and do not automatically become paid seats. Enterprise is custom. The Pro page also states up to $1M liability coverage for code carrying the Obvious Seal, including when no human reviewer is present — that is a vendor claim; we did not read a public insurance policy. The site states ISO 27001 and SOC 2 Type II.",
+    "useThisIf": "you want agents to ship against a written blueprint with QA evidence you can review, and a 7-day trial is enough to try a $199 or $499 per-seat plan.",
+    "alternatives": [
+      "claude-code",
+      "cursor",
+      "harness"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-02",
+    "logo": "/logos/obvious.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "one",
+    "name": "One",
+    "url": "https://www.withone.ai/",
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "freemium",
+    "verdict": "A connection and audit layer for AI agents: connect each app once, then agents act through that connection with scoping and logs. The homepage on 2 Dec 2026 described verified knowledge of 160,941+ tools across 1,112+ platforms, plus a CLI, MCP, and event relay. It was #2 on the 1 Dec 2026 Product Hunt daily board (score 266, 37 comments) when checked on 2 Dec 2026. Organization schema on the site names One Systems, Inc., and lists former names Pica, IntegrationOS, Event.dev and Buildable. Pricing checked 2 Dec 2026 on withone.ai/pricing: every plan includes every platform, unlimited connected agents, and 1M requests a month. Free is $0 (20 requests per minute); Starter is $29/month (100 requests per minute); Pro is $199/month (500 requests per minute); Enterprise is custom. Past 1M requests, Free and Starter sell another 1M for $20; Pro meters at $0.00002 a request, which the page says is the same $20 per million. The pricing schema on that page was dateModified 2026-10-09, so the price list predates this Product Hunt launch.",
+    "useThisIf": "you want one owned, logged connection from your agents to many apps, and the free 1M-request plan is enough to try it.",
+    "alternatives": [
+      "composio-instant",
+      "n8n",
+      "zapier"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-02",
+    "logo": "/logos/one.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "hexby",
+    "name": "Hexby",
+    "url": "https://hexby.ai/",
+    "category": "design",
+    "useCases": [
+      "design",
+      "coding"
+    ],
+    "pricing": "free",
+    "verdict": "A visual workspace that maps your existing frontend codebase so you can inspect pages and components, refine UI with the coding agents you already use, and hand changes back as pull requests. The site says you can open a project from GitHub, GitLab, Lovable, Bolt or a local folder (and names Bitbucket, Replit, Base44, Rocket and v0 as further sources), and work with Claude Code, Codex, Cursor, Gemini or Copilot on React, Next.js, HTML/CSS, Vue, Angular and React Native. It was #6 on the 1 Dec 2026 Product Hunt daily board (score 121, 33 comments) when checked on 2 Dec 2026. Pricing checked that day on hexby.ai/pricing: free during beta, no card, no seat limit. Hexby does not sell model usage; tokens stay on your existing agent or provider account. The FAQ says they will say so before anything is charged, and that a paid Hexby plan, if it arrives, will be a separate line from your AI provider bill. The site footer names Locofy Pte. Ltd.",
+    "useThisIf": "you want to design and review UI on the real codebase with Claude Code, Codex or Cursor, and a no-card beta is enough to try it.",
+    "alternatives": [
+      "figma",
+      "magic-patterns",
+      "v0"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-02",
+    "logo": "/logos/hexby.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "recpix",
+    "name": "RecPix",
+    "url": "https://recpix.app/",
+    "category": "video",
+    "useCases": [
+      "video",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "operatingSystem": "macOS 15+",
+    "verdict": "A Mac app and local MCP server that has your coding agent click through a product, narrate a voiceover, zoom with the script, caption it and export a tutorial — no camera or mic required. The site says it works with Claude Code, Codex, Cursor, Gemini and Windsurf, runs recording and the bundled voices on the Mac, and can use your ElevenLabs, OpenAI or Sarvam key if you want a cloud voice. Pricing checked 2 Dec 2026 on recpix.app: download is free on macOS 15+; you get 3 videos free, then $49 once for unlimited videos on two Macs, with a 14-day no-questions refund and no \"Made with RecPix\" mark after purchase. The page compares that one-time price with Screen Studio's $29/month, \"checked November 2026.\" It was #10 on the 1 Dec 2026 Product Hunt daily board (score 89, 12 comments). A later maker post the same day said launch-day comments were shipped that night: retake a single changed step, and record Mac apps as well as websites. Example metrics on the homepage (about 2 minutes, zero manual edits) are the maker's, measured on nine examples with Claude Code (Opus 5.5) and RecPix 0.9.15.",
+    "useThisIf": "you want product tutorial videos from a prompt on a Mac, and three free videos or a $49 one-time licence is enough.",
+    "alternatives": [
+      "descript",
+      "heygen"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-02",
+    "logo": "/logos/recpix.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "step-5",
+    "name": "Step 5",
+    "url": "https://www.stepfun.com/step-5/",
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (API)",
+    "verdict": "StepFun's flagship API model for agentic work, released 1 Dec 2026. The official post and product page say it is the successor to Step 5 Preview (an early build was also shown as HungerG). Platform docs checked 2 Dec 2026 list model id step-5, a 1M-token context window, text, image and video input, text output, a 64K max output, tool calling, structured output, prompt caching, and reasoning effort settings low, medium, high, xhigh and max. Pricing checked that day on platform.stepfun.ai/docs/en/guides/pricing/details: $1.00 per 1M input tokens on a cache miss, $0.10 on a cache hit, and $2.70 per 1M output tokens, the same list prices as step-5-preview; output billing includes reasoning tokens. The official page says it is available today through the StepFun API; a same-day @StepFun_ai post said it was also live on OpenRouter as stepfun/step-5. StepFun says it scores 40 on the Artificial Analysis Intelligence Index, up from 29 for Preview, and that across its evaluation suite it used 53% fewer output tokens per task and cut weighted average API cost per task by 36% versus Preview — treat those as StepFun's figures (they cite Artificial Analysis for the index). We did not find an official open-weights release for Step 5 itself.",
+    "useThisIf": "you want a multimodal, 1M-context flagship for coding and long agent jobs at StepFun's $1 / $2.70 per million token list price.",
+    "alternatives": [
+      "claude",
+      "gemini",
+      "qwen4-max"
+    ],
+    "source": "x",
+    "addedAt": "2026-12-02",
+    "logo": "/logos/step-5.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "relai",
+    "name": "RELAI Agent Eval Loop",
+    "url": "https://relai.ai/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "verdict": "An open-source plugin that builds evals from your traces, pull requests, docs and risks, freezes graders, and uses the suite to improve coding-agent instructions and setups. The site gives install paths for Claude Code, Codex, Cursor and GitHub Copilot, and says evals are plain files in your repo in Harbor's task format — no account, no hosted platform, your own model keys. Licence is Apache 2.0. It was #4 on the 1 Dec 2026 Product Hunt daily board (score 160, 25 comments) when checked on 2 Dec 2026. The GitHub API on that day reported relai-ai/agent-eval-loop at 94 stars, created 11 Nov 2026, last push 1 Dec 2026, homepage https://relai.ai. Pass-rate and cost-reduction figures on the marketing site are the vendor's; we did not re-run those evals.",
+    "useThisIf": "you want evals from your own PRs and traces, kept as files in the repo, for Claude Code, Codex or Cursor, and you are fine running an Apache 2.0 plugin yourself.",
+    "alternatives": [
+      "testsprite"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-02",
+    "logo": "/logos/relai.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "cv-objective",
+    "name": "CV Objective",
+    "url": "https://cvobjective.com/",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "writing"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI resume, ATS-check and cover-letter workspace from Silverline Technologies LLC. You describe your experience in a chat (or upload), and the site says it writes only from what you share, then checks the resume against a job description and can draft a matching cover letter. Pricing checked 2 Dec 2026 on cvobjective.com/pricing: Free is $0 with no credit card — 1 resume draft, 1 cover letter draft, ATS checks in the workspace, and 2 resume PDF downloads in total. Pro is $19.99/month, cancel anytime, with up to 20 saved resumes, 30 saved cover letters, and unlimited PDF and DOCX downloads. Lifetime is $129 one-time for the same paid features and no subscription. Privacy, terms, about and contact pages are live; contact is support@cvobjective.com. Submitted by the maker; passed our read-only safety check (HTTPS 200 at cvobjective.com with no redirects, privacy, terms, contact, honest free tier). The cvobjective.com domain was registered 24 Apr 2026.",
+    "useThisIf": "you want one workspace to chat-build a resume from your real experience, check it against a job description, and draft a matching cover letter, and two free PDF downloads are enough to try it before paying.",
+    "alternatives": [
+      "mock-interview-practice",
+      "ai-job-search",
+      "chatgpt"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-02",
+    "logo": "/logos/cv-objective.png",
     "affiliateUrl": null,
     "featured": false,
     "buzz": {

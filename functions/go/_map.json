@@ -48,7 +48,7 @@
  "cursor": "https://cursor.com",
  "github-copilot": "https://github.com/features/copilot",
  "windsurf": "https://windsurf.com",
- "claude-code": "https://www.anthropic.com/claude-code",
+ "claude-code": "https://claude.com/product/claude-code",
  "aider": "https://aider.chat",
  "v0": "https://v0.dev",
  "bolt": "https://bolt.new",
@@ -343,5 +343,15 @@
  "recpix": "https://recpix.app/",
  "step-5": "https://www.stepfun.com/step-5/",
  "relai": "https://relai.ai/",
- "cv-objective": "https://cvobjective.com/"
+ "cv-objective": "https://cvobjective.com/",
+ "amazon-ergo": "https://www.aboutamazon.com/amazon-ergo",
+ "landbase": "https://www.landbase.com/",
+ "readywhen": "https://readywhen.ai/",
+ "thrivea": "https://thrivea.com/",
+ "molmoweb-2": "https://allenai.org/blog/molmoweb2",
+ "pageree": "https://pageree.com/",
+ "voxily": "https://www.getvoxily.com/",
+ "scribora": "https://www.scribora.ai/",
+ "cloudgpu": "https://cloudgpu.app/",
+ "autoresearch": "https://autoresearch.me/en/"
 }

@@ -343,5 +343,15 @@
   "recpix": "(recpix OR url:recpix.app) -is:retweet",
   "step-5": "((\"step 5\" (stepfun OR @StepFun_ai OR hungerg)) OR url:stepfun.com/step-5 OR \"stepfun/step-5\" OR \"model id step-5\") -is:retweet",
   "relai": "((relai (eval OR \"eval loop\" OR agent OR plugin OR apache)) OR url:relai.ai OR \"agent-eval-loop\" OR \"RELAI Agent Eval Loop\") -is:retweet",
-  "cv-objective": "(cvobjective OR \"CV Objective\" OR \"cv objective\" OR url:cvobjective.com OR @CVobjective) -is:retweet"
+  "cv-objective": "(cvobjective OR \"CV Objective\" OR \"cv objective\" OR url:cvobjective.com OR @CVobjective) -is:retweet",
+  "amazon-ergo": "(\"Amazon Ergo\" OR \"amazon ergo\" OR url:aboutamazon.com OR (Ergo (Amazon OR Bedrock OR Trainium OR \"open-weight\" OR \"open weights\"))) -is:retweet",
+  "landbase": "(url:landbase.com OR @landbase OR \"landbase.com\" OR (Landbase (agent OR agents OR MCP OR credits OR \"company data\"))) -is:retweet",
+  "readywhen": "(readywhen OR url:readywhen.ai OR @readywhen) -is:retweet",
+  "thrivea": "(thrivea OR url:thrivea.com) -is:retweet",
+  "molmoweb-2": "(MolmoWeb OR \"Molmo Web\" OR molmoweb OR url:allenai.org OR (allenai MolmoWeb)) -is:retweet",
+  "pageree": "(pageree OR url:pageree.com) -is:retweet",
+  "voxily": "(voxily OR url:getvoxily.com) -is:retweet",
+  "scribora": "(scribora OR url:scribora.ai) -is:retweet",
+  "cloudgpu": "(url:cloudgpu.app OR \"cloudgpu.app\") -is:retweet",
+  "autoresearch": "(url:autoresearch.me OR \"autoresearch.me\") -is:retweet"
 }

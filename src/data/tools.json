@@ -1353,7 +1353,7 @@
   {
     "slug": "claude-code",
     "name": "Claude Code",
-    "url": "https://www.anthropic.com/claude-code",
+    "url": "https://claude.com/product/claude-code",
     "affiliateUrl": null,
     "category": "coding",
     "useCases": [
@@ -1361,11 +1361,13 @@
       "agents"
     ],
     "pricing": "paid",
-    "verdict": "Terminal-based coding agent that edits and runs your repo.",
-    "useThisIf": "you prefer the command line and big refactors.",
+    "verdict": "Anthropic's coding agent: you hand it a bug fix, test, or longer migration, set its permissions, and steer it from a desktop app, the terminal, an IDE, Slack, or the web. The product page checked 3 Dec 2026 lists macOS, Linux and Windows, plus terminal, web, iOS, Android, GitHub, VS Code, JetBrains and Slack. Pricing checked that day on claude.com/pricing: Claude Code is included in all paid Claude plans and shares the same usage pool as Claude chat; it is not included on Free. Pro is $20/month, or $17/month when billed annually ($200 up front). Max is $100/month, with 5x Pro usage every 5 hours and every week and $100/month in API credits. Ultra is $200/month, with 10x Pro weekly usage, no 5-hour limit, and $200/month in API credits. Team standard seats are $20 per seat per month billed annually or $25 billed monthly; premium seats are $100 / $125. Enterprise is $20 per seat per month billed annually (20-seat minimum) plus usage at API rates. The previous URL www.anthropic.com/claude-code now redirects here.",
+    "useThisIf": "you want a coding agent in the terminal, IDE, Slack or the web, and you already pay for a Claude plan (or will).",
     "alternatives": [
       "cursor",
-      "aider"
+      "aider",
+      "github-copilot",
+      "codex"
     ],
     "source": "seed",
     "addedAt": "2025-02-24",
@@ -9673,6 +9675,287 @@
     "source": "submission",
     "addedAt": "2026-12-02",
     "logo": "/logos/cv-objective.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "amazon-ergo",
+    "name": "Amazon Ergo",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Amazon Frontier Model Research's open-weights mixture-of-experts model for software engineering and agent work, announced 1 Dec 2026. The official post checked 3 Dec 2026 says it has 1.1 trillion parameters in total and uses 55 billion per token, with a 1M-token context window and a 128K max output. On Amazon Bedrock, served on AWS Trainium3, Amazon lists $1 per million input tokens, $0.03 for cached input, and $3 per million output tokens, and more than 400 output tokens per second; a Turbo mode on Trainium3SR is in limited preview at 2,200 output tokens per second, with Turbo pricing still to be announced. Amazon says prompts and outputs on Bedrock have zero data retention and are not used to train models. The same post says you can download the weights from Hugging Face and run them with SGLang or vLLM, or fine-tune on SageMaker, and that it works with Claude Code, Codex, OpenCode and Kiro. Benchmark figures on that page (including DeepSWE, FrontierSWE v2 and Terminal-Bench 4.0) are Amazon's; we did not re-run them. It was also listed on the 2 Dec 2026 Product Hunt daily board.",
+    "useThisIf": "you want Amazon's open-weights coding model on Bedrock at $1 / $3 per million tokens, or to run the weights yourself with vLLM or SGLang.",
+    "alternatives": [
+      "claude",
+      "gemini",
+      "step-5"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/amazon-ergo.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "landbase",
+    "name": "Landbase",
+    "url": "https://www.landbase.com/",
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "A people and company data layer for AI agents, pitched as structured records on 800 million people and 40 million companies that you can search, qualify and enrich through MCP or a CLI. Pricing checked 3 Dec 2026 on landbase.com/pricing: every new account gets 1,000 free credits with no credit card. Personal is $49 per month for 1,000 credits (about 1,000 verified emails or 100 verified mobiles); Business is $499 per month for 15,000 credits; Enterprise is custom. Add-on credits are $0.049 each on Personal and $0.0333 on Business. The same page lists per-action costs (search about 25–50 credits, email enrichment 1 credit, phone enrichment 10 credits) and says unverified misses are not charged. Privacy and terms links are on the site; the company lists 616 Ramona St, Suite 101, Palo Alto, CA 94301. It was #4 on the 2 Dec 2026 Product Hunt daily board (score 187, 47 comments) when checked 3 Dec 2026. The 800 million / 40 million figures are the vendor's.",
+    "useThisIf": "you want a credit-based people and company data API or MCP for an agent, and 1,000 free credits are enough to try it before a $49 or $499 month.",
+    "alternatives": [
+      "chatgpt"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/landbase.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "readywhen",
+    "name": "readywhen",
+    "url": "https://readywhen.ai/",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "free",
+    "verdict": "An iPhone personal assistant for hands-on business owners, from Oliva Health Limited in London (founders Huw Slater and Sançar Sahin). You call it, message it, voice-note it or email it; the site says it drafts the chase, the reply or the brief and waits for your OK before anything goes out. The FAQ checked 3 Dec 2026 (last updated 13 Nov 2026) says it is free to use for now, that paid plans have not launched, and that you do not need a credit card to start. Sign-up sends you to the iPhone app on the App Store. The homepage also claims it works with 1,400+ tools — treat that count as the vendor's. It was #2 on the 2 Dec 2026 Product Hunt daily board (score 234, 26 comments) when checked 3 Dec 2026.",
+    "useThisIf": "you run a small business from your iPhone and want a PA that drafts follow-ups but will not send anything until you approve it, and you are fine using it while it is still free.",
+    "alternatives": [
+      "chatgpt",
+      "claude"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/readywhen.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "thrivea",
+    "name": "Thrivea",
+    "url": "https://thrivea.com/",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "An AI-era HRIS that starts with Core HR (people records, org chart, documents and communications) and adds modules such as Time Off, Performance and Hiring. Pricing checked 3 Dec 2026 on thrivea.com/pricing, with the currency set to USD: Core HR is $0 for teams of up to 30 employees, no credit card and no demo required. Above that, Core HR Growth is $5 per employee per month. Optional modules listed on the same page include Time Off at $1 per employee per month and Performance at $2 per employee per month. The site says hiring stays free regardless of team size, and that you can ask Claude, ChatGPT, Slack or Thrivea's Pops to help build onboarding. It was #3 on the 2 Dec 2026 Product Hunt daily board (score 214, 60 comments) when checked 3 Dec 2026.",
+    "useThisIf": "you want a people-ops system that is free up to 30 employees, with paid Core HR at $5 per employee per month after that, and optional time-off and performance modules.",
+    "alternatives": [
+      "notion"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/thrivea.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "molmoweb-2",
+    "name": "MolmoWeb 2",
+    "url": "https://allenai.org/blog/molmoweb2",
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "open-source",
+    "verdict": "Ai2's open visual web-agent family, released 2 Dec 2026, with model weights and training data in three sizes from a compact 4B model to a 27B model, plus a technical report, data-generation pipeline, training code and evaluation harness. The announcement says the agents use the same pages and controls a person would, and that reinforcement learning plus safety training improved long-horizon browsing. Ai2's own evaluations, checked 3 Dec 2026, say MolmoWeb 2 27B perfectly completes 46.0% of complex tasks on Odysseys, ahead of Claude Opus 4.6's reported 44.5%, that refusal of harmful requests on WebTailBench-Refusals is 95.5%, and that Online-Mind2Web success for the 27B model rose from 64.8% after supervised fine-tuning to 75.3% after RL — treat those as Ai2's figures; we did not re-run them. The GitHub API on 3 Dec 2026 reported allenai/molmoweb at 617 stars.",
+    "useThisIf": "you want an open visual web agent you can run and adapt yourself, from 4B up to 27B, and you are comfortable starting from Ai2's weights, data and training code.",
+    "alternatives": [
+      "claude",
+      "chatgpt"
+    ],
+    "source": "x",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/molmoweb-2.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "pageree",
+    "name": "Pageree",
+    "url": "https://pageree.com/",
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Lets ChatGPT, Claude or another assistant you already use publish a landing page with a working form, then read section-by-section visitor data and propose one change that you approve before it goes live. Pricing checked 3 Dec 2026 on pageree.com/pricing: Free is $0 with no card, for up to 3 pages and unlimited form submissions. Solo is $5/month or $50 billed yearly; Personal is $20/month or $200 yearly; Pro is $40/month or $400 yearly. A team plan is listed at $40/seat as coming soon. Privacy, terms and a data-processing agreement are live; the operator named on those pages is Aleksandr Shelestov PR JustOneDev in Belgrade, Serbia, with support@pageree.com. Passed our read-only safety check (HTTPS 200 at pageree.com with no redirects, privacy, terms, contact). The pageree.com domain was registered 18 Aug 2026.",
+    "useThisIf": "you want an assistant you already use to publish a small landing page and form, and three free pages with no card are enough to try it.",
+    "alternatives": [
+      "chatgpt",
+      "claude"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/pageree.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "voxily",
+    "name": "Voxily",
+    "url": "https://www.getvoxily.com/",
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "writing"
+    ],
+    "pricing": "freemium",
+    "verdict": "A desktop Chrome extension that drafts social replies in your voice on X, LinkedIn, Threads, Reddit and Facebook, using saved writing examples. You edit and send each reply yourself. Pricing checked 3 Dec 2026 on getvoxily.com: Free is $0 forever, with no credit card, and includes three AI replies per day. Pro is $12.99 per month (an annual option is offered on the same page) and adds higher volume plus personas, Feed Queue and Follow-Up Tracker. Privacy and terms are live; contact is support@getvoxily.com. Passed our read-only safety check (HTTPS 200 at getvoxily.com with no redirects, privacy, terms, contact). The getvoxily.com domain was registered 3 Apr 2026.",
+    "useThisIf": "you want in-box AI reply drafts that start from your own writing samples, and three free replies a day are enough to try it before $12.99 a month.",
+    "alternatives": [
+      "chatgpt",
+      "claude"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/voxily.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "scribora",
+    "name": "Scribora",
+    "url": "https://www.scribora.ai/",
+    "category": "productivity",
+    "useCases": [
+      "writing",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Turns notes, interviews, transcripts and other sources you already have into an editable ebook outline and chapter drafts, then exports PDF or EPUB. Pricing checked 3 Dec 2026 on scribora.ai/pricing: the Free plan is $0 with no credit card, 15 credits per month, one ebook project, and an outline plus two sample chapters. Starter is $29/month plus tax for 150 credits and up to three ebook projects; Pro is $79/month plus tax for 700 credits, seven projects, and multi-pass writing. One-time book prices were still loading on that page when we checked, so they are not quoted here. Privacy and terms are live. Passed our read-only safety check (HTTPS 200 at scribora.ai with no redirects, privacy, terms, contact). The scribora.ai domain was registered 26 Jan 2026. The site's '66+ books written with Scribora' figure is the vendor's.",
+    "useThisIf": "you already have notes or transcripts and want a source-first ebook outline and sample chapters for free before paying $29 or $79 a month to finish and export.",
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "copy-ai"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/scribora.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "cloudgpu",
+    "name": "CloudGPU",
+    "url": "https://cloudgpu.app/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid",
+    "verdict": "A public-beta GPU rental and model-API platform billed from one prepaid balance, with an OpenAI-compatible gateway and an MCP server so an agent can get a quote and run an approved job under a budget. Pricing checked 3 Dec 2026 on cloudgpu.app/pricing includes hourly GPU rates such as RTX 2080 at $0.15/hr, RTX 4090 24G at $0.39/hr, RTX 5090 32G at $0.69/hr, A100 80G at $1.59/hr, and H100 80G at $3.46/hr (spot and other cards are listed too). Privacy and terms are live; contact is support@cloudgpu.app. The privacy policy says card numbers are entered on the processor's checkout page, not on cloudgpu.app, and that USDT (TRC-20) is also accepted as a top-up method. Passed our read-only safety check (HTTPS 200 at cloudgpu.app with no redirects, privacy, terms, contact). The cloudgpu.app domain was registered 15 Apr 2026.",
+    "useThisIf": "you want prepaid GPU hours or an OpenAI-compatible model API, including an MCP path with a spending cap, and you are fine using a public beta.",
+    "alternatives": [
+      "chatgpt",
+      "claude"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/cloudgpu.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "autoresearch",
+    "name": "AutoResearch",
+    "url": "https://autoresearch.me/en/",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "A private-beta research workspace that takes a question, searches the literature, runs experiments against baselines, checks which claims the data support, and drafts a paper with LaTeX and code. The site checked 3 Dec 2026 lists OpenAlex, Crossref, arXiv and Semantic Scholar among literature sources, and says access needs admin approval, with 5,000 starter credits for approved members as a limited allowance. Pricing is not announced. Privacy policy, terms of service and a contact form are on the site (rendered in the web app); contact is support@autoresearch.me. Passed our read-only safety check (HTTPS 200 at autoresearch.me with no hijack redirects, privacy, terms, contact). The autoresearch.me domain was registered 23 Sep 2026.",
+    "useThisIf": "you want a private-beta, approval-gated research-to-paper workspace and are fine waiting on unpublished pricing after the starter credits.",
+    "alternatives": [
+      "chatgpt",
+      "perplexity",
+      "claude"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-03",
+    "logo": "/logos/autoresearch.png",
     "affiliateUrl": null,
     "featured": false,
     "buzz": {

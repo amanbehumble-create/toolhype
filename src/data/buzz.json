@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-12-02T01:28:20.209Z",
+ "computedAt": "2026-12-03T01:21:40.164Z",
  "method": "v1",
  "tools": {
   "inbox-zero": {
@@ -12344,6 +12344,428 @@
    "topPosts": [],
    "sampleAsOf": "2026-12-02T01:28:20.209Z",
    "computedAt": "2026-12-02T01:28:20.209Z"
+  },
+  "amazon-ergo": {
+   "status": "live",
+   "query": "(\"Amazon Ergo\" OR \"amazon ergo\" OR url:aboutamazon.com OR (Ergo (Amazon OR Bedrock OR Trainium OR \"open-weight\" OR \"open weights\"))) -is:retweet",
+   "mentions24h": 6406,
+   "mentions7d": 9439,
+   "priorDailyAvg": 507.8,
+   "velocity": 12.61,
+   "daily": [
+    10,
+    15,
+    13,
+    15,
+    17,
+    2963,
+    6406
+   ],
+   "peakDay": 6406,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 1986,
+    "reposts": 230,
+    "replies": 94
+   },
+   "parts": {
+    "volume": 39.7,
+    "velocity": 25,
+    "engagement": 17.3
+   },
+   "score": 82,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2127891087670878264",
+     "url": "https://x.com/AWSOpen/status/2127891087670878264",
+     "author": "AWSOpen",
+     "text": "Introducing Amazon Ergo, our new frontier open weight model for software engineering and agentic workflows.\n\nErgo ranks first among U.S. open weight models on all seven coding benchmarks we report, including 74.2% on…",
+     "created_at": "2026-12-01T22:22:24.000Z",
+     "likes": 1803,
+     "reposts": 218,
+     "replies": 46,
+     "views": 49520,
+     "quotes": 34
+    },
+    {
+     "id": "2127801944001466546",
+     "url": "https://x.com/aitrackerbot/status/2127801944001466546",
+     "author": "aitrackerbot",
+     "text": "SPOTTED EARLY IN OFFICIAL AWS BEDROCK DOCS: Amazon Ergo-1.0, a new 1.1T open-weight frontier coding model from Amazon.\n\nSpecs from the live Bedrock model card ahead of the re:Invent keynote:\n- 1.1T total / 55B active…",
+     "created_at": "2026-12-01T16:28:10.000Z",
+     "likes": 110,
+     "reposts": 5,
+     "replies": 11,
+     "views": 6093,
+     "quotes": 4
+    }
+   ],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "landbase": {
+   "status": "live",
+   "query": "(url:landbase.com OR @landbase OR \"landbase.com\" OR (Landbase (agent OR agents OR MCP OR credits OR \"company data\"))) -is:retweet",
+   "mentions24h": 117,
+   "mentions7d": 118,
+   "priorDailyAvg": 0.2,
+   "velocity": 117,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    117
+   ],
+   "peakDay": 117,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 1201,
+    "reposts": 171,
+    "replies": 173
+   },
+   "parts": {
+    "volume": 20.8,
+    "velocity": 25,
+    "engagement": 16.6
+   },
+   "score": 62,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2128193205040816246",
+     "url": "https://x.com/DocumentingAGI/status/2128193205040816246",
+     "author": "DocumentingAGI",
+     "text": "Landbase is now live inside Grok and any MCP agent.\n\nIt gives agents the data layer beyond the web - connecting them to 800M+ people, 40M+ companies, and your own data so they can compute ranked answers instead of just…",
+     "created_at": "2026-12-02T18:22:54.000Z",
+     "likes": 213,
+     "reposts": 14,
+     "replies": 7,
+     "views": 13181,
+     "quotes": 4
+    },
+    {
+     "id": "2128191110426345477",
+     "url": "https://x.com/abxxai/status/2128191110426345477",
+     "author": "abxxai",
+     "text": "Web search finds pages. It doesn't tell you who's hiring, who left or which teams are growing.\n\nLandbase is the data layer for that. It plugs into Claude, Codex, Cursor or any MCP agent. Then it computes the answer…",
+     "created_at": "2026-12-02T18:14:35.000Z",
+     "likes": 63,
+     "reposts": 24,
+     "replies": 17,
+     "views": 14060,
+     "quotes": 0
+    },
+    {
+     "id": "2128192175414407630",
+     "url": "https://x.com/MAXdeg0/status/2128192175414407630",
+     "author": "MAXdeg0",
+     "text": "what if your AI agent could find your next 50 potential customers without hours of manual research?\n\nthat’s what Landbase is bringing to the table.\n\n→ access data on 800M+ people and 40M+ companies\n\n→ connect directly…",
+     "created_at": "2026-12-02T18:18:49.000Z",
+     "likes": 72,
+     "reposts": 0,
+     "replies": 7,
+     "views": 13586,
+     "quotes": 1
+    }
+   ],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "readywhen": {
+   "status": "live",
+   "query": "(readywhen OR url:readywhen.ai OR @readywhen) -is:retweet",
+   "mentions24h": 9,
+   "mentions7d": 10,
+   "priorDailyAvg": 0.2,
+   "velocity": 9,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    9
+   ],
+   "peakDay": 9,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 10,
+    "likes": 13,
+    "reposts": 0,
+    "replies": 12
+   },
+   "parts": {
+    "volume": 10.4,
+    "velocity": 12.5,
+    "engagement": 7.9
+   },
+   "score": 31,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "thrivea": {
+   "status": "live",
+   "query": "(thrivea OR url:thrivea.com) -is:retweet",
+   "mentions24h": 5,
+   "mentions7d": 5,
+   "priorDailyAvg": 0,
+   "velocity": 5,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   "peakDay": 5,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 5,
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1
+   },
+   "parts": {
+    "volume": 7.8,
+    "velocity": 9.7,
+    "engagement": 5.6
+   },
+   "score": 23,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "molmoweb-2": {
+   "status": "live",
+   "query": "(MolmoWeb OR \"Molmo Web\" OR molmoweb OR url:allenai.org OR (allenai MolmoWeb)) -is:retweet",
+   "mentions24h": 186,
+   "mentions7d": 243,
+   "priorDailyAvg": 9.5,
+   "velocity": 19.49,
+   "daily": [
+    3,
+    1,
+    0,
+    0,
+    11,
+    42,
+    186
+   ],
+   "peakDay": 186,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 28,
+    "reposts": 1,
+    "replies": 14
+   },
+   "parts": {
+    "volume": 23.9,
+    "velocity": 25,
+    "engagement": 8.9
+   },
+   "score": 58,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "pageree": {
+   "status": "live",
+   "query": "(pageree OR url:pageree.com) -is:retweet",
+   "mentions24h": 4,
+   "mentions7d": 11,
+   "priorDailyAvg": 1.2,
+   "velocity": 3.41,
+   "daily": [
+    2,
+    0,
+    0,
+    0,
+    4,
+    1,
+    4
+   ],
+   "peakDay": 4,
+   "peakDaysAgo": 2,
+   "sample": {
+    "posts": 11,
+    "likes": 9,
+    "reposts": 0,
+    "replies": 4
+   },
+   "parts": {
+    "volume": 10.8,
+    "velocity": 7.7,
+    "engagement": 6.3
+   },
+   "score": 25,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "voxily": {
+   "status": "live",
+   "query": "(voxily OR url:getvoxily.com) -is:retweet",
+   "mentions24h": 1,
+   "mentions7d": 2,
+   "priorDailyAvg": 0.2,
+   "velocity": 1,
+   "daily": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 2,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1
+   },
+   "parts": {
+    "volume": 4.8,
+    "velocity": 0,
+    "engagement": 2.4
+   },
+   "score": 7,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "scribora": {
+   "status": "live",
+   "query": "(scribora OR url:scribora.ai) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 2,
+   "priorDailyAvg": 0.3,
+   "velocity": 0,
+   "daily": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 2,
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1
+   },
+   "parts": {
+    "volume": 4.8,
+    "velocity": 0,
+    "engagement": 3.5
+   },
+   "score": 8,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "cloudgpu": {
+   "status": "live",
+   "query": "(url:cloudgpu.app OR \"cloudgpu.app\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "autoresearch": {
+   "status": "live",
+   "query": "(url:autoresearch.me OR \"autoresearch.me\") -is:retweet",
+   "mentions24h": 10,
+   "mentions7d": 21,
+   "priorDailyAvg": 1.8,
+   "velocity": 5.43,
+   "daily": [
+    1,
+    1,
+    1,
+    2,
+    6,
+    0,
+    10
+   ],
+   "peakDay": 10,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 21,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 13.4,
+    "velocity": 13,
+    "engagement": 0
+   },
+   "score": 26,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-03T01:21:40.164Z",
+   "computedAt": "2026-12-03T01:21:40.164Z"
   }
  }
 }

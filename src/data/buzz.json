@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-12-03T01:21:40.164Z",
+ "computedAt": "2026-12-04T01:35:19.287Z",
  "method": "v1",
  "tools": {
   "inbox-zero": {
@@ -12766,6 +12766,368 @@
    "topPosts": [],
    "sampleAsOf": "2026-12-03T01:21:40.164Z",
    "computedAt": "2026-12-03T01:21:40.164Z"
+  },
+  "gemini-4-live": {
+   "status": "live",
+   "query": "(\"Gemini 4 Live\" OR \"Gemini 4 Live Translate\" OR \"gemini-4-live\") -is:retweet",
+   "mentions24h": 2769,
+   "mentions7d": 4249,
+   "priorDailyAvg": 246.7,
+   "velocity": 11.23,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1480,
+    2769
+   ],
+   "peakDay": 2769,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 11700,
+    "reposts": 915,
+    "replies": 607
+   },
+   "parts": {
+    "volume": 36.3,
+    "velocity": 25,
+    "engagement": 21.1
+   },
+   "score": 82,
+   "label": "hype",
+   "viral": true,
+   "topPosts": [
+    {
+     "id": "2128176058906399018",
+     "url": "https://x.com/sundarpichai/status/2128176058906399018",
+     "author": "sundarpichai",
+     "text": "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate.\n\nGemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.\n\nGemini…",
+     "created_at": "2026-12-02T17:14:46.000Z",
+     "likes": 11482,
+     "reposts": 891,
+     "replies": 580,
+     "views": 701075,
+     "quotes": 362
+    },
+    {
+     "id": "2128188408153710648",
+     "url": "https://x.com/ChanduThota/status/2128188408153710648",
+     "author": "ChanduThota",
+     "text": "Excited to bring Gemini 4 Live Translate to Google Meet today - part of our launch of Gemini 4 Live and Gemini 4 Live Translate! 🚀\n\nThis update brings fast (sub 2 sec) live translation in Meet across 63 languages and…",
+     "created_at": "2026-12-02T18:03:50.000Z",
+     "likes": 195,
+     "reposts": 19,
+     "replies": 20,
+     "views": 17123,
+     "quotes": 6
+    }
+   ],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "hicreator": {
+   "status": "live",
+   "query": "(hicreator OR url:hicreator.ai OR \"hiCreator\") -is:retweet",
+   "mentions24h": 27,
+   "mentions7d": 27,
+   "priorDailyAvg": 0,
+   "velocity": 27,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    27
+   ],
+   "peakDay": 27,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 41,
+    "reposts": 6,
+    "replies": 34
+   },
+   "parts": {
+    "volume": 14.5,
+    "velocity": 18.1,
+    "engagement": 10.5
+   },
+   "score": 43,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "telegram-dictator": {
+   "status": "live",
+   "query": "(\"Telegram Dictator\" OR url:macos-beta.telegram.org/dictator OR github.com/TelegramMessenger/Dictator) -is:retweet",
+   "mentions24h": 93,
+   "mentions7d": 148,
+   "priorDailyAvg": 9.2,
+   "velocity": 10.11,
+   "daily": [
+    0,
+    2,
+    0,
+    0,
+    2,
+    51,
+    93
+   ],
+   "peakDay": 93,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 24,
+    "likes": 348,
+    "reposts": 21,
+    "replies": 78
+   },
+   "parts": {
+    "volume": 21.7,
+    "velocity": 24.7,
+    "engagement": 13.8
+   },
+   "score": 60,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "createos": {
+   "status": "live",
+   "query": "(CreateOS OR url:createos.sh OR \"CreateOS Sandbox\") -is:retweet",
+   "mentions24h": 36,
+   "mentions7d": 49,
+   "priorDailyAvg": 2.2,
+   "velocity": 16.62,
+   "daily": [
+    0,
+    0,
+    0,
+    5,
+    6,
+    2,
+    36
+   ],
+   "peakDay": 36,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 150,
+    "reposts": 19,
+    "replies": 46
+   },
+   "parts": {
+    "volume": 17,
+    "velocity": 19.6,
+    "engagement": 12.4
+   },
+   "score": 49,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "pagent": {
+   "status": "live",
+   "query": "(pagent OR url:pagent.ai) -is:retweet",
+   "mentions24h": 26,
+   "mentions7d": 112,
+   "priorDailyAvg": 14.3,
+   "velocity": 1.81,
+   "daily": [
+    17,
+    17,
+    9,
+    22,
+    13,
+    8,
+    26
+   ],
+   "peakDay": 26,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 147,
+    "reposts": 5,
+    "replies": 9
+   },
+   "parts": {
+    "volume": 20.5,
+    "velocity": 7.7,
+    "engagement": 11.3
+   },
+   "score": 39,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2126808092440707110",
+     "url": "https://x.com/jeoleejolly/status/2126808092440707110",
+     "author": "jeoleejolly",
+     "text": "Ayoko sana nagcocomment as much as possible about sa ugali ni Shea pero sya yung nagsabi sa confe na \"binabata\" sya sa pagent at ayaw nya ng ganung feeling pero ginagawa nya naman sa iba??? \n\nProjection yan te,…",
+     "created_at": "2026-11-28T22:38:58.000Z",
+     "likes": 129,
+     "reposts": 4,
+     "replies": 1,
+     "views": 5945,
+     "quotes": 0
+    }
+   ],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "dark-studio": {
+   "status": "live",
+   "query": "(url:darkstud.io OR \"Dark Studio\" (MCP OR \"video editor\" OR macOS OR \"darkstud.io\")) -is:retweet",
+   "mentions24h": 2,
+   "mentions7d": 3,
+   "priorDailyAvg": 0.2,
+   "velocity": 2,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "peakDay": 2,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 3,
+    "likes": 11,
+    "reposts": 2,
+    "replies": 7
+   },
+   "parts": {
+    "volume": 6,
+    "velocity": 3,
+    "engagement": 7.5
+   },
+   "score": 17,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "reacloud": {
+   "status": "live",
+   "query": "(url:reacloud.app OR \"REA Cloud\" OR reacloud) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "meloletter": {
+   "status": "live",
+   "query": "(MeloLetter OR url:meloletter.com) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "vocalremove": {
+   "status": "live",
+   "query": "(url:vocalremove.ai OR \"VocalRemove\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-04T01:35:19.287Z",
+   "computedAt": "2026-12-04T01:35:19.287Z"
   }
  }
 }

@@ -2616,7 +2616,7 @@
       "marketing"
     ],
     "pricing": "freemium",
-    "verdict": "Turns long videos and podcasts into short viral-style clips for TikTok, Reels and Shorts, with auto captions, reframing and a virality score.",
+    "verdict": "Turns long videos and podcasts into short viral-style clips for TikTok, Reels and Shorts, with auto captions, reframing and a virality score. Pricing checked 4 Dec 2026 on www.opus.pro/pricing: Free is $0/month (60 credits, a watermark, no editing, and a 3-day export limit). Starter is $15/month (150 credits). Pro is $29/month, or $14.50/month billed annually ($174/year), with 3,600 credits over 12 months and 2 seats. Business is custom.",
     "useThisIf": "you have long-form video and want ready-to-post shorts without editing them by hand.",
     "alternatives": [
       "descript",
@@ -9956,6 +9956,260 @@
     "source": "submission",
     "addedAt": "2026-12-03",
     "logo": "/logos/autoresearch.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "gemini-4-live",
+    "name": "Gemini 4 Live",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "chat"
+    ],
+    "pricing": "freemium",
+    "verdict": "Google's new real-time audio models, announced 2 Dec 2026, cut time-to-first-audio versus Gemini 3.8 Live and add Live Translate across 70+ languages plus 2,000+ voices. This is a model and API launch (model id gemini-4-live), not a new standalone app; the catalog already has Gemini and several Gemini 4 text models, but not a Live page. The official Google blog is dated 2 Dec 2026, and an official @Google post went out 2 Dec 2026 at 5:14 PM UTC (3 Dec 2026, 1:14 AM HKT). Consumer access is via the Gemini app, Search Live, Translate, Meet for eligible subscribers, and upcoming eyewear. Custom voice replication is limited to Tier 3 Gemini API projects, and the Gemini for business API is listed as coming soon. Pricing checked 4 Dec 2026 on the official model page and aistudio.google.com/docs/pricing: the Gemini 4 Live free tier is free of charge. Paid rates per 1M tokens, in USD: input $0.75 text, $3.00 or $0.005/min audio, $1.00 or $0.002/min image/video; output (including thinking) $4.50 text, $12.00 or $0.018/min audio. Grounding with Google Search is 5,000 free requests a month shared across Gemini 3 and newer, then $14 per 1,000, with a daily cap of 1,500. Free-tier data may be used to improve products; paid-tier data is not. Gemini 4 Live Translate has a separate paid table on the same pricing page (audio input about $3.50 or $0.0053/min; audio output about $21.00 or $0.0315/min).",
+    "useThisIf": "you want low-latency voice or live speech translation from Google's latest Live models, in the Gemini app or via the Gemini Live API.",
+    "alternatives": [
+      "gemini",
+      "elevenlabs",
+      "chatgpt"
+    ],
+    "source": "x",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/gemini-4-live.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "hicreator",
+    "name": "hiCreator",
+    "url": "https://hicreator.ai",
+    "category": "marketing",
+    "useCases": [
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "An AI influencer-marketing workspace that turns a brief or product link into creator search, outreach, contracts and tracking across Instagram, TikTok, YouTube and X, with a 50M+ creator index, a Chrome extension, an API and MCP. The 50M+ figure is the vendor's. It was #1 on the 3 Dec 2026 Product Hunt daily board (score 420, 297 comments) when checked 4 Dec 2026. Pricing checked that day on hicreator.ai/pricing and the official blog: credit-based, in USD, monthly or yearly, with no annual contract, and credits never expire. Plus is $59/month with 3,000 credits; Pro is $199/month with 12,000 credits and 10 team seats; Max is $999/month with 75,000 credits, 50 seats and campaign automation. New accounts typically get 100 free credits (official blog; the homepage says start free). Yearly per-month dollar amounts were not clearly visible on the static page, so they are not quoted here. Credit examples on the pricing page: Flash is 1 credit for 2 creators, Deep Search is 1 credit per creator, audience analysis is 40 credits, a fake-follower check is 30 credits, and end-to-end campaign automation is 25 credits per creator. Fake-follower checks and Deep Search do not cover X, and only public emails are used. The official blog says the creator-side agent is not live yet, and some homepage testimonials are hard to independently verify.",
+    "useThisIf": "you run creator or influencer campaigns and want AI to shortlist, reach out and manage deals, not just a creator database.",
+    "alternatives": [
+      "overads",
+      "the-engine"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/hicreator.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "telegram-dictator",
+    "name": "Dictator",
+    "url": "https://macos-beta.telegram.org/dictator/",
+    "category": "agents",
+    "useCases": [
+      "agents"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "A standalone macOS beta of Telegram with a local, permissioned agent. The GitHub repo TelegramMessenger/Dictator was created 1 Dec 2026 at 2:30 PM UTC and had 183 stars when checked 4 Dec 2026. Durov announced it at Blockchain Life in Dubai on 2 Dec 2026. Pricing checked 4 Dec 2026: no Dictator subscription is published. You sign in with a ChatGPT plan, or add OpenRouter, Anthropic, OpenAI or xAI, or run a local model on the Mac. Model usage is billed by the provider you choose. It requires Apple silicon and macOS 14 or later. It is a macOS-only beta; TestingCatalog found early limits, including on channel data. The same keynote bundled unrelated crypto and TON products, but Dictator itself is a real Telegram client and agent.",
+    "useThisIf": "you already live in Telegram on an Apple-silicon Mac and want a local, permissioned agent that can use your existing ChatGPT or other model plan.",
+    "alternatives": [
+      "claude-code",
+      "opencode",
+      "chatgpt"
+    ],
+    "source": "x",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/telegram-dictator.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "createos",
+    "name": "CreateOS Sandbox",
+    "url": "https://createos.sh",
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "open-source",
+    "verdict": "Kernel-isolated sandboxes for coding agents. Self-host is free under Apache-2.0; the machine binary needs Linux and KVM. The GitHub repo NodeOps-app/createos-sandbox had 96 stars when checked 4 Dec 2026. A launch blog is dated 2 Dec 2026. It was #3 on the 3 Dec 2026 Product Hunt daily board (score 250, 56 comments) when checked 4 Dec 2026. Pricing checked that day on createos.sh/pricing and createos.sh/pricing/sandbox: hosted Sandbox is usage-based, billed per second, with no egress fees and no minimums, at $0.03616363 per vCPU-hour, $0.01159025 per GiB-hour of memory, and $0.0001584 per GB-hour of storage. Pause stops vCPU billing; memory and storage still accrue. Official examples on that page: a quick agent task about $2.33/month, an always-on 4 vCPU / 8 GB box about $172.05/month, and a burst fleet example about $116.37/month. Named plan monthly fees were not in the static pricing HTML, so they are not quoted here. The AI Gateway adds a 2.5% platform fee on the lowest available model rate. The enterprise platform is quoted in writing. Stars are still modest, this is infrastructure rather than an end-user app, and larger shapes are plan-gated per the docs.",
+    "useThisIf": "you need kernel-isolated sandboxes for coding agents and want either a published hosted rate or auditable open-source self-hosting.",
+    "alternatives": [
+      "sandbox0",
+      "superserve",
+      "claude-code"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/createos.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "pagent",
+    "name": "pagent",
+    "url": "https://pagent.ai",
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "paid",
+    "verdict": "An AI Experiment Engineer that researches, builds, runs and ships A/B tests on a live site, with optional autopilot and human approval. Built in Germany by aihumin GmbH; the site claims EU data residency. It was #7 on the 3 Dec 2026 Product Hunt daily board (score 140, 41 comments) when checked 4 Dec 2026. Pricing checked that day on pagent.ai/pricing; prices exclude VAT. There is a 7-day free trial with no card, on Basic limits. Individual plans: Basic is €79/month (€63/month billed yearly) for up to 10,000 visitors, 1 site, 3 AI-built tests a month and 1 test at a time; Growth is €199/month (€159/month billed yearly) for 50,000 visitors, 6 AI-built tests and 2 at a time; Scale is €499/month (€399/month billed yearly) for 100,000 visitors, 3 sites, 10 AI-built tests and 3 at a time. Team starts at €599/month (invoice, onboarding, engineering hours) for several people or more than 100,000 visitors. Features are not split by tier, and unlimited self-built tests and goals are on every plan. AI-built test volume is capped on the individual plans.",
+    "useThisIf": "you want an agent to design and run on-site A/B tests, and you are fine paying in euros from €79/month.",
+    "alternatives": [
+      "episode",
+      "pageree",
+      "overads"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/pagent.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "dark-studio",
+    "name": "Dark Studio",
+    "url": "https://darkstud.io",
+    "category": "video",
+    "useCases": [
+      "video"
+    ],
+    "pricing": "freemium",
+    "verdict": "A Mac app that lets your own MCP agent edit real footage: it picks takes, cuts silence, adds captions, and exports YouTube, Reels and X variants, without a timeline. It was #9 on the 3 Dec 2026 Product Hunt daily board (score 98, 27 comments) when checked 4 Dec 2026. Pricing checked that day on darkstud.io: the first project is free and watermarked. Early buyers start at £9/month or £99 once, stepping up to £19/month or £299 once as places fill, and you keep the price you buy at. Prices include VAT. There is a 14-day full refund. You can start monthly and switch to lifetime within 60 days with credit for what you paid. There are no credits or per-minute meters; your own MCP agent (for example Claude or Codex) does the editing. It needs a Mac with Apple silicon and macOS 13 or later; Windows is listed as next. Raw footage stays on the Mac. It is Apple-silicon only for now, you still need an agent plan, and it edits what you filmed rather than AI avatars or generated footage.",
+    "useThisIf": "you shoot real talking-head or product footage on a Mac and want an agent to cut it instead of opening a timeline.",
+    "alternatives": [
+      "descript",
+      "capcut",
+      "recpix"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/dark-studio.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "reacloud",
+    "name": "REA Cloud",
+    "url": "https://reacloud.app/",
+    "category": "coding",
+    "useCases": [
+      "coding"
+    ],
+    "pricing": "freemium",
+    "verdict": "A hosted browser workspace for inspecting a website, codebase or file with REA, Ghidra and Android tools. The homepage demo is Play Orbite. The open-source toolkit is at github.com/morluto/rea, with guides at rea.tools/guides/. Stated tested targets are Electron, WebAssembly, native Linux executables, Android packages and saved network captures. The operator is Alexandre Le Corre, a sole trader in France (SIREN 842701443), at 12 Rue du Grand Pré, 49124 Saint-Barthélemy-d'Anjou; contact is a.elreco@gmail.com. Privacy is dated 1 Dec 2026, and terms, a legal notice, contact and sales terms are on the site. Hosting is Fly.io. The terms require analyzing only software or data the user is authorized to inspect. Named providers are Fly.io, Daytona, Supabase, Resend, Google sign-in, Stripe and OpenAI for the included model. Pricing checked 4 Dec 2026 on reacloud.app/pricing: the first investigation is free, with 109 credits for the included model, web search and workspace time, valid 7 days, and no credit card. Then monthly: Starter $5 (136 credits), Solo $29 (650) and Pro $79 (2,100). A one-time top-up is 400 credits for $15. Workspace time is billed at 18 credits per active hour. The site says your own AI provider bills its usage separately. Passed our read-only safety check (HTTPS 200 at reacloud.app with no redirects, TLS OK, privacy, terms, legal notice and contact). The reacloud.app domain was registered 30 Nov 2026, about four days old at this check.",
+    "useThisIf": "you want a private Linux analysis workspace in the browser, with REA and OpenCode ready, and a short free investigation is enough to try it before $5 a month.",
+    "alternatives": [
+      "opencode",
+      "orca",
+      "claude-code"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/reacloud.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "meloletter",
+    "name": "MeloLetter",
+    "url": "https://meloletter.com/",
+    "category": "audio",
+    "useCases": [
+      "audio"
+    ],
+    "pricing": "freemium",
+    "verdict": "Turns a birthday, anniversary or other personal story into a custom song. The about page says lyrics and titles use OpenAI GPT-5.5 via the Brioi API, and that MeloLetter is independent: those model names do not imply an official tie. Pricing checked 4 Dec 2026 on meloletter.com/pricing: the first personalized preview is $0, with editable lyrics and then 30 seconds of each of two versions, and no card. Unlock is a Song Pack at $19.90 one-time per song (two versions, one included regenerate, MP3s and a gift page) or $9.90/month for 3 song packs, renewing monthly. Gift pages you publish are link-public, not password-protected. Privacy was last updated 23 Sep 2026 and terms on 21 Sep 2026; contact is support@meloletter.com, with about and contact pages on the site. Passed our read-only safety check (HTTPS 200 at meloletter.com with no redirects, privacy, terms, contact and about). The meloletter.com domain was registered 7 Jul 2026.",
+    "useThisIf": "you want to turn a birthday, anniversary or other personal story into a custom song and are willing to pay $19.90 after a free 30-second preview.",
+    "alternatives": [
+      "suno",
+      "taan",
+      "elevenlabs"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/meloletter.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "vocalremove",
+    "name": "VocalRemove AI",
+    "url": "https://www.vocalremove.ai/",
+    "category": "audio",
+    "useCases": [
+      "audio"
+    ],
+    "pricing": "freemium",
+    "verdict": "A browser vocal remover and stem splitter that also does cleanup and can turn audio into MIDI or sheet music. The footer says it is an independent site. Calling it a free vocal remover overstates the product: samples play without an account, but your own file needs a sign-in and credits. Pricing checked 4 Dec 2026 on vocalremove.ai/pricing: new accounts get welcome credits, and the amount is not published. Subscriptions are Starter $9.90/month or $79/year, Standard $19.90/month or $119.88/year, and Premium $59.90/month or $499/year. One-time packs are $14.99 for 100 credits valid 90 days, $34.90 for 350 credits valid 180 days, and $99 for 1200 credits valid 365 days. Standard vocal removal costs 2 credits, and failed runs are refunded. Privacy, terms and a support email are on the site. Passed our read-only safety check (HTTPS 200 at www.vocalremove.ai with no redirects). The vocalremove.ai domain was registered 15 Aug 2025.",
+    "useThisIf": "you want to pull vocals or stems from a song in the browser and are fine paying from $14.99 or $9.90 a month after a short welcome-credit trial.",
+    "alternatives": [
+      "audioeditdesk",
+      "freemusictools",
+      "descript"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-04",
+    "logo": "/logos/vocalremove.png",
     "affiliateUrl": null,
     "featured": false,
     "buzz": {

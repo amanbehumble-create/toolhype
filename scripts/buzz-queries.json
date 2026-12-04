@@ -353,5 +353,14 @@
   "voxily": "(voxily OR url:getvoxily.com) -is:retweet",
   "scribora": "(scribora OR url:scribora.ai) -is:retweet",
   "cloudgpu": "(url:cloudgpu.app OR \"cloudgpu.app\") -is:retweet",
-  "autoresearch": "(url:autoresearch.me OR \"autoresearch.me\") -is:retweet"
+  "autoresearch": "(url:autoresearch.me OR \"autoresearch.me\") -is:retweet",
+  "gemini-4-live": "(\"Gemini 4 Live\" OR \"Gemini 4 Live Translate\" OR \"gemini-4-live\") -is:retweet",
+  "hicreator": "(hicreator OR url:hicreator.ai OR \"hiCreator\") -is:retweet",
+  "telegram-dictator": "(\"Telegram Dictator\" OR url:macos-beta.telegram.org/dictator OR github.com/TelegramMessenger/Dictator) -is:retweet",
+  "createos": "(CreateOS OR url:createos.sh OR \"CreateOS Sandbox\") -is:retweet",
+  "pagent": "(pagent OR url:pagent.ai) -is:retweet",
+  "dark-studio": "(url:darkstud.io OR \"Dark Studio\" (MCP OR \"video editor\" OR macOS OR \"darkstud.io\")) -is:retweet",
+  "reacloud": "(url:reacloud.app OR \"REA Cloud\" OR reacloud) -is:retweet",
+  "meloletter": "(MeloLetter OR url:meloletter.com) -is:retweet",
+  "vocalremove": "(url:vocalremove.ai OR \"VocalRemove\") -is:retweet"
 }

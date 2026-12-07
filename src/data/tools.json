@@ -2136,10 +2136,12 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Voice dictation that works in every app and cleans up your words as you speak.",
-    "useThisIf": "you'd rather talk than type emails, prompts and docs.",
+    "verdict": "Voice dictation for every app, plus a meeting notetaker that records on your device so no bot joins the call. On 7 Dec 2026 the site says Flow is powered by Canto-2, Wispr's own speech model from the Wispr Advanced Interfaces Lab. The lab's research note dated 23 Nov 2026 says Canto-2 is 10 times larger than Canto-1. Wispr's own tests, which we did not re-run, say it made fewer errors than the other models they tried on real-world English dictation, including Google Gemini 3.1 Pro and OpenAI GPT Transcribe, recovered 69% of difficult terms versus 41% for Canto-1, and cut average word error rate by 36% relative to Canto-1 across 14 languages on their internal benchmark. Pricing checked 7 Dec 2026 on wisprflow.ai/pricing: Free is $0, with dictation, a weekly word allowance and 30 days of Notetaker history, and no card to start. Pro is $15 per person a month, or $12 per person a month billed annually, with unlimited dictation and unlimited Notetaker history. Growth is shown at $23 for a collaboration seat and $33 for a full seat per person a month, or $18 for a limited seat and $26 for a full seat per person a month billed annually. Enterprise is custom. Dictation is listed for Mac, Windows, iPhone and Android. Notetaker is listed for Mac, Windows and iPhone.",
+    "useThisIf": "you'd rather talk than type, and you want Wispr's Canto-2 dictation model plus on-device meeting notes without a bot.",
     "alternatives": [
-      "granola"
+      "granola",
+      "notion-notetaker",
+      "lansy-desk"
     ],
     "source": "x",
     "addedAt": "2026-10-15",
@@ -7224,9 +7226,10 @@
       "agents"
     ],
     "pricing": "paid (QwenCloud API)",
-    "verdict": "Alibaba's new flagship Qwen model, released Nov 16, 2026: a 2.4-trillion-parameter sparse MoE that activates 71 billion parameters per token, with native vision (text, image and video in) and a 1M-token context window. On QwenCloud the API (model id qwen4-max) lists at $1.50 in / $4.50 out per million tokens internationally; cached input reads are $0.075, and the Singapore table includes a 1 million token free quota. Alibaba also put it on QwenWork and QwenStudio, and the official @Alibaba_Qwen account said it was live the same day on OpenRouter, Vercel's AI Gateway and Novita. The press release says it beats Qwen3.8-Max on Alibaba's own Work360 benchmark with fewer tokens and about 60% lower average cost per task; treat those as vendor numbers. Open-weight Qwen4 models are promised later; Qwen4-Max itself is not open-weight.",
+    "verdict": "Alibaba's new flagship Qwen model, released Nov 16, 2026: a 2.4-trillion-parameter sparse MoE that activates 71 billion parameters per token, with native vision (text, image and video in) and a 1M-token context window. On QwenCloud the API (model id qwen4-max) lists at $1.50 in / $4.50 out per million tokens internationally; cached input reads are $0.075, and the Singapore table includes a 1 million token free quota. Alibaba also put it on QwenWork and QwenStudio, and the official @Alibaba_Qwen account said it was live the same day on OpenRouter, Vercel's AI Gateway and Novita. The press release says it beats Qwen3.8-Max on Alibaba's own Work360 benchmark with fewer tokens and about 60% lower average cost per task; treat those as vendor numbers. Qwen4-Max itself is not open-weight. A separate open-weight model, Qwen4-35B-A3B, shipped in December 2026 under Apache-2.0.",
     "useThisIf": "you want a cheaper multimodal flagship for coding, long agent jobs or document and video understanding, and you're fine using Alibaba's API or apps.",
     "alternatives": [
+      "qwen4-35b-a3b",
       "kimi",
       "gemini-4-carbon",
       "claude-fable-5-2"
@@ -10210,6 +10213,351 @@
     "source": "submission",
     "addedAt": "2026-12-04",
     "logo": "/logos/vocalremove.png",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "The first open-weight Qwen4, from Alibaba's Qwen team, and a different model from the closed Qwen4-Max already in the catalog. The Hugging Face repo was created 3 Dec 2026 and the weights are Apache-2.0. The 4 Dec 2026 Hugging Face post, written with the Qwen team, describes a multimodal mixture-of-experts with about 35B main parameters, about 3.8B active per token and about 20.5B per-layer n-gram embeddings, native text, image and video input, and a 1M-token context. The model card rounds the same design to 35B with 3B activated, plus 20B n-gram embeddings and 2B multi-token prediction, and a native context of 1,048,576 tokens. Qwen Cloud, checked 7 Dec 2026, serves model id qwen4-35b-a3b at $0.06 per million input tokens and $0.36 per million output tokens, with implicit cache reads at $0.003. You can also download the weights and run them yourself. Scores on the model card are the authors' or outside leaderboards, not numbers we re-ran.",
+    "useThisIf": "you want an Apache-2.0 Qwen4 you can run yourself, with text, image and video input and a 1M context, or the cheap Qwen Cloud API for that same checkpoint.",
+    "alternatives": [
+      "qwen4-max",
+      "kimi",
+      "gemini"
+    ],
+    "source": "launch",
+    "logo": "/logos/qwen4-35b-a3b.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "minimax-m4",
+    "name": "MiniMax M4",
+    "url": "https://www.minimax.io/blog/m4",
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (MiniMax API)",
+    "verdict": "MiniMax's flagship, with the blog's datePublished set to 4 Dec 2026. MiniMax says it is natively multimodal, with 2.74 trillion total parameters, 66 billion active per token and a 1-million-token context. Those sizes are MiniMax's own figures. Weights are not public as of 7 Dec 2026: the post says MiniMax will open-source them after internal and third-party safety evaluations and hopes to finish within a few weeks, and huggingface.co/MiniMaxAI/MiniMax-M4 returned 404 that day. API pricing checked the same day on the MiniMax API docs: MiniMax-M4 is $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached-input tokens. It is also listed on M Plan and MiniMax Code. MiniMax says the public general-purpose version has some cybersecurity capabilities turned down, with a separate Cyber edition for compliant security-research institutions. Treat the post's capability and throughput claims as MiniMax's own.",
+    "useThisIf": "you want MiniMax's newest flagship through the API, at the published per-token rates, and you do not need downloadable weights yet.",
+    "alternatives": [
+      "qwen4-max",
+      "kimi",
+      "claude"
+    ],
+    "source": "launch",
+    "logo": "/logos/minimax-m4.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "molmo-3",
+    "name": "Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Ai2's open vision-language family for scene geometry, 3D grounding and spatial reasoning, announced 3 Dec 2026. It is not MolmoWeb 2, which is a separate web-agent release already in the catalog. Ai2 is releasing Molmo 3 4B and 8B plus the training data and code. The 4B model card is Apache-2.0 and says use is intended for research and education under Ai2's Responsible Use Guidelines. The Hugging Face collection allenai/molmo3 lists allenai/Molmo3-4B and allenai/Molmo3-8B. Ai2's own write-up says the 8B leads the models they compared on several 3D tests, including a Depth-Eval score of 83.0 versus 62.0 for Gemini 4 Argon. Those are Ai2's figures; we did not re-run them. There is no hosted price on the announcement. You download the weights.",
+    "useThisIf": "you want open weights for pointing, segmentation and 3D spatial questions, and you are fine treating Ai2's benchmark wins as their own results.",
+    "alternatives": [
+      "gemini",
+      "qwen4-max",
+      "chatgpt"
+    ],
+    "source": "launch",
+    "logo": "/logos/molmo-3.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "medgemma-2",
+    "name": "MedGemma 2",
+    "url": "https://developers.google.com/health-ai-developer-foundations/medgemma",
+    "category": "coding",
+    "useCases": [
+      "coding"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Google's open model for health AI developers, announced 3 Dec 2026 and built on Gemma 4. It is not a consumer doctor and not a diagnostic app. The model card says outputs are not intended to directly inform clinical diagnosis, patient management, treatment recommendations or clinical calculations, and that developers must validate and adapt the model before any clinical use. Two instruction-tuned checkpoints: MedGemma 2 E4B (about 4B effective parameters, text, image and audio, including offline on-device builds) and MedGemma 2 26B MoE (about 4B active, text and vision, for a server). Use is under the Health AI Developer Foundations terms, not a standard open-source license. Those terms define clinical use as diagnosis or treatment, require passing the use restrictions on if you redistribute, and bar uses that could lead a regulator to treat Google as a medical-device manufacturer. The prohibited-use policy is part of the terms. Weights are on Hugging Face; google/medgemma-2-E4B-it returned HTTPS 200 on 7 Dec 2026. No per-token price is published. You download and run the weights, or deploy them on Google Cloud. The developer page was last updated 3 Dec 2026.",
+    "useThisIf": "you are a health-AI developer who will adapt and validate the model under clinician oversight, including an offline on-device build, and you will follow the Health AI Developer Foundations terms.",
+    "alternatives": [
+      "gemini",
+      "chatgpt",
+      "claude"
+    ],
+    "source": "launch",
+    "logo": "/logos/medgemma-2.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "notion-notetaker",
+    "name": "Notion Notetaker",
+    "url": "https://www.notion.com/releases/2026-12-01",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "A meeting notetaker built into Notion, introduced 1 Dec 2026. It transcribes a call or a solo recording, writes a summary with action items, and Notion says those notes become context for your agents. It is not a separate app. The release says it is not a separate bill. On notion.com/pricing, checked 7 Dec 2026, the comparison table shows Notetaker checked on Free ($0 per seat/month), Plus ($10 per seat/month), Business ($20 per seat/month) and Enterprise (custom). Notion says plans may not be available for every workspace. Automatic deletion of Notetaker transcripts is listed only on Enterprise. The release describes speaker labels for Zoom and Google Meet and recommends the desktop app. We did not find a separate Notetaker price.",
+    "useThisIf": "your team already works in Notion and you want meeting transcripts, summaries and action items in that workspace without a second subscription.",
+    "alternatives": [
+      "granola",
+      "wispr-flow",
+      "notion"
+    ],
+    "source": "launch",
+    "logo": "/logos/notion-notetaker.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "soduwork",
+    "name": "SoduWork",
+    "url": "https://www.soduwork.ai/",
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding",
+      "productivity"
+    ],
+    "pricing": "open-source",
+    "verdict": "An open-source workspace where a person sets acceptance criteria, agents do the work, and a person signs off against the evidence. The GitHub repo mdiri-ai/SoduWork licenses SoduWork's own code under MIT. The README says the name and logo are trademarks and are not covered by MIT, calls the product a public beta, and says to evaluate it before production use. You can run it from source or with Docker on your own Hub. Desktop packages are listed for Windows, macOS and Linux. Harnesses named in the README include Pi, OpenCode, DeepSeek Harness, Qwen Code, Kimi Code and Codex. No subscription price is published on soduwork.ai or the README as of 7 Dec 2026. A hosted demo at service.soduwork.ai is for evaluation, and the README says not to upload real business data there. Model calls use the provider you connect, which can cost money. The site lists soduwork@outlook.com and soduwork@mdiri.com. The README lists contact@soduwork.ai for enterprise.",
+    "useThisIf": "you want a self-hosted place where people set the bar, agents draft the work on harnesses you already use, and a person accepts the result.",
+    "alternatives": [
+      "claude-code",
+      "opencode",
+      "agent-barn"
+    ],
+    "source": "launch",
+    "logo": "/logos/soduwork.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "finerd-split",
+    "name": "finerd split",
+    "url": "https://finerd.ai/split",
+    "category": "productivity",
+    "useCases": [
+      "productivity"
+    ],
+    "pricing": "free",
+    "verdict": "An expense splitter that lives in a group chat, from finerd. finerd.ai/split, checked 7 Dec 2026, says there is no subscription and no app to install. The on-page reply says finerd split is free, with no limits. The free list covers expenses in the group chat, reading receipts, splitting a dinner by what each person had, settle-up, and seeing splits on the web. The page has how-it-works sections for iMessage and WhatsApp. The hero also shows a Telegram icon, but there is no Telegram walkthrough in the page text, so Telegram support is not confirmed here. finerd Pro is a separate product at $14.99 a month for connecting banks and tracking your own money. It is not a charge for split. finerd itself was not already in the catalog.",
+    "useThisIf": "you split trip or dinner costs in an iMessage or WhatsApp group and want the bot to read receipts without a subscription or a separate app.",
+    "alternatives": [
+      "notion",
+      "chatgpt"
+    ],
+    "source": "launch",
+    "logo": "/logos/finerd-split.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "notchnook-windows",
+    "name": "NotchNook Windows",
+    "url": "https://notchnook.win/",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "paid ($9.90 lifetime)",
+    "verdict": "A Dynamic Island-style pill for Windows from lo.cafe, with widgets for music, files, notes and WhatsApp, plus an AI-agents view that follows Claude Code and Codex. The Windows page, checked 7 Dec 2026, prices NotchNook Pro at $9.90 once for up to 2 PCs, after a 48-hour trial of everything. It requires Windows 10 22H2 or Windows 11 on x64. The FAQ says notes, files, clipboard and settings stay on the PC. There is also a Mac app. Terms and privacy are at /terms and /privacy. Both returned HTTPS 200, and the homepage did not redirect away from notchnook.win. Support is support@getnotchnook.com. The terms name the operator as lo.cafe Ltda., CNPJ 35.124.367/0001-00, Brazil. They also describe monthly Classic and Pro subscriptions and a 7-day refund for new Stripe purchases, so read them if you are buying the Mac app rather than this Windows lifetime license. The notchnook.win domain was registered 28 Nov 2026.",
+    "useThisIf": "you want a notch-style pill on Windows that can show music, files and Claude Code or Codex progress, and a $9.90 lifetime license is enough.",
+    "alternatives": [
+      "claude-code",
+      "cursor",
+      "codex"
+    ],
+    "source": "submission",
+    "logo": "/logos/notchnook-windows.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "lansy-desk",
+    "name": "Lansy Desk",
+    "url": "https://lansy.ai/desk",
+    "category": "productivity",
+    "useCases": [
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Desktop meeting notes that record on your computer, so no bot joins the call, for Mac, Windows, iOS and Android. lansy.ai/pricing returned 404 on 7 Dec 2026. Prices are on lansy.ai/desk. For the UAE region shown on that page they are in dirhams, excluding VAT. Free is AED 0 and includes 2 full meetings, MCP access and 10 AI assistant requests, plus 3 more meetings if you share a report. Pro is AED 59 a month, or AED 39 a month billed annually. Team, from 3 people, is AED 79 per user a month, or AED 59 billed annually. Enterprise is contact-only. The page also lists Singapore, Malaysia, Indonesia, the Philippines and South Africa, but those prices were not in the HTML we received, so they are not quoted here. Coverage percentages on the page are Lansy's own 24 Nov 2026 test of 30 meetings, not an independent audit. Privacy and terms returned HTTPS 200. Contact is sales@lansy.ai. The homepage did not redirect away from lansy.ai. The lansy.ai domain was registered 14 Apr 2026.",
+    "useThisIf": "you want meeting notes on your own Mac or Windows machine, with no bot in the call, and a short free try before an AED subscription.",
+    "alternatives": [
+      "granola",
+      "wispr-flow",
+      "notion-notetaker"
+    ],
+    "source": "submission",
+    "logo": "/logos/lansy-desk.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "scrapewise",
+    "name": "Scrapewise",
+    "url": "https://scrapewise.ai/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Pay-as-you-go web data APIs and AI scrapers, over REST and an MCP server at mcp.scrapewise.ai/mcp. Checked 7 Dec 2026: there is no monthly plan. The pricing page says 200 free requests with no card, plain pages at €0.00015 each (€0.15 per 1,000), browser-rendered pages at €0.75 per 1,000, residential-proxy pages at €1.50 per 1,000, and render plus proxy at €3.75 per 1,000. Top-ups are any amount from €5 to €1,000. The balance does not expire and added money is not refunded. Failed pages are not charged. One FAQ answer on the same pricing page still says a 5-request trial, which does not match the 200-request offer in the price table, so confirm the allowance in the account. Scraped data is kept 90 days. The terms say data collected through the service is owned by Scrapewise.ai, while files you upload yourself stay yours, and governing law is Estonia. Privacy is at /privacy-policy and terms at /terms-of-service. Both returned HTTPS 200. /terms itself 404s. The site lists siim.brazier@scrapewise.ai, and the terms also list support@scrapewise.ai. The homepage did not redirect away from scrapewise.ai. The scrapewise.ai domain was registered 19 May 2025.",
+    "useThisIf": "you want prepaid web-data APIs or an MCP scraper, with a small free request allowance, and you have read the terms on who owns scraped data.",
+    "alternatives": [
+      "n8n",
+      "zapier"
+    ],
+    "source": "submission",
+    "logo": "/logos/scrapewise.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "email-validation",
+    "name": "Email Validation",
+    "url": "https://email-validation.org/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "An email verification API with a hosted MCP server at api.email-validation.org/mcp, plus an EU endpoint, so an agent can check addresses with the same credits as the REST API. Nothing extra to install. Pricing checked 7 Dec 2026: there is no subscription. Sign-up includes up to 500 free credits and no card. Unknown results do not use a credit. Packs run from 10,000 credits for $22 ($2.20 per 1,000) to 50 million credits for $7,499 ($0.15 per 1,000). Credits last 24 months. Prices are in USD, excluding tax. The site says it is maintained by Email Validation LLC. Privacy is at /legal/privacy/ and terms at /legal/terms/. Both returned HTTPS 200 on the same host. Support is support@email-validation.org. The homepage did not redirect away from email-validation.org. The domain was registered 28 Oct 2018.",
+    "useThisIf": "you want an email-check API or hosted MCP for an agent workflow, with a few hundred free credits and published pack prices.",
+    "alternatives": [
+      "n8n",
+      "zapier"
+    ],
+    "source": "submission",
+    "logo": "/logos/email-validation.png",
+    "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "codeyy",
+    "name": "codeyy",
+    "url": "https://codeyy.ai/en",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "design"
+    ],
+    "pricing": "freemium",
+    "verdict": "An AI app and website builder in Arabic and English, with right-to-left layouts. Pricing checked 7 Dec 2026 on codeyy.ai/en/pricing. Charges are in USD. SAR and AED figures on the page are labeled approximate. Free is $0 and is pay as you go, with a live preview, one-click web deploy and one concurrent build. Pro is $20 a month with 2,500 credits that reset and do not roll over, team collaboration and 4 concurrent builds. Enterprise is custom. Top-ups are $1 per 100 credits. Hosting a published project costs 30, 60 or 120 credits per 24 hours, depending on the tier. Example build costs on the page are from 27 Sep 2026 and are labeled examples, not fixed prices. Privacy and terms are on the site and both returned HTTPS 200. Support is support@codeyy.ai in Dubai. The homepage did not redirect away from codeyy.ai. The codeyy.ai domain was registered 13 Jun 2026.",
+    "useThisIf": "you want to describe an app or site in Arabic or English, including RTL layouts, and start without a subscription.",
+    "alternatives": [
+      "lovable",
+      "v0",
+      "bolt"
+    ],
+    "source": "submission",
+    "logo": "/logos/codeyy.png",
+    "addedAt": "2026-12-07",
     "affiliateUrl": null,
     "featured": false,
     "buzz": {

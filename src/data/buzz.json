@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-12-04T01:35:19.287Z",
+ "computedAt": "2026-12-07T01:50:46.171Z",
  "method": "v1",
  "tools": {
   "inbox-zero": {
@@ -13128,6 +13128,538 @@
    "topPosts": [],
    "sampleAsOf": "2026-12-04T01:35:19.287Z",
    "computedAt": "2026-12-04T01:35:19.287Z"
+  },
+  "qwen4-35b-a3b": {
+   "status": "live",
+   "query": "(\"Qwen4-35B-A3B\" OR \"Qwen4 35B\" OR \"qwen4-35b-a3b\" OR url:huggingface.co/Qwen/Qwen4-35B-A3B) -is:retweet",
+   "mentions24h": 3302,
+   "mentions7d": 13185,
+   "priorDailyAvg": 1651.7,
+   "velocity": 2,
+   "daily": [
+    58,
+    84,
+    34,
+    34,
+    5588,
+    4085,
+    3302
+   ],
+   "peakDay": 5588,
+   "peakDaysAgo": 2,
+   "sample": {
+    "posts": 25,
+    "likes": 41,
+    "reposts": 4,
+    "replies": 5
+   },
+   "parts": {
+    "volume": 41.2,
+    "velocity": 12.5,
+    "engagement": 9
+   },
+   "score": 63,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "minimax-m4": {
+   "status": "live",
+   "query": "(\"MiniMax M4\" OR \"MiniMax-M4\" OR \"minimax m4\" OR url:minimax.io/blog/m4) -is:retweet",
+   "mentions24h": 1121,
+   "mentions7d": 8440,
+   "priorDailyAvg": 1223.2,
+   "velocity": 0.92,
+   "daily": [
+    0,
+    0,
+    0,
+    2415,
+    3238,
+    1666,
+    1121
+   ],
+   "peakDay": 3238,
+   "peakDaysAgo": 2,
+   "sample": {
+    "posts": 25,
+    "likes": 899,
+    "reposts": 55,
+    "replies": 145
+   },
+   "parts": {
+    "volume": 39.3,
+    "velocity": 0,
+    "engagement": 15.7
+   },
+   "score": 55,
+   "label": "steady",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2128468616979132752",
+     "url": "https://x.com/Bhavani_00007/status/2128468616979132752",
+     "author": "Bhavani_00007",
+     "text": "MiniMax M4 outperforms 4 Neon and Opus 5.5\n\nI got early access to MiniMax M4 and tested it with a rocket launch prompt.\n\n> MiniMax M4: $1.30 | 13 mins\n> Gemini 4 Neon: $4 | 12 mins\n\nMiniMax M4 is incredibly…",
+     "created_at": "2026-12-03T12:37:17.000Z",
+     "likes": 484,
+     "reposts": 24,
+     "replies": 58,
+     "views": 36639,
+     "quotes": 8
+    },
+    {
+     "id": "2129567873869689250",
+     "url": "https://x.com/vib3coded/status/2129567873869689250",
+     "author": "vib3coded",
+     "text": "MiniMax M4 just crushed Fable 5.2 for 95 cents\n\nI gave both models the same prompt\n\nMiniMax M4, 41 minutes and $0.95\nFable 5.2, 16 minutes and $12.43\n\nFable cost 13x as much. Does it look 13x better?…",
+     "created_at": "2026-12-06T13:25:21.000Z",
+     "likes": 137,
+     "reposts": 20,
+     "replies": 29,
+     "views": 5697,
+     "quotes": 0
+    },
+    {
+     "id": "2129334742541545609",
+     "url": "https://x.com/0xmurasame/status/2129334742541545609",
+     "author": "0xmurasame",
+     "text": "This is f*cking insane. MiniMax M4 vs GPT-6.2 Astra:\n\nSame prompt. Same 3D pirate ship in a midnight storm.\n\nMiniMax M4: $4 and 10 minutes.\nGPT-6.2 Astra: $64 and 31 minutes.\nMiniMax M4 → Gemini 4 Neon → Opus 5.5 →…",
+     "created_at": "2026-12-05T21:58:58.000Z",
+     "likes": 94,
+     "reposts": 4,
+     "replies": 8,
+     "views": 16153,
+     "quotes": 0
+    }
+   ],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "molmo-3": {
+   "status": "live",
+   "query": "(\"Molmo 3\" OR \"Molmo3\" OR \"Molmo3-8B\" OR \"Molmo3-4B\" OR url:huggingface.co/blog/allenai/molmo3) -is:retweet -MolmoWeb",
+   "mentions24h": 98,
+   "mentions7d": 641,
+   "priorDailyAvg": 90.7,
+   "velocity": 1.08,
+   "daily": [
+    0,
+    0,
+    0,
+    119,
+    294,
+    130,
+    98
+   ],
+   "peakDay": 294,
+   "peakDaysAgo": 2,
+   "sample": {
+    "posts": 25,
+    "likes": 202,
+    "reposts": 15,
+    "replies": 21
+   },
+   "parts": {
+    "volume": 28.1,
+    "velocity": 1.4,
+    "engagement": 12.3
+   },
+   "score": 42,
+   "label": "steady",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "medgemma-2": {
+   "status": "live",
+   "query": "(\"MedGemma 2\" OR \"MedGemma-2\" OR medgemma-2 OR \"medgemma 2\") -is:retweet",
+   "mentions24h": 240,
+   "mentions7d": 2140,
+   "priorDailyAvg": 317.5,
+   "velocity": 0.76,
+   "daily": [
+    2,
+    0,
+    0,
+    507,
+    1001,
+    390,
+    240
+   ],
+   "peakDay": 1001,
+   "peakDaysAgo": 2,
+   "sample": {
+    "posts": 25,
+    "likes": 692,
+    "reposts": 67,
+    "replies": 73
+   },
+   "parts": {
+    "volume": 33.3,
+    "velocity": 0,
+    "engagement": 15.1
+   },
+   "score": 48,
+   "label": "steady",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2129575728962482211",
+     "url": "https://x.com/ai_for_success/status/2129575728962482211",
+     "author": "ai_for_success",
+     "text": "Google's new MedGemma 2 is a great fit if you want a medical-specific AI model running locally.\n\nI built my own offline family medical assistant with MedGemma 2 and Ollama. The whole thing took about 2 hours to build in…",
+     "created_at": "2026-12-06T13:56:34.000Z",
+     "likes": 687,
+     "reposts": 67,
+     "replies": 66,
+     "views": 32661,
+     "quotes": 4
+    }
+   ],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "notion-notetaker": {
+   "status": "live",
+   "query": "(\"Notion Notetaker\" OR (Notion (notetaker OR \"meeting notes\") (AI OR agent OR transcript))) -is:retweet",
+   "mentions24h": 30,
+   "mentions7d": 233,
+   "priorDailyAvg": 33.9,
+   "velocity": 0.88,
+   "daily": [
+    13,
+    36,
+    68,
+    32,
+    33,
+    21,
+    30
+   ],
+   "peakDay": 68,
+   "peakDaysAgo": 4,
+   "sample": {
+    "posts": 25,
+    "likes": 425,
+    "reposts": 24,
+    "replies": 57
+   },
+   "parts": {
+    "volume": 23.7,
+    "velocity": 0,
+    "engagement": 14
+   },
+   "score": 38,
+   "label": "steady",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2127935029234078146",
+     "url": "https://x.com/Johnsjawn/status/2127935029234078146",
+     "author": "Johnsjawn",
+     "text": "Today we launched Notion Notetaker. But honestly, you’ve been able to record meeting notes in Notion for a  year and a half. So may be asking what’s new here…and why relaunch?\n\nFirst, we skipped a lot:\n- Full-page…",
+     "created_at": "2026-12-02T01:17:00.000Z",
+     "likes": 281,
+     "reposts": 17,
+     "replies": 37,
+     "views": 47069,
+     "quotes": 7
+    },
+    {
+     "id": "2127818894517621173",
+     "url": "https://x.com/jajajonesy1/status/2127818894517621173",
+     "author": "jajajonesy1",
+     "text": "I asked a few leaders how to do the same task. Every one gave a different answer.\n\nUsing Notion Notetaker, our leaders shared their expertise. My agent drafted a standard and our leaders signed off.\n\nRead more about how…",
+     "created_at": "2026-12-01T17:35:32.000Z",
+     "likes": 25,
+     "reposts": 1,
+     "replies": 1,
+     "views": 10857,
+     "quotes": 1
+    }
+   ],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "soduwork": {
+   "status": "live",
+   "query": "(SoduWork OR url:soduwork.ai OR \"mdiri-ai/SoduWork\") -is:retweet",
+   "mentions24h": 4,
+   "mentions7d": 113,
+   "priorDailyAvg": 18.2,
+   "velocity": 0.22,
+   "daily": [
+    3,
+    7,
+    10,
+    8,
+    44,
+    37,
+    4
+   ],
+   "peakDay": 44,
+   "peakDaysAgo": 2,
+   "sample": {
+    "posts": 24,
+    "likes": 68,
+    "reposts": 45,
+    "replies": 8
+   },
+   "parts": {
+    "volume": 20.6,
+    "velocity": 0,
+    "engagement": 11.7
+   },
+   "score": 32,
+   "label": "steady",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2128554293984674200",
+     "url": "https://x.com/SirGlavan_/status/2128554293984674200",
+     "author": "SirGlavan_",
+     "text": "AI agents are powerful, but getting reliable, verified work done is what truly matters.\n\nSoduWork brings multiple AI agents, flexible harnesses, independent reviews, and human approval into one self-hosted workspace.\n\nA…",
+     "created_at": "2026-12-03T18:17:44.000Z",
+     "likes": 21,
+     "reposts": 20,
+     "replies": 0,
+     "views": 28619,
+     "quotes": 0
+    },
+    {
+     "id": "2128554823020908650",
+     "url": "https://x.com/The_Kremlinn/status/2128554823020908650",
+     "author": "The_Kremlinn",
+     "text": "The future isn't about having more AI agents. \n\nIt's about making them work together, review each other's output, and deliver reliable results.\n\nSoduWork is an interesting step toward smarter, more accountable AI…",
+     "created_at": "2026-12-03T18:19:51.000Z",
+     "likes": 25,
+     "reposts": 24,
+     "replies": 2,
+     "views": 17047,
+     "quotes": 0
+    }
+   ],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "finerd-split": {
+   "status": "live",
+   "query": "(\"finerd split\" OR url:finerd.ai/split OR (finerd (split OR iMessage OR Splitwise))) -is:retweet",
+   "mentions24h": 6,
+   "mentions7d": 32,
+   "priorDailyAvg": 4.3,
+   "velocity": 1.38,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    10,
+    16,
+    6
+   ],
+   "peakDay": 16,
+   "peakDaysAgo": 1,
+   "sample": {
+    "posts": 25,
+    "likes": 10,
+    "reposts": 0,
+    "replies": 14
+   },
+   "parts": {
+    "volume": 15.2,
+    "velocity": 2.5,
+    "engagement": 8
+   },
+   "score": 26,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "notchnook-windows": {
+   "status": "live",
+   "query": "(NotchNook OR url:notchnook.win OR \"getnotchnook\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "lansy-desk": {
+   "status": "live",
+   "query": "(\"Lansy Desk\" OR (Lansy (meeting OR notetaker OR desk)) OR url:lansy.ai) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "priorDailyAvg": 0.2,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 4,
+   "sample": {
+    "posts": 1,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 3,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 3,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "scrapewise": {
+   "status": "live",
+   "query": "(Scrapewise OR url:scrapewise.ai OR \"scrapewise.ai\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "priorDailyAvg": 0.2,
+   "velocity": 0,
+   "daily": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 1,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 3,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 3,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "email-validation": {
+   "status": "live",
+   "query": "(url:email-validation.org OR \"email-validation.org\" OR (\"Email Validation\" (MCP OR API OR verification))) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "codeyy": {
+   "status": "live",
+   "query": "(codeyy OR url:codeyy.ai OR \"codeyy.ai\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-07T01:50:46.171Z",
+   "computedAt": "2026-12-07T01:50:46.171Z"
   }
  }
 }

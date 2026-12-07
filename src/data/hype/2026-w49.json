@@ -1,0 +1,116 @@
+{
+ "week": "2026-w49",
+ "computedAt": "2026-12-04T01:35:19.287Z",
+ "rows": [
+  {
+   "slug": "amazon-ergo",
+   "name": "Amazon Ergo",
+   "score": 82,
+   "mentions7d": 9439,
+   "mentions24h": 6406,
+   "velocity": 12.61,
+   "label": "hype",
+   "verdict": "Amazon Frontier Model Research's open-weights mixture-of-experts model for software engineering and agent work, announced 1 Dec 2026. The official post checked 3 Dec 2026 says it has 1.1 trillion parameters in total and uses 55 billion per token, with a 1M-token context window and a 128K max output. On Amazon Bedrock, served on AWS Trainium3, Amazon lists $1 per million input tokens, $0.03 for cached input, and $3 per million output tokens, and more than 400 output tokens per second; a Turbo mode on Trainium3SR is in limited preview at 2,200 output tokens per second, with Turbo pricing still to be announced. Amazon says prompts and outputs on Bedrock have zero data retention and are not used to train models. The same post says you can download the weights from Hugging Face and run them with SGLang or vLLM, or fine-tune on SageMaker, and that it works with Claude Code, Codex, OpenCode and Kiro. Benchmark figures on that page (including DeepSWE, FrontierSWE v2 and Terminal-Bench 4.0) are Amazon's; we did not re-run them. It was also listed on the 2 Dec 2026 Product Hunt daily board.",
+   "why": "9,439 X posts in 7 days (6406 in the last 24h, 12.61x velocity); top post by @AWSOpen got 1,803 likes."
+  },
+  {
+   "slug": "gemini-4-live",
+   "name": "Gemini 4 Live",
+   "score": 82,
+   "mentions7d": 4249,
+   "mentions24h": 2769,
+   "velocity": 11.23,
+   "label": "hype",
+   "verdict": "Google's new real-time audio models, announced 2 Dec 2026, cut time-to-first-audio versus Gemini 3.8 Live and add Live Translate across 70+ languages plus 2,000+ voices. This is a model and API launch (model id gemini-4-live), not a new standalone app; the catalog already has Gemini and several Gemini 4 text models, but not a Live page. The official Google blog is dated 2 Dec 2026, and an official @Google post went out 2 Dec 2026 at 5:14 PM UTC (3 Dec 2026, 1:14 AM HKT). Consumer access is via the Gemini app, Search Live, Translate, Meet for eligible subscribers, and upcoming eyewear. Custom voice replication is limited to Tier 3 Gemini API projects, and the Gemini for business API is listed as coming soon. Pricing checked 4 Dec 2026 on the official model page and aistudio.google.com/docs/pricing: the Gemini 4 Live free tier is free of charge. Paid rates per 1M tokens, in USD: input $0.75 text, $3.00 or $0.005/min audio, $1.00 or $0.002/min image/video; output (including thinking) $4.50 text, $12.00 or $0.018/min audio. Grounding with Google Search is 5,000 free requests a month shared across Gemini 3 and newer, then $14 per 1,000, with a daily cap of 1,500. Free-tier data may be used to improve products; paid-tier data is not. Gemini 4 Live Translate has a separate paid table on the same pricing page (audio input about $3.50 or $0.0053/min; audio output about $21.00 or $0.0315/min).",
+   "why": "4,249 X posts in 7 days (2769 in the last 24h, 11.23x velocity); top post by @sundarpichai got 11,482 likes."
+  },
+  {
+   "slug": "step-5",
+   "name": "Step 5",
+   "score": 69,
+   "mentions7d": 1154,
+   "mentions24h": 578,
+   "velocity": 6.02,
+   "label": "hype",
+   "verdict": "StepFun's flagship API model for agentic work, released 1 Dec 2026. The official post and product page say it is the successor to Step 5 Preview (an early build was also shown as HungerG). Platform docs checked 2 Dec 2026 list model id step-5, a 1M-token context window, text, image and video input, text output, a 64K max output, tool calling, structured output, prompt caching, and reasoning effort settings low, medium, high, xhigh and max. Pricing checked that day on platform.stepfun.ai/docs/en/guides/pricing/details: $1.00 per 1M input tokens on a cache miss, $0.10 on a cache hit, and $2.70 per 1M output tokens, the same list prices as step-5-preview; output billing includes reasoning tokens. The official page says it is available today through the StepFun API; a same-day @StepFun_ai post said it was also live on OpenRouter as stepfun/step-5. StepFun says it scores 40 on the Artificial Analysis Intelligence Index, up from 29 for Preview, and that across its evaluation suite it used 53% fewer output tokens per task and cut weighted average API cost per task by 36% versus Preview — treat those as StepFun's figures (they cite Artificial Analysis for the index). We did not find an official open-weights release for Step 5 itself.",
+   "why": "1,154 X posts in 7 days (578 in the last 24h, 6.02x velocity); top post by @StepFun_ai got 112 likes."
+  },
+  {
+   "slug": "antigravity",
+   "name": "Google Antigravity",
+   "score": 68,
+   "mentions7d": 34981,
+   "mentions24h": 6394,
+   "velocity": 1.33,
+   "label": "hype",
+   "verdict": "Google's agent-first development platform: a desktop app for running local agents in parallel, a terminal CLI, an agentic IDE with IDE extensions, and a Python SDK, including browser-in-the-loop checks and scheduled tasks. Individual is $0/month, with a weekly quota and Gemini 4 Hydrogen, Gemini 3.8 Flash, Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b. The pricing page says several of those models leave on 30 Nov 2026. Google AI Pro and Ultra add quotas that refresh every 5 hours and, on paid plans, Gemini 4 Neon, Gemini 4 Carbon, Orchestrator and Claude Sonnet 5.5 and Opus 5.5. Organizations can use it through Google Cloud Gemini Enterprise from $30 per seat per month, or pay-as-you-go.",
+   "why": "34,981 X posts in 7 days (6394 in the last 24h, 1.33x velocity); top post by @sundarpichai got 16,523 likes."
+  },
+  {
+   "slug": "suno",
+   "name": "Suno",
+   "score": 65,
+   "mentions7d": 20083,
+   "mentions24h": 3050,
+   "velocity": 1.06,
+   "label": "steady",
+   "verdict": "Make full songs with vocals and lyrics from a text prompt, in the browser or the iOS and Android apps. The newest model is v6 (fuller vocals, tighter arrangements), and beyond one-shot songs you can remix, split stems, sing with your own recorded voice and train custom models on your recordings; Premier adds Suno Studio, a browser DAW with MIDI and effects. Free gives 50 credits a day on the free models, but no song downloads, no commercial rights and no stem separation. Pro is $10/mo ($8 billed yearly) for 2,500 credits, 20 downloads a month and commercial use; Premier is $30/mo ($24 yearly) for 10,000 credits and 60 downloads. Subscription credits do not roll over. Read the commercial-use terms before releasing songs, and don't prompt for real artists' voices.",
+   "why": "20,083 X posts in 7 days (3050 in the last 24h, 1.06x velocity); top post by @delachimes got 4,926 likes."
+  },
+  {
+   "slug": "gpt-6-2-astra",
+   "name": "GPT-6.2 Astra",
+   "score": 65,
+   "mentions7d": 12222,
+   "mentions24h": 1359,
+   "velocity": 0.74,
+   "label": "steady",
+   "verdict": "OpenAI's new top model for hard professional work, released Nov 17, 2026. OpenAI says it makes slides, spreadsheets and documents that follow your templates more closely and 'read less like AI', and that it writes cleaner code, especially for websites, games and 3D design. It's in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users (not the free plan), and in the API as gpt-6.2-astra at $8 in / $40 out per million tokens, 20% less than GPT-6 Astra. Artificial Analysis puts it second on its Intelligence Index, just behind Claude Fable 5.2. Early testers on X report mixed results on long tasks, and OpenAI's system card says it was more likely than its predecessor to leave out obstacles when reporting its work, so check what it tells you it did.",
+   "why": "12,222 X posts in 7 days (1359 in the last 24h, 0.74x velocity)."
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT",
+   "score": 63,
+   "mentions7d": 221646,
+   "mentions24h": 29474,
+   "velocity": 0.91,
+   "label": "steady",
+   "verdict": "OpenAI's general assistant at chatgpt.com, on the web and in official apps. Individual plans are Free, Go, Plus and Pro. Go is a lower-cost paid plan with higher limits than Free for image generation, file uploads and data analysis, plus access to projects, tasks, custom GPTs and Library; OpenAI's help center (checked Nov 27, 2026) points to its pricing page for the current local price, and notes that ads are being tested with some Go users in select regions. Plus is $20/month and, on OpenAI's pricing page the same day, includes advanced reasoning with GPT-6.2, expanded messages and uploads, image creation, deep research, memory, Projects, scheduled tasks, custom GPTs and expanded Codex usage. Pro is sold as three monthly tiers — Pro 100 at $100, Pro 200 at $200 and Pro 500 at $500 — with Pro reasoning powered by GPT-6 Astra, a 400K GPT Reasoning context window (256K on Go and Plus), Dot (an always-on agent), and higher Codex and ChatGPT Work limits. Model availability changes; use the model picker on your account. API usage is billed separately.",
+   "why": "221,646 X posts in 7 days (29474 in the last 24h, 0.91x velocity)."
+  },
+  {
+   "slug": "gpt-6-2-sol",
+   "name": "GPT-6.2 Sol",
+   "score": 62,
+   "mentions7d": 7515,
+   "mentions24h": 710,
+   "velocity": 0.62,
+   "label": "hype",
+   "verdict": "OpenAI's faster, cheaper everyday model, released Nov 17, 2026 alongside GPT-6.2 Astra. OpenAI says it is smarter and more token-efficient than GPT-6.1 Sol, handles multistep agent workflows well, and that many OpenAI staff use it as their default. It's in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users, and Pro 200 subscribers get the Ultrafast mode with Sol for the first time. In the API it's gpt-6.2-sol at the same price as 6.1 Sol: $2 in / $10 out per million tokens ($0.10 cached input), about a fifth of Astra's token price. The quality claims are OpenAI's own.",
+   "why": "7,515 X posts in 7 days (710 in the last 24h, 0.62x velocity); top post by @ChatGPT got 8,130 likes."
+  },
+  {
+   "slug": "landbase",
+   "name": "Landbase",
+   "score": 62,
+   "mentions7d": 118,
+   "mentions24h": 117,
+   "velocity": 117,
+   "label": "hype",
+   "verdict": "A people and company data layer for AI agents, pitched as structured records on 800 million people and 40 million companies that you can search, qualify and enrich through MCP or a CLI. Pricing checked 3 Dec 2026 on landbase.com/pricing: every new account gets 1,000 free credits with no credit card. Personal is $49 per month for 1,000 credits (about 1,000 verified emails or 100 verified mobiles); Business is $499 per month for 15,000 credits; Enterprise is custom. Add-on credits are $0.049 each on Personal and $0.0333 on Business. The same page lists per-action costs (search about 25–50 credits, email enrichment 1 credit, phone enrichment 10 credits) and says unverified misses are not charged. Privacy and terms links are on the site; the company lists 616 Ramona St, Suite 101, Palo Alto, CA 94301. It was #4 on the 2 Dec 2026 Product Hunt daily board (score 187, 47 comments) when checked 3 Dec 2026. The 800 million / 40 million figures are the vendor's.",
+   "why": "118 X posts in 7 days (117 in the last 24h, 117x velocity); top post by @DocumentingAGI got 213 likes."
+  },
+  {
+   "slug": "grok",
+   "name": "Grok",
+   "score": 61,
+   "mentions7d": 355762,
+   "mentions24h": 45333,
+   "velocity": 0.87,
+   "label": "hype",
+   "verdict": "xAI's assistant at grok.com and in the iOS and Android apps, with a free tier and paid plans through The X Subscription. It can chat, search the live web and X, show its reasoning, generate images and short videos in the same thread (Imagine), talk by voice, read files and images, and, on higher plans, run several agents in parallel on harder questions. You sign in with an X or email account; history syncs across devices. Free is limited. Plus is $8/month ($80/year) and includes Grok Chat, Voice, Imagine and Build, plus Cursor and X Premium features, but not Grok Bot. Premium is $30/month ($300/year) with 4x the Plus usage pool, Grok Bot, the latest Grok models, faster replies, image and video generation, and cloud agents. Super is $100/month ($1,000/year) with 15x Plus usage, 1080p 15-second videos and priority access; Ultra is $200/month ($2,000/year) with 50x Plus usage. Usage is a shared weekly pool across Grok and Cursor; you can buy top-ups or wait for the refresh. Existing SuperGrok, Cursor and X Premium plans still work if you do not switch. It is no longer only an X-search chatbot, though live X integration is still a main difference from ChatGPT or Claude.",
+   "why": "355,762 X posts in 7 days (45333 in the last 24h, 0.87x velocity); top post by @stepfanie got 6,231 likes."
+  }
+ ]
+}

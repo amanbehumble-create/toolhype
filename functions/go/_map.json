@@ -362,5 +362,17 @@
  "dark-studio": "https://darkstud.io",
  "reacloud": "https://reacloud.app/",
  "meloletter": "https://meloletter.com/",
- "vocalremove": "https://www.vocalremove.ai/"
+ "vocalremove": "https://www.vocalremove.ai/",
+ "qwen4-35b-a3b": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+ "minimax-m4": "https://www.minimax.io/blog/m4",
+ "molmo-3": "https://huggingface.co/blog/allenai/molmo3",
+ "medgemma-2": "https://developers.google.com/health-ai-developer-foundations/medgemma",
+ "notion-notetaker": "https://www.notion.com/releases/2026-12-01",
+ "soduwork": "https://www.soduwork.ai/",
+ "finerd-split": "https://finerd.ai/split",
+ "notchnook-windows": "https://notchnook.win/",
+ "lansy-desk": "https://lansy.ai/desk",
+ "scrapewise": "https://scrapewise.ai/",
+ "email-validation": "https://email-validation.org/",
+ "codeyy": "https://codeyy.ai/en"
 }

@@ -362,5 +362,17 @@
   "dark-studio": "(url:darkstud.io OR \"Dark Studio\" (MCP OR \"video editor\" OR macOS OR \"darkstud.io\")) -is:retweet",
   "reacloud": "(url:reacloud.app OR \"REA Cloud\" OR reacloud) -is:retweet",
   "meloletter": "(MeloLetter OR url:meloletter.com) -is:retweet",
-  "vocalremove": "(url:vocalremove.ai OR \"VocalRemove\") -is:retweet"
+  "vocalremove": "(url:vocalremove.ai OR \"VocalRemove\") -is:retweet",
+  "qwen4-35b-a3b": "(\"Qwen4-35B-A3B\" OR \"Qwen4 35B\" OR \"qwen4-35b-a3b\" OR url:huggingface.co/Qwen/Qwen4-35B-A3B) -is:retweet",
+  "minimax-m4": "(\"MiniMax M4\" OR \"MiniMax-M4\" OR \"minimax m4\" OR url:minimax.io/blog/m4) -is:retweet",
+  "molmo-3": "(\"Molmo 3\" OR \"Molmo3\" OR \"Molmo3-8B\" OR \"Molmo3-4B\" OR url:huggingface.co/blog/allenai/molmo3) -is:retweet -MolmoWeb",
+  "medgemma-2": "(\"MedGemma 2\" OR \"MedGemma-2\" OR medgemma-2 OR \"medgemma 2\") -is:retweet",
+  "notion-notetaker": "(\"Notion Notetaker\" OR (Notion (notetaker OR \"meeting notes\") (AI OR agent OR transcript))) -is:retweet",
+  "soduwork": "(SoduWork OR url:soduwork.ai OR \"mdiri-ai/SoduWork\") -is:retweet",
+  "finerd-split": "(\"finerd split\" OR url:finerd.ai/split OR (finerd (split OR iMessage OR Splitwise))) -is:retweet",
+  "notchnook-windows": "(NotchNook OR url:notchnook.win OR \"getnotchnook\") -is:retweet",
+  "lansy-desk": "(\"Lansy Desk\" OR (Lansy (meeting OR notetaker OR desk)) OR url:lansy.ai) -is:retweet",
+  "scrapewise": "(Scrapewise OR url:scrapewise.ai OR \"scrapewise.ai\") -is:retweet",
+  "email-validation": "(url:email-validation.org OR \"email-validation.org\" OR (\"Email Validation\" (MCP OR API OR verification))) -is:retweet",
+  "codeyy": "(codeyy OR url:codeyy.ai OR \"codeyy.ai\") -is:retweet"
 }

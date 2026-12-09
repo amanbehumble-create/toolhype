@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-12-07T01:50:46.171Z",
+ "computedAt": "2026-12-09T01:23:43.234Z",
  "method": "v1",
  "tools": {
   "inbox-zero": {
@@ -13660,6 +13660,356 @@
    "topPosts": [],
    "sampleAsOf": "2026-12-07T01:50:46.171Z",
    "computedAt": "2026-12-07T01:50:46.171Z"
+  },
+  "nano-banana-3": {
+   "status": "live",
+   "query": "(\"Nano Banana 3\" OR \"Nano Banana Pro 3\" OR \"nano-banana-3\") -is:retweet",
+   "mentions24h": 8467,
+   "mentions7d": 8645,
+   "priorDailyAvg": 29.8,
+   "velocity": 284.17,
+   "daily": [
+    55,
+    32,
+    12,
+    10,
+    12,
+    57,
+    8467
+   ],
+   "peakDay": 8467,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 24,
+    "likes": 59,
+    "reposts": 3,
+    "replies": 8
+   },
+   "parts": {
+    "volume": 39.4,
+    "velocity": 25,
+    "engagement": 9.6
+   },
+   "score": 74,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
+  },
+  "cohere-transcribe-2": {
+   "status": "live",
+   "query": "(\"Cohere Transcribe 2\" OR \"Transcribe 2\" Cohere OR cohere-transcribe-2) -is:retweet",
+   "mentions24h": 754,
+   "mentions7d": 1009,
+   "priorDailyAvg": 42.7,
+   "velocity": 17.66,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    255,
+    754
+   ],
+   "peakDay": 754,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 358,
+    "reposts": 44,
+    "replies": 37
+   },
+   "parts": {
+    "volume": 30,
+    "velocity": 25,
+    "engagement": 13.8
+   },
+   "score": 69,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2130397239642366420",
+     "url": "https://x.com/voicearena_ai/status/2130397239642366420",
+     "author": "voicearena_ai",
+     "text": "Congratulations to @cohere for securing #1 among open-weights models on Voice Arena's US English ASR leaderboard 🎉\n\nCohere Transcribe 2 leads with an OI-WER of 1.51%, the lowest of all 15 open-weights models.\n\nCohere…",
+     "created_at": "2026-12-08T20:20:57.000Z",
+     "likes": 80,
+     "reposts": 28,
+     "replies": 3,
+     "views": 21880,
+     "quotes": 3
+    },
+    {
+     "id": "2130002349410414727",
+     "url": "https://x.com/1vnzh/status/2130002349410414727",
+     "author": "1vnzh",
+     "text": "I would take a bullet for Cohere transcribe 2 and transcribe nano https://t.co/LtzPld2GAa",
+     "created_at": "2026-12-07T18:11:48.000Z",
+     "likes": 119,
+     "reposts": 4,
+     "replies": 14,
+     "views": 3628,
+     "quotes": 0
+    }
+   ],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
+  },
+  "happywan": {
+   "status": "live",
+   "query": "(HappyWan OR \"Happy Wan\") -is:retweet",
+   "mentions24h": 12021,
+   "mentions7d": 16707,
+   "priorDailyAvg": 784.4,
+   "velocity": 15.33,
+   "daily": [
+    31,
+    15,
+    26,
+    216,
+    175,
+    4223,
+    12021
+   ],
+   "peakDay": 12021,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 731,
+    "reposts": 80,
+    "replies": 88
+   },
+   "parts": {
+    "volume": 42.2,
+    "velocity": 25,
+    "engagement": 15.3
+   },
+   "score": 83,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2130398338034143320",
+     "url": "https://x.com/shishirdotai/status/2130398338034143320",
+     "author": "shishirdotai",
+     "text": "Malfoid Extras 💚 | Parrot Knows the Truth! 🦜😭\n\nA talking parrot just exposed Malfoid's biggest secret! 💚 Made this 45-second anime short with Happy Wan on Higgsfield. Single generation again i love this model🔥…",
+     "created_at": "2026-12-08T20:25:19.000Z",
+     "likes": 507,
+     "reposts": 63,
+     "replies": 11,
+     "views": 4223,
+     "quotes": 1
+    },
+    {
+     "id": "2130044688975691874",
+     "url": "https://x.com/ToshiArte/status/2130044688975691874",
+     "author": "ToshiArte",
+     "text": "Happy Wan surprised me. \n\nWanted to try the consistency in 45 seconds with something chill, colorful. I think it is a great model. Was very hesitant about it but it is much better than what I thought. At least after a…",
+     "created_at": "2026-12-07T21:00:02.000Z",
+     "likes": 105,
+     "reposts": 6,
+     "replies": 28,
+     "views": 2421,
+     "quotes": 1
+    },
+    {
+     "id": "2130384972771107132",
+     "url": "https://x.com/_CrownDEX/status/2130384972771107132",
+     "author": "_CrownDEX",
+     "text": "Made with Happy Wan on @Higgsfield\n\nI wanted to see how far one prompt could go: a hypercar, a collapsed bridge, and a car that becomes a horse.\n\nImpressed by how well Happy Wan holds the story together across 45…",
+     "created_at": "2026-12-08T19:32:12.000Z",
+     "likes": 34,
+     "reposts": 0,
+     "replies": 29,
+     "views": 11177,
+     "quotes": 0
+    }
+   ],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
+  },
+  "web2labs-studio": {
+   "status": "live",
+   "query": "(url:web2labs.com OR \"web2labs.com\" OR \"Web2Labs Studio\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
+  },
+  "reclip": {
+   "status": "live",
+   "query": "(url:reclip.io OR \"reclip.io\" OR @reclip_io OR \"Reclip AI\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
+  },
+  "imageupscale": {
+   "status": "live",
+   "query": "(url:imageupscale.com OR \"imageupscale.com\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
+  },
+  "socialecho": {
+   "status": "live",
+   "query": "(url:socialecho.net OR \"socialecho.net\" OR \"SocialEcho AI\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
+  },
+  "watchtotext": {
+   "status": "live",
+   "query": "(WatchToText OR url:watchtotext.com OR \"watchtotext.com\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-09T01:23:43.234Z",
+   "computedAt": "2026-12-09T01:23:43.234Z"
   }
  }
 }

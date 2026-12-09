@@ -374,5 +374,13 @@
   "lansy-desk": "(\"Lansy Desk\" OR (Lansy (meeting OR notetaker OR desk)) OR url:lansy.ai) -is:retweet",
   "scrapewise": "(Scrapewise OR url:scrapewise.ai OR \"scrapewise.ai\") -is:retweet",
   "email-validation": "(url:email-validation.org OR \"email-validation.org\" OR (\"Email Validation\" (MCP OR API OR verification))) -is:retweet",
-  "codeyy": "(codeyy OR url:codeyy.ai OR \"codeyy.ai\") -is:retweet"
+  "codeyy": "(codeyy OR url:codeyy.ai OR \"codeyy.ai\") -is:retweet",
+  "nano-banana-3": "(\"Nano Banana 3\" OR \"Nano Banana Pro 3\" OR \"nano-banana-3\") -is:retweet",
+  "cohere-transcribe-2": "(\"Cohere Transcribe 2\" OR \"Transcribe 2\" Cohere OR cohere-transcribe-2) -is:retweet",
+  "happywan": "(HappyWan OR \"Happy Wan\") -is:retweet",
+  "web2labs-studio": "(url:web2labs.com OR \"web2labs.com\" OR \"Web2Labs Studio\") -is:retweet",
+  "reclip": "(url:reclip.io OR \"reclip.io\" OR @reclip_io OR \"Reclip AI\") -is:retweet",
+  "imageupscale": "(url:imageupscale.com OR \"imageupscale.com\") -is:retweet",
+  "socialecho": "(url:socialecho.net OR \"socialecho.net\" OR \"SocialEcho AI\") -is:retweet",
+  "watchtotext": "(WatchToText OR url:watchtotext.com OR \"watchtotext.com\") -is:retweet"
 }

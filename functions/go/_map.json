@@ -231,7 +231,7 @@
  "pawline": "https://www.pawline.inc",
  "claude-fable-5-2": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
  "gemini-4-carbon": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
- "muse-ember": "https://research.meta.ai/blog/muse-ember",
+ "muse-ember": "https://research.meta.ai/blog/muse-ember-1-1",
  "muxflow": "https://github.com/gal064/muxflow",
  "akii-seo-optimizer": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
  "agentseo": "https://www.agentseo.dev",
@@ -374,5 +374,13 @@
  "lansy-desk": "https://lansy.ai/desk",
  "scrapewise": "https://scrapewise.ai/",
  "email-validation": "https://email-validation.org/",
- "codeyy": "https://codeyy.ai/en"
+ "codeyy": "https://codeyy.ai/en",
+ "nano-banana-3": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+ "cohere-transcribe-2": "https://cohere.com/blog/transcribe-2",
+ "happywan": "https://www.qwencloud.com/models/happywan",
+ "web2labs-studio": "https://www.web2labs.com/studio",
+ "reclip": "https://www.reclip.io/",
+ "imageupscale": "https://www.imageupscale.com/",
+ "socialecho": "https://www.socialecho.net/",
+ "watchtotext": "https://watchtotext.com/"
 }

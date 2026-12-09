@@ -6468,7 +6468,7 @@
   {
     "slug": "muse-ember",
     "name": "Muse Ember",
-    "url": "https://research.meta.ai/blog/muse-ember",
+    "url": "https://research.meta.ai/blog/muse-ember-1-1",
     "affiliateUrl": null,
     "category": "agents",
     "useCases": [
@@ -6477,8 +6477,8 @@
       "chat"
     ],
     "pricing": "paid",
-    "verdict": "Meta's smallest and cheapest model, released Nov 9, 2026: built for the repetitive work agents do all day (tool calls in sequence, routing, test runs, small code fixes) with a 1M-token context window and up to 512K output tokens. $0.10 in / $0.50 out per million tokens on the Meta Model API (muse-ember-1.0), also in Muse Code, Google Cloud, OpenRouter and OpenCode. Artificial Analysis puts it about level with Claude Haiku 5.5 at roughly a third of the cost per task. A small model: use it for high-volume steps, not your hardest reasoning.",
-    "useThisIf": "you run agents or pipelines that make thousands of small calls and want to cut the bill.",
+    "verdict": "Meta's smallest and cheapest model, first released 9 Nov 2026 and updated to Muse Ember 1.1 on 8 Dec 2026. It is built for the repetitive work agents do all day (tool calls in sequence, routing, test runs, small code fixes), with a 1M-token context window and up to 512K output tokens. Meta says 1.1 is smarter across agents, coding and multimodal work at about half the cost per task, and positions it as a subagent that handles the volume while a larger model such as Muse Wonder plans. Meta's chart, citing the Artificial Analysis Intelligence Index, shows 1.1 at 40.8 for $0.077 per task, against 36.1 for $0.136 for 1.0; those are Meta's published figures. Pricing checked 9 Dec 2026 on research.meta.ai/blog/muse-ember-1-1: free through 15 Dec 2026; after that $0.07 per million input tokens and $0.35 per million output tokens, 30% below 1.0, with no premium for long prompts and cached input at $0.002 per million. Available as muse-ember-1.1 on Muse Code and the Meta Model API, and through Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel and Box.",
+    "useThisIf": "you run agents or pipelines that make thousands of small calls and want to cut the bill, including as a cheaper subagent under a larger planning model.",
     "alternatives": [
       "claude-haiku-5-5",
       "muse-spark",
@@ -10558,6 +10558,230 @@
     "source": "submission",
     "logo": "/logos/codeyy.png",
     "addedAt": "2026-12-07",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "nano-banana-3",
+    "name": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "category": "design",
+    "useCases": [
+      "design",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "Google DeepMind's newest image generation and editing model, dated 8 Dec 2026 on the Google blog, which says it started rolling out globally that day. Its pitch is precise editing: you tap, doodle or describe one object and change only that, and Google says a flat image can be split into background, object and text layers, with hidden parts filled in. It adds transparent backgrounds, recoloring by hex code, font-named text restyling, SVG output from the API or Google Flow, subject consistency across multi-turn edits, and upscaling to 4K and 8K. The blog lists it in the Gemini app, Google Search and Gemini Notebook; in Google Flow for creatives; in Google AI Studio and the Gemini API paid tier for builders; and says integrations are rolling out in Adobe, Figma Weave, Comfy and Unreal Engine. Google says every image it generates or edits carries a SynthID watermark and C2PA Content Credentials. Pricing checked 9 Dec 2026 on ai.google.dev/gemini-api/docs/pricing (model id gemini-nano-banana-3): no API free tier. Standard paid tier is $1.50 per million input tokens, $7.50 per million output tokens for text and thinking, and $30.00 per million image-output tokens, which Google equates to $0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K and $0.3402 per 8K. Batch is half of that ($0.0168 / $0.0252 / $0.0567 / $0.1701 per image). Layered SVG output is billed at the same text and image output rates. Sites such as nano-banana3.io use the name but say they are not affiliated with Google.",
+    "useThisIf": "you want to edit one object, layer or text element in an image without regenerating the whole picture, and you are fine paying per image through the Gemini API or using it inside the Gemini app.",
+    "alternatives": [
+      "ideogram",
+      "kling-image-4",
+      "midjourney"
+    ],
+    "source": "launch",
+    "logo": "/logos/nano-banana-3.png",
+    "addedAt": "2026-12-09",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "cohere-transcribe-2",
+    "name": "Cohere Transcribe 2",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "productivity"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Cohere's open-weight speech-recognition models, announced 7 Dec 2026 on the Cohere blog and in the Cohere docs changelog: Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M). Both are Apache-2.0, and the Hugging Face repos CohereLabs/cohere-transcribe-2.0 and cohere-transcribe-2.0-nano carry the apache-2.0 license tag. Cohere says they were trained on 14 languages: English, French, German, Italian, Spanish, Portuguese, Greek, Dutch, Polish, Mandarin Chinese, Japanese, Korean, Vietnamese and Arabic. New built-in features are word-level timestamps, automatic language detection, and verbatim or clean transcript modes. Cohere says Transcribe 2 is the top open-weight model on the Hugging Face Open ASR Leaderboard, with 4.39% WER on the seven English datasets and 2.55% across six European languages, and that Nano matches the original Cohere Transcribe at a quarter of its size. Those are Cohere's figures; we did not re-run them. Pricing checked 9 Dec 2026: the weights are free to download. The launch post quotes OpenRouter at $0.000025 per second of audio for Transcribe 2 and $0.00000833 for Nano (about $0.09 and $0.03 per hour). Cohere's own API offers a free, rate-limited trial key, and Model Vault dedicated hosting is billed per GPU-hour; we did not find a per-minute Cohere API price for Transcribe 2.",
+    "useThisIf": "you want accurate open-weight transcription with word timestamps, including Arabic and Chinese, that you can run locally or call cheaply through OpenRouter.",
+    "alternatives": [
+      "scribe-v3",
+      "wispr-flow",
+      "elevenlabs"
+    ],
+    "source": "launch",
+    "logo": "/logos/cohere-transcribe-2.png",
+    "addedAt": "2026-12-09",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "happywan",
+    "name": "HappyWan",
+    "url": "https://www.qwencloud.com/models/happywan",
+    "category": "video",
+    "useCases": [
+      "video",
+      "marketing"
+    ],
+    "pricing": "paid (API)",
+    "verdict": "Alibaba's next-generation video model from its ATH unit, which the official GitHub repo describes as combining Wan and HappyHorse work. The repo was created 8 Dec 2026 at 00:00 HKT, and Alibaba Cloud Model Studio's model-release log and the QwenCloud changelog both list happywan and the faster happywan-prime under 2026-12-07. Alibaba calls it the world's first single-pass 45-second video generation. It takes text, images, video and audio, with up to 70 omni-modal references, and supports first-and-last-frame generation, targeted edits to specific time segments and visual elements, and video extension. Alibaba says it generates dialogue, background music and on-screen text in dozens of languages and dialects. Output is 480P, 720P or 1080P. The length and reference claims are Alibaba's own. Pricing checked 9 Dec 2026 on the QwenCloud HappyWan model page and the Model Studio happywan page (Singapore, international): $0.05 per second of generated video at 480P, $0.10 at 720P and $0.20 at 1080P. Input video is billed per second at the same rates for the chosen output resolution, so a 45-second 1080P clip with no video input is about $9.00. happywan-prime in Singapore costs $0.068 / $0.14 / $0.28 per second of generated video. Model Studio lists no playground for it. It is also on partner platforms such as fal and Runway.",
+    "useThisIf": "you need one continuous AI video of up to 45 seconds, such as a short-drama scene or a full ad, guided by many image, video or audio references, and you are paying per second of output.",
+    "alternatives": [
+      "kling-ai",
+      "runway",
+      "higgsfield"
+    ],
+    "source": "launch",
+    "logo": "/logos/happywan.png",
+    "addedAt": "2026-12-09",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "web2labs-studio",
+    "name": "Web2Labs Studio",
+    "url": "https://www.web2labs.com/studio",
+    "category": "video",
+    "useCases": [
+      "video"
+    ],
+    "pricing": "freemium",
+    "verdict": "Web2Labs Studio finds moments in spoken recordings such as podcasts, talks and vlogs, cuts them into captioned clips sized for Shorts, TikTok, Reels and X, and writes post text, with a transcript editor for trimming and searching. The maker describes it as AI-assisted editing and clipping. Pricing checked 9 Dec 2026 on web2labs.com/pricing, in USD: Free is $0 a month with 60 credits a month (about 1 hour of source footage) and no card; the first successful Free export is watermark-free and later Free exports carry a watermark. Starter is $20 a month (250 credits, about 4 hours) and Creator is $50 a month (600 credits, about 10 hours), both billed monthly. Legend is $800 once for 10,000 credits that never expire (about 167 hours). One credit is one minute of source video. First subscriptions have a 30-day refund. The terms say accounts are 18+ and that accounts and purchases are not offered to users located in the United Kingdom. The impressum names the operator as Web2Labs, owned by Philipp Fanta, a sole proprietorship in Hoyerswerda, Germany. Privacy (/privacy) and terms (/terms-of-service) returned HTTPS 200 and were last updated 5 Dec 2026. Contact is mail@web2labs.com on the contact page. The Studio page returned HTTPS 200 with no redirects. The web2labs.com domain was registered 8 May 2016 (HKT).",
+    "useThisIf": "you have long spoken recordings and want captioned short clips picked out for you, with a free hour of footage a month, and you are not in the UK.",
+    "alternatives": [
+      "opusclip",
+      "descript"
+    ],
+    "source": "submission",
+    "logo": "/logos/web2labs-studio.png",
+    "addedAt": "2026-12-09",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "reclip",
+    "name": "Reclip",
+    "url": "https://www.reclip.io/",
+    "category": "video",
+    "useCases": [
+      "video"
+    ],
+    "pricing": "paid",
+    "verdict": "An AI creator workspace built around turning long videos into short captioned clips, with extra tools for AI video, image and voiceover generation, caption and subtitle removal, translation and dubbing, plus a video API and an MCP server for Claude Code and Cursor. Pricing checked 9 Dec 2026 on www.reclip.io/pricing: the FAQ says creating an account is free and that paid plans add processing credits, so this is not a free clipper. Monthly subscriptions are Starter $19 (300 credits a month), Pro $49 (800) and Creator $149 (2,500). On annual billing the monthly equivalents are $15 ($180 a year), $25 ($300 a year) and $75 ($900 a year). One-time credit packs run from 100 credits for $9.90 to 2,000 credits for $199, and purchased credits never expire. Prices exclude tax. The terms say Reclip does not offer refunds. Privacy is at /privacy-policy (last updated 1 Feb 2026) and terms at /terms (last updated 20 Sep 2026); both returned HTTPS 200. Contact is hello@reclip.io on both pages; the terms do not name a company. The homepage returned HTTPS 200 with no redirects. The reclip.io domain was registered 23 Aug 2025.",
+    "useThisIf": "you want one workspace for clipping long videos and cleaning up or localizing them, and you are fine paying from $9.90 for credits or $19 a month.",
+    "alternatives": [
+      "opusclip",
+      "descript",
+      "capcut"
+    ],
+    "source": "submission",
+    "logo": "/logos/reclip.png",
+    "addedAt": "2026-12-09",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "imageupscale",
+    "name": "ImageUpscale",
+    "url": "https://www.imageupscale.com/",
+    "category": "design",
+    "useCases": [
+      "design"
+    ],
+    "pricing": "freemium",
+    "verdict": "A browser AI image upscaler: upload a JPG, PNG or WebP up to 10 MB, sign in, and enlarge it 2× or 4×, with a PNG download and no watermark. The page title says \"Upscale Image to 4K & 16K for Free\", but the pricing page says 16K needs a paid plan, and free use is a one-time 30 credits on sign-up. Pricing checked 9 Dec 2026 on www.imageupscale.com/pricing: Free is $0 with 30 credits once, no card, about 3 upscales up to 24 MP. An upscale up to 24 MP costs 10 credits, and larger results cost more. Monthly plans are Starter $4.90 (200 credits), Pro $9.90 (500) and Premium $18.90 (1,200). On yearly billing they are $3.40 a month ($40.80 a year), $6.90 a month ($82.80 a year) and $13.90 a month ($166.80 a year). Failed jobs are refunded automatically. There is no batch upload or API. Privacy (/privacy-policy) and terms (/terms-conditions) returned HTTPS 200. Contact is support@imageupscale.com on the contact page. The homepage returned HTTPS 200 with no redirects. The imageupscale.com domain was registered 5 Dec 2020 (HKT).",
+    "useThisIf": "you want to enlarge photos 2× or 4× in the browser, can try it with 30 free credits, and don't mind that 16K output needs a paid plan.",
+    "alternatives": [
+      "krea",
+      "canva"
+    ],
+    "source": "submission",
+    "logo": "/logos/imageupscale.png",
+    "addedAt": "2026-12-09",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "socialecho",
+    "name": "SocialEcho",
+    "url": "https://www.socialecho.net/",
+    "category": "marketing",
+    "useCases": [
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "A social media workspace for brands, agencies and creators running several accounts: plan and schedule posts across 11 platforms, handle comments and DMs in one inbox, monitor posts and competitors, and use AI to draft captions, images and videos. The about page names the company as SAASBASE PTE. LTD., founded 2025. Pricing checked 9 Dec 2026 on www.socialecho.net/pricing, priced per connected social account: the Free plan is $0 forever for 1 social account, with comments and DMs, AI content, analytics and 300 bonus credits. For 5 social accounts, Basic is shown at $15.00 a month with a struck-through $18.75 and $180.00 per year, and Team at $20.00 a month with a struck-through $25.00 and $240.00 per year; the yearly billing option is labeled 20% off, so the lower figures are the yearly-billing rate. Paid plans have a 7-day free trial with no credit card. Privacy (/privacy/) and terms (/terms/, effective 3 Jan 2026) returned HTTPS 200 and both name SAASBASE PTE. LTD. The site lists support@socialecho.net and marketing@socialecho.net. The homepage returned HTTPS 200 with no redirects. The socialecho.net domain was registered 27 Mar 2025.",
+    "useThisIf": "you manage several brand or client social accounts and want scheduling, a shared inbox and AI captions in one workspace, starting on a free plan for one account.",
+    "alternatives": [
+      "posthut",
+      "overads"
+    ],
+    "source": "submission",
+    "logo": "/logos/socialecho.png",
+    "addedAt": "2026-12-09",
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "slug": "watchtotext",
+    "name": "WatchToText",
+    "url": "https://watchtotext.com/",
+    "category": "video",
+    "useCases": [
+      "video",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "A transcript tool for public YouTube, TikTok and Instagram links, with copy and TXT, SRT and VTT downloads. It reads an existing caption track when there is one; for TikTok videos without captions and for Instagram it can run speech recognition on the audio, and it also takes uploaded audio or video files up to 20 minutes. Pricing checked 9 Dec 2026 on watchtotext.com/pricing/: transcripts are free with no sign-up. Optional one-time YouTube credit packs are 100 transcripts for $4.99 and 250 for $9.99; they only apply to YouTube videos that have captions but block the free reader, not to TikTok, Instagram or uploaded files. Credits do not expire, and unused packs can be refunded within 14 days if 5 credits or fewer were used. Limits per network are 3 links a minute, plus 30 minutes of speech recognition a day for TikTok and Instagram. Privacy (/privacy/, last updated 30 Nov 2026) and terms (/terms/, last updated 2 Nov 2026) returned HTTPS 200. Contact is contact@watchtotext.com on the contact page; the about page says the team does not publish personal names. The TikTok page returned HTTPS 200 with no redirects. The watchtotext.com domain was registered 17 Sep 2026.",
+    "useThisIf": "you want a quick free transcript of a public TikTok, YouTube or Instagram video as text or an SRT file, without an account.",
+    "alternatives": [
+      "transcript-dock",
+      "descript"
+    ],
+    "source": "submission",
+    "logo": "/logos/watchtotext.png",
+    "addedAt": "2026-12-09",
     "affiliateUrl": null,
     "featured": false,
     "buzz": {

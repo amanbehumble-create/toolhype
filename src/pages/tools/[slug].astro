@@ -41,6 +41,26 @@ const kind = /^(free|freemium|paid|open-source|open-weight)$/.test(t.pricing) ? 
 const cut = (v: string, from = 0): number => { const re = /[.!?]["')]?\s+(?=[A-Z0-9"'(])/g; re.lastIndex = from; let m;
   while ((m = re.exec(v))) { if (!/\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S)\.$/.test(v.slice(0, m.index + 1))) return m.index + m[0].trimEnd().length; } return v.length; };
 const lead = ((i) => (i < 60 ? t.verdict.slice(0, cut(t.verdict, i)) : t.verdict.slice(0, i)))(cut(t.verdict)).trim();
+// Meta description: end on a sentence (or a semicolon/dash clause outside parentheses) instead of cutting mid-thought
+// with an ellipsis. Falls back to the old word-boundary cut with "…" only when no clean boundary fits in 160 chars.
+const META_ABBR = /\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S|No)\.$/;
+const sentenceEnds = (v: string): number[] => { const out: number[] = [];
+  for (const m of v.matchAll(/[.!?]["')]?(?=\s|$)/g)) if (!META_ABBR.test(v.slice(0, (m.index ?? 0) + 1))) out.push((m.index ?? 0) + m[0].length);
+  return out; };
+const parenDepth = (s: string, i: number) => { let d = 0; for (const c of s.slice(0, i)) { if (c === '(' || c === '[') d++; else if (c === ')' || c === ']') d--; } return d; };
+const metaDescription = (name: string, verdict: string): string => {
+  const v = verdict.trim();
+  const base = `${name}: ${v}`;
+  const full = base + (v.length < 110 ? ' Use cases, pricing, alternatives and live X buzz.' : '');
+  if (full.length <= 160) return full;
+  let best = '';
+  for (const e of sentenceEnds(v)) { const cand = `${name}: ${v.slice(0, e)}`.trim(); if (cand.length <= 160) best = cand; else break; }
+  if (best.length >= 60) return best;
+  const lim = Math.min(v.length, 160 - (name.length + 2));
+  const clauses = [...v.slice(0, lim).matchAll(/[;:—] /g)].map((m) => m.index ?? 0).filter((c) => parenDepth(v, c) === 0);
+  for (const c of clauses.reverse()) { const cand = `${name}: ${v.slice(0, c)}`.replace(/[\s,;:—]+$/, ''); if (cand.length >= 70) return cand + '.'; }
+  return base.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+};
 const faq: [string, string][] = [
   [`What is ${t.name}?`, t.verdict],
   [`Who should use ${t.name}?`, `Use ${t.name} if ${t.useThisIf}`],
@@ -48,7 +68,7 @@ const faq: [string, string][] = [
   ...(altNames.length ? [[`What are alternatives to ${t.name}?`, `Alternatives include ${altNames.join(', ')}.`] as [string, string]] : []),
 ];
 ---
-<Base title={`${t.name}: review, use cases & alternatives`} description={`${t.name}: ${t.verdict}${t.verdict.length < 110 ? " Use cases, pricing, alternatives and live X buzz." : ""}`} ogImage={`/og/tool-${t.slug}.png`} jsonld={[appLd(t), faqLd(faq), crumbsLd([['Home', '/'], ...(cat ? [[`Best ${cat.name} tools`, `/best/${cat.slug}`] as [string, string]] : []), [t.name, `/tools/${t.slug}`]])]}>
+<Base title={`${t.name}: review, use cases & alternatives`} description={metaDescription(t.name, t.verdict)} ogImage={`/og/tool-${t.slug}.png`} jsonld={[appLd(t), faqLd(faq), crumbsLd([['Home', '/'], ...(cat ? [[`Best ${cat.name} tools`, `/best/${cat.slug}`] as [string, string]] : []), [t.name, `/tools/${t.slug}`]])]}>
 <Shell><article class="card prose">
   <div style="display:flex;gap:1rem;align-items:center"><div class="vote" data-vote={t.slug}><button aria-label="Upvote">▲</button><span class="n">0</span></div>
   {t.logo ? <img class="avatar logo" src={t.logo} alt={`${t.name} logo`} width="56" height="56" /> : <div class="avatar">{t.name[0]}</div>}<h1 style="margin:0">{t.name}</h1></div>
@@ -63,7 +83,7 @@ const faq: [string, string][] = [
       <div class="stat"><b>{fmt(b.mentions24h!)}</b><span>posts, last 24h</span></div>
       <div class="stat"><b>{fmt(b.mentions7d!)}</b><span>posts, last 7 days</span></div>
       <div class="stat"><b>{velText(b)}</b><span>24h vs prior daily avg ({b.priorDailyAvg! < 1 ? 'under 1' : fmt(Math.round(b.priorDailyAvg!))})</span></div>
-      <div class="stat"><b>{fmt(b.sample!.likes)}</b><span>likes in top {b.sample!.posts} sampled posts</span></div>
+      {b.sample!.posts > 0 ? <div class="stat"><b>{fmt(b.sample!.likes)}</b><span>likes in top {b.sample!.posts} sampled posts</span></div> : <div class="stat"><b>—</b><span>no engagement sample yet</span></div>}
     </div>
     <svg class="spark" viewBox="0 0 300 80" preserveAspectRatio="none" role="img" aria-label={`Daily X mentions over 7 days: ${d.join(', ')}`}><path class="a" d={`${line} L300,80 L0,80 Z`}/><path class="l" d={line}/></svg>
     <p class="muted" style="font-size:.75rem;margin-top:0">Daily X posts, last 7 days (oldest → today): {d.join(' · ')}. Score parts: volume {b.parts!.volume}/50, spike {b.parts!.velocity}/25, engagement {b.parts!.engagement}/25. <a href="/buzz" style="color:var(--accent-ink)">Method</a></p>

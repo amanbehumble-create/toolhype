@@ -382,5 +382,9 @@
   "reclip": "(url:reclip.io OR \"reclip.io\" OR @reclip_io OR \"Reclip AI\") -is:retweet",
   "imageupscale": "(url:imageupscale.com OR \"imageupscale.com\") -is:retweet",
   "socialecho": "(url:socialecho.net OR \"socialecho.net\" OR \"SocialEcho AI\") -is:retweet",
-  "watchtotext": "(WatchToText OR url:watchtotext.com OR \"watchtotext.com\") -is:retweet"
+  "watchtotext": "(WatchToText OR url:watchtotext.com OR \"watchtotext.com\") -is:retweet",
+  "ideogram-4-6-dev": "(\"Ideogram 4.6 Dev\" OR \"Ideogram 4.6\" OR ideogram-4.6-dev) -is:retweet",
+  "cora": "(Cora Canva OR \"Cora by Canva\" OR url:\"canva.com/canva-cora\" OR @canva Cora) -is:retweet",
+  "propr": "(url:propr.dev OR \"propr.dev\" OR @propr_dev) -is:retweet",
+  "cutready": "(CutReady OR url:cutready.site OR \"cutready.site\") -is:retweet"
 }

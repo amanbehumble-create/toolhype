@@ -10790,5 +10790,116 @@
       "mentions7d": null,
       "updatedAt": null
     }
+  },
+  {
+    "slug": "ideogram-4-6-dev",
+    "name": "Ideogram 4.6 Dev",
+    "url": "https://ideogram.ai/models/4.6-dev",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Ideogram's open-weights image editing model, which Ideogram's own page says was released on December 9, 2026. It is a 9.3-billion-parameter flow-matching transformer that edits an image from a plain-language instruction and also generates images from text, at up to 4096 × 4096 pixels. You download the weights and run or fine-tune them on your own GPU. The quantized fp8 (21 GB) and nf4 (14 GB) weights fit on a single 24 GB GPU; the full-precision bf16 download is 38 GB and is the only version that works with Diffusers. The weights are under the Ideogram 4.6 Non-Commercial Model Agreement, which allows commercial use only if total annual revenue, including affiliates, is under US$1 million, and serving it as an API or hosted service needs a separate agreement. The code is Apache-2.0. Ideogram notes the hosted Ideogram 4.6 in its app and API adds systems that are not in the open release, so results can differ. The Hugging Face repo ideogram-ai/Ideogram-4.6-dev had 284 likes and the GitHub repo ideogram-oss/ideogram4.6 had 79 stars when checked on 10 Dec 2026.",
+    "useThisIf": "you want an open-weights image editing model you can run, fine-tune or LoRA-train on your own 24 GB GPU, and the non-commercial licence fits your revenue.",
+    "alternatives": [
+      "ideogram",
+      "nano-banana-3"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-10",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/ideogram-4-6-dev.png"
+  },
+  {
+    "slug": "cora",
+    "name": "Cora by Canva",
+    "url": "https://www.canva.com/canva-cora/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "Canva's new AI creative partner, announced 8 Dec 2026 in Canva's newsroom, TechCrunch and The Verge, and on Product Hunt the same day. It replaces the many separate agents behind Canva AI 2.0 with a single agent that takes on whole projects inside the editor, such as a campaign strategy, a week of social posts, a presentation, a website or a video, and everything it builds stays editable in Canva's own design format and can follow your Brand Kit. It can keep working in the background after you close your laptop, has three intelligence tiers (Standard, Premium and Ultra), and suggests creator-made templates as you type. Canva says it cut the cost of delivering AI by up to 95% and that Cora is available on Canva Free and Pro around the world, with more plans coming soon; the newsroom TL;DR also lists Business. No separate Cora price is published. It is a rollout, so it may not be in every account yet.",
+    "useThisIf": "you already design in Canva and want one assistant to draft a whole set of on-brand, editable assets from a brief.",
+    "alternatives": [
+      "canva",
+      "canva-mcp"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-10",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/cora.png"
+  },
+  {
+    "slug": "propr",
+    "name": "ProPR",
+    "url": "https://propr.dev/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "verdict": "Self-hosted, open-source (Apache 2.0) GitHub orchestration for coding agents from Unchained Development OÜ in Estonia. You label a GitHub issue, ProPR runs Claude Code, Codex, Antigravity CLI, OpenCode, Mistral Vibe or Pi in an isolated container and git worktree on your own Linux Docker host or Fly.io account, and it opens a pull request you review and merge in GitHub; review comments steer follow-up commits. Putting several model labels on one issue opens one PR per model so you can compare them. It also plans large features into issues and posts read-only AI reviews with /review. You bring your own agent subscriptions or API keys; ProPR says it never marks up tokens. It is GitHub-only (no GitLab or Bitbucket). Pricing checked 10 Dec 2026 on propr.dev/pricing: Community self-hosting is $0 forever, with Connect webhook routing for up to 3 developers; Plus is $15 per user per month ($100 per user per year) for more developers and a secure tunnel to your UI; ProPR Hosted, a dedicated instance run by the ProPR team, is €59/month Solo, €149/month Team and €349/month Scale, excluding VAT. The site says 0.9.4 shipped 2 Dec 2026. The GitHub repo integry/propr had 52 stars when checked. The name is easy to confuse with an unrelated prop-trading firm also called Propr. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The propr.dev domain was registered 1 Dec 2025.",
+    "useThisIf": "your team works in GitHub and wants coding agents to pick up labelled issues and return pull requests you review, on your own server.",
+    "alternatives": [
+      "orca",
+      "claude-code",
+      "codex"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-10",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/propr.png"
+  },
+  {
+    "slug": "cutready",
+    "name": "CutReady",
+    "url": "https://cutready.site/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser tool that turns PNG, JPG, WebP or SVG artwork into multi-layer SVG and true-arc R12 DXF cut files for LightBurn, xTool, Glowforge, Cricut and Silhouette. Standard tracing runs locally in your browser with no upload and no account, and its exports are free. Optional AI Clean Up uses Google's Nano Banana 3 image model through WaveSpeed to flatten glare on 3D logos, strip notebook lines and stains from handwritten recipes, or straighten sign photos before tracing; that step uploads the image only when you click it. Pricing checked 10 Dec 2026 on cutready.site/pricing: the local engine is $0 forever. The first Google sign-in includes 1 free AI Clean Up, and one-time packs that never expire are Starter $4.99 for 10 runs, Maker $12.99 for 30 and Shop $27.99 for 70, with a commercial and Etsy shop licence and an automatic credit refund if a run fails. Operated by Vensira Aethelis Inc; privacy policy updated 30 Nov 2026; contact is support@cutready.site. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The cutready.site domain was registered 23 Nov 2026.",
+    "useThisIf": "you make laser, vinyl or Cricut cut files and want a free local PNG-to-SVG/DXF trace, with an optional paid AI cleanup for messy photos.",
+    "alternatives": [
+      "pic2svg",
+      "svgicons"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-10",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/cutready.png"
   }
 ]

@@ -41,7 +41,7 @@ const kind = /^(free|freemium|paid|open-source|open-weight)$/.test(t.pricing) ? 
 const cut = (v: string, from = 0): number => { const re = /[.!?]["')]?\s+(?=[A-Z0-9"'(])/g; re.lastIndex = from; let m;
   while ((m = re.exec(v))) { if (!/\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S)\.$/.test(v.slice(0, m.index + 1))) return m.index + m[0].trimEnd().length; } return v.length; };
 const lead = ((i) => (i < 60 ? t.verdict.slice(0, cut(t.verdict, i)) : t.verdict.slice(0, i)))(cut(t.verdict)).trim();
-// Meta description: end on a sentence (or a semicolon/dash clause outside parentheses) instead of cutting mid-thought
+// Meta description: end on a sentence (or a semicolon/dash clause, or failing that a comma, outside parentheses) instead of cutting mid-thought
 // with an ellipsis. Falls back to the old word-boundary cut with "…" only when no clean boundary fits in 160 chars.
 const META_ABBR = /\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S|No)\.$/;
 const sentenceEnds = (v: string): number[] => { const out: number[] = [];
@@ -59,6 +59,21 @@ const metaDescription = (name: string, verdict: string): string => {
   const lim = Math.min(v.length, 160 - (name.length + 2));
   const clauses = [...v.slice(0, lim).matchAll(/[;:—] /g)].map((m) => m.index ?? 0).filter((c) => parenDepth(v, c) === 0);
   for (const c of clauses.reverse()) { const cand = `${name}: ${v.slice(0, c)}`.replace(/[\s,;:—]+$/, ''); if (cand.length >= 70) return cand + '.'; }
+  // No sentence or clause end fits: end on the last comma (or colon) outside parentheses instead of an ellipsis, and
+  // drop a dangling conjunction or preposition ("..., and" -> "..."). Only when the result still says enough (>= 90 chars).
+  const commas = [...v.slice(0, lim).matchAll(/[,:]\s/g)].map((m) => m.index ?? 0).filter((c) => parenDepth(v, c) === 0);
+  for (const c of commas.reverse()) {
+    // Skip commas that belong together: "Oct 16, 2026", "1,000", or a list item followed by "and"/"or".
+    const after = v.slice(c + 1).trimStart();
+    if (/\d$/.test(v.slice(0, c)) && /^\d/.test(after)) continue;
+    if (/^(and|or)\b/i.test(after)) continue;
+    let head = v.slice(0, c).replace(/[\s,:]+$/, '');
+    head = head.replace(/\s+(and|or|but|with|for|to|of|in|on|as|the|plus)$/, '').replace(/\s+(a|an)$/, '');
+    // An "-able/-ible" word right before the comma is usually an adjective followed by its noun ("directable, emotionally…").
+    if (/[ai]ble$/i.test(head)) continue;
+    const cand = `${name}: ${head}`;
+    if (cand.length >= 90) return cand + '.';
+  }
   return base.slice(0, 157).replace(/\s+\S*$/, '') + '…';
 };
 const faq: [string, string][] = [

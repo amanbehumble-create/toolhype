@@ -1670,8 +1670,8 @@
       "design"
     ],
     "pricing": "paid",
-    "verdict": "Image generation via Discord and the Midjourney web app: strong at stylized, artistic stills with a distinctive look. Plans from Basic (~$10/mo) up; no official public API. Still a top pick for concept art and moodboards when you want that Midjourney aesthetic over photoreal defaults.",
-    "useThisIf": "you want stylized AI images with Midjourney's look and are fine working in Discord or their web app rather than an API.",
+    "verdict": "Midjourney is an AI image generator, used on the Midjourney website or in Discord, known for stylized, artistic images with a distinctive look. It also turns images into short videos. Version 9 became the default for everyone on 9 Dec 2026, replacing V8.2. According to Midjourney’s docs, V9 follows prompts more closely, accepts prompts up to four times longer than V8.2, renders text more reliably (including longer passages) and shows small details more clearly. V9 adds a Thinking mode (--thinking, or a toggle in the Image menu) for more complex prompts, a 4K upscaler that replaces the earlier Subtle and Creative upscalers and brings SD and HD images to 4096px, and --tile x / --tile y for patterns that repeat in one direction. Edits on V9 images still use the updated V8.2 Edit Model, which Midjourney says keeps faces and characters more consistent. The website now shows live image previews as you type, and Midjourney says the redesigned site is rolling out gradually. The anime-focused Niji 8 model launched on 24 Nov 2026. Pricing checked 11 Dec 2026 on midjourney.com/pricing (monthly): Basic $10, Standard $30, Pro $60, Mega $120; annual billing is 20% cheaper ($8, $24, $48 and $96 per month). Basic includes 3.3 Fast hours a month and no Relax mode. Standard and up include unlimited images in Relax mode; Pro and Mega add private creations (Stealth mode). There is no free plan and no official public API. Still a top pick for concept art, moodboards and illustrations when you want the Midjourney aesthetic.",
+    "useThisIf": "you want stylized AI images with Midjourney’s look, longer and more detailed prompts in V9, and you are happy to pay for a subscription and work on the website or in Discord rather than through an API.",
     "alternatives": [
       "ideogram",
       "canva"
@@ -10901,5 +10901,201 @@
       "updatedAt": null
     },
     "logo": "/logos/cutready.png"
+  },
+  {
+    "slug": "gemini-transcribe-1",
+    "name": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Google's new speech-to-text models, announced on the Google blog on 10 Dec 2026: Gemini Transcribe 1 for pre-recorded audio and Gemini Transcribe Live 1 for real-time streaming. Gemini Transcribe 1 handles recordings up to 8 hours long in one request, returns word-level timestamps, separates up to 8 speakers on recordings under 15 minutes, covers 93 languages and processes audio about 30% faster than Gemini 3.5 Transcribe, according to Google. Gemini Transcribe Live 1 is built for voice agents and 8kHz phone calls and supports 88 languages; Google says it ranks #1 for streaming word error rate and entity accuracy on Voice Arena. Both accept up to 1,000 custom terms (drug names, tickers, legal citations) and return language tags. Developers get them in the Gemini API and Google AI Studio, enterprises in Gemini for business, and consumers in the Gemini app and YouTube auto captions. Pricing checked 11 Dec 2026 on ai.google.dev/gemini-api/docs/pricing: the API free tier is free of charge (content used to improve Google's products). Paid Gemini Transcribe 1 costs $1.25 per 1M input audio tokens and $7.50 per 1M output text tokens, which Google estimates at about $0.0032 per minute ($0.19 per hour). Gemini Transcribe Live 1 is $2.50 and $15.00 per 1M tokens, about $0.0064 per minute ($0.38 per hour). Accuracy figures are Google's own.",
+    "useThisIf": "you need accurate transcripts of long recordings, meetings or podcasts, or low-latency speech-to-text for a voice agent or call centre, and you are building on the Gemini API or already use Google products.",
+    "alternatives": [
+      "cohere-transcribe-2",
+      "elevenlabs",
+      "descript"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-11",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gemini-transcribe-1.png"
+  },
+  {
+    "slug": "gemini-minis",
+    "name": "Gemini agent & minis in Google Workspace",
+    "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "paid (in Google Workspace Business plans)",
+    "verdict": "Google's agentic workspace, announced on 9 Dec 2026 in a CEO post and on the Workspace blog. You give the Gemini agent an objective instead of step-by-step instructions and it does multi-step work across Gmail, Docs, Sheets, Slides, Drive and Chat, pausing for your approval before external actions such as sending email. \"Minis\" are specialized agents for one function, role or project: personal minis work under your own identity, while team minis are coworker agents with their own Workspace account, email address (name@agents.yourcompany.com), Drive, Calendar and cloud computer, which start with zero access and see only what you share. Minis are rolling out in preview starting with team minis; personal minis and multi-user collaboration follow in later waves. Agents can reach tools such as Jira, Microsoft 365, Salesforce, ServiceNow and Slack through MCP, and a new admin console (gemini.admin.google.com) governs them. The Workspace blog says the Gemini agent is gradually rolling out to new self-service Workspace Business Standard and Business Plus customers, and to Business Starter customers for the standalone agent only; existing eligible customers phase in over the coming weeks. Enterprise Starter, Education and personal Google One accounts are excluded at first. Organizations not on Workspace can sign up for Team Standard (30-day free trial for up to 5 seats) or Team Premium through Gemini for business; prices for those plans were not shown in the posts we checked on 11 Dec 2026.",
+    "useThisIf": "your team works in Google Workspace on a Business plan and wants agents that carry out multi-step work across Gmail, Docs and Drive, with approval steps and admin controls.",
+    "alternatives": [
+      "gemini",
+      "manus",
+      "notion"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-11",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gemini-minis.png"
+  },
+  {
+    "slug": "openpond",
+    "name": "OpenPond",
+    "url": "https://openpond.ai/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (usage-based)",
+    "verdict": "Platform from Lost Labs LLC (doing business as OpenPond AI) for training, benchmarking and serving open-weight models, built around \"Ponder Training\" for continual learning: you set up a base model, adapters, graders and evals once, then retrain on new examples or rewards. Supported workflows include supervised fine-tuning, reinforcement learning with GRPO, and decision models, mostly with LoRA-style adapters. Base models listed on the homepage include Qwen3 0.6B and 8B, Qwen3.5 4B and 9B, Qwen3.8 27B, Nemotron Nano 9B v2 and Nemotron Lightning 3.5 30B A3B. It can import agent traces from Codex, Claude Code, OpenCode, OpenClaw and others, and offers a desktop app, an MCP server and benchmarking on your own datasets. Pricing checked 11 Dec 2026 on openpond.ai/pricing, pay as you go: training compute is $3.99/hour on an NVIDIA A100 80 GB, $6.49/hour on an H100 80 GB and $10.99/hour on a B200 180 GB; hosted Qwen3 8B inference is $6.48/hour. Credits can be added by card or USDC. Aimed at developers and teams, not casual users. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet-connect prompt or impersonation). The openpond.ai domain was registered 16 Dec 2024.",
+    "useThisIf": "you are a developer who wants to fine-tune or continually improve open-weight models on your own data and traces, benchmark them, and serve them, paying by the hour.",
+    "alternatives": [
+      "cloudgpu"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-11",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/openpond.png"
+  },
+  {
+    "slug": "tonestave",
+    "name": "ToneStave",
+    "url": "https://tonestave.com/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser AI stem splitter that separates an MP3, WAV, FLAC or M4A song (up to 50 MB and 10 minutes) into vocals and accompaniment, four stems (vocals, drums, bass, other) or five stems with piano. Results open in a Studio where you can solo or mute parts. It is free to try, but not fully free: you can run one separation per day and listen to the full tracks, and downloading WAV or ZIP stems needs credits. Pricing checked 11 Dec 2026 on tonestave.com/price: one-time credit packs are Starter $9.99 for 1 credit, Project $29.99 for 10 and Bulk $99.99 for 50, with no expiry; monthly subscriptions are Personal $19.99 (10 credits), Creator $39.99 (25), Pro $69.99 (50) and Studio $119.99 (100), with yearly plans at two months off. One credit covers up to 10 minutes of one song. Uploads and separated tracks are stored privately on Cloudflare R2 and processed on Runpod, and Studio files expire 24 hours after the task is created. Payments go through Stripe. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The tonestave.com domain was registered 3 Dec 2026, so it is very new.",
+    "useThisIf": "you want to pull vocals, drums, bass or an instrumental out of a song for practice, remixing or editing, and you are fine paying credits to download the stems.",
+    "alternatives": [
+      "vocalremove",
+      "suno"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-11",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/tonestave.png"
+  },
+  {
+    "slug": "pagepop",
+    "name": "PagePop",
+    "url": "https://pagepop.ai/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "Suite of specialized AI assistants from PAGEPOP TECHNOLOGY PTE. LTD. in Singapore that turn a plain-language request and your source materials into images, product listing visuals, posters, social posts, slide decks (exportable as PPTX), documents, product videos and short dramas, then let you refine the result in chat. It lists models including GPT Image 2.6, Nano Banana 2.1 and Seedance 2.5 and is available in several languages. Pricing checked 11 Dec 2026 on pagepop.ai/pricing, billed monthly: Free is $0 with 10 sign-up credits, 1K images, watermarked image downloads and 480P videos up to 5 seconds. Entry is $9.9 (marked limited-time), Standard $29 and Pro $79, each with daily and monthly credits, watermark-free downloads and commercial use; annual billing is advertised as 16% off. The \"limited-time\" labels mean paid prices may change. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, about page, contact, no wallet or impersonation). The pagepop.ai domain was registered 20 Mar 2025.",
+    "useThisIf": "you run a small shop or marketing team and want one chat-based tool for product images, posters, social content and slide decks, starting on a free plan with watermarked downloads.",
+    "alternatives": [
+      "canva",
+      "gamma",
+      "nano-banana-3"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-11",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/pagepop.png"
+  },
+  {
+    "slug": "work-address",
+    "name": "Work Address",
+    "url": "https://address.work/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Time tracker for freelancers, teams and companies that also records time spent by AI agents such as Claude Code, Codex and OpenClaw as their own line. The desktop TimeTracker app runs on macOS, Windows and Linux; Android is listed as coming. It counts key presses and clicks but not which keys, stops after 20 minutes idle, and lets the person recorded review screenshots and app details before a client sees them. You can share a report link and build invoices from tracked hours. The dashboard and API are MIT open source on GitHub (work-address), so companies can self-host. Pricing checked 11 Dec 2026 on address.work/en/premium: Free is $0 with every core feature, 14 days of visible history and up to two Contributors; Premium is free until 1 Feb 2027, then $4.99 per Contributor per month, with unlimited history and Contributors. The privacy policy mentions optional blockchain top-ups of account balance; we saw no wallet-connect prompt. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, about, contact, no impersonation). The address.work domain was registered 14 Apr 2026.",
+    "useThisIf": "you bill clients by the hour, including work done by coding agents, and want a transparent tracker with invoices and an open-source, self-hostable dashboard.",
+    "alternatives": [
+      "notion",
+      "claude-code"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-11",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/work-address.png"
+  },
+  {
+    "slug": "ai-agent-check",
+    "name": "AI Agent Check (MIK Group)",
+    "url": "https://www.mikgroup.ch/ai-agent-check/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "coding"
+    ],
+    "pricing": "free",
+    "verdict": "Free website checker from MIK Group GmbH, an SEO agency in Zurich, that tests whether a site is ready for AI agents and AI search. It checks robots.txt, sitemap and HTTP Link headers; llms.txt, llms-full.txt and Markdown via content negotiation; AI-bot rules and Content-Signal directives in robots.txt; discovery endpoints such as the MCP Server Card, Agent Skills and API catalog; and JSON-LD and Open Graph tags on the homepage. The interface is in German, and the page doubles as a pitch for the agency's paid GEO consulting. It is a simple one-page audit, not a monitoring product. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, impressum, contact, no wallet or impersonation). The mikgroup.ch domain was registered 22 Feb 2016.",
+    "useThisIf": "you can read German and want a quick free check of whether your site exposes robots.txt, sitemap, llms.txt, agent discovery files and structured data for AI crawlers.",
+    "alternatives": [
+      "ai-text-watermark-checker"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-11",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/ai-agent-check.png"
   }
 ]

@@ -386,5 +386,12 @@
  "ideogram-4-6-dev": "https://ideogram.ai/models/4.6-dev",
  "cora": "https://www.canva.com/canva-cora/",
  "propr": "https://propr.dev/",
- "cutready": "https://cutready.site/"
+ "cutready": "https://cutready.site/",
+ "gemini-transcribe-1": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+ "gemini-minis": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+ "openpond": "https://openpond.ai/",
+ "tonestave": "https://tonestave.com/",
+ "pagepop": "https://pagepop.ai/",
+ "work-address": "https://address.work/",
+ "ai-agent-check": "https://www.mikgroup.ch/ai-agent-check/"
 }

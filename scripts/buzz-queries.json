@@ -386,5 +386,12 @@
   "ideogram-4-6-dev": "(\"Ideogram 4.6 Dev\" OR \"Ideogram 4.6\" OR ideogram-4.6-dev) -is:retweet",
   "cora": "(Cora Canva OR \"Cora by Canva\" OR url:\"canva.com/canva-cora\" OR @canva Cora) -is:retweet",
   "propr": "(url:propr.dev OR \"propr.dev\" OR @propr_dev) -is:retweet",
-  "cutready": "(CutReady OR url:cutready.site OR \"cutready.site\") -is:retweet"
+  "cutready": "(CutReady OR url:cutready.site OR \"cutready.site\") -is:retweet",
+  "gemini-transcribe-1": "(\"Gemini Transcribe 1\" OR \"Gemini Transcribe Live 1\" OR \"gemini-transcribe-1\" OR \"gemini-transcribe-live-1\") -is:retweet",
+  "gemini-minis": "(\"Gemini minis\" OR \"Gemini mini\" OR \"team minis\" OR \"team mini\" Gemini OR \"personal minis\") -is:retweet",
+  "openpond": "(url:openpond.ai OR \"openpond.ai\" OR @openpondai OR \"Ponder Training\" OR \"OpenPond AI\") -is:retweet",
+  "tonestave": "(ToneStave OR url:tonestave.com OR \"tonestave.com\") -is:retweet",
+  "pagepop": "(PagePop OR url:pagepop.ai OR \"pagepop.ai\") -is:retweet",
+  "work-address": "(\"Work Address\" (timetracker OR \"time tracking\" OR agents OR \"address.work\") OR url:address.work OR \"address.work\") -is:retweet",
+  "ai-agent-check": "(url:mikgroup.ch OR \"mikgroup.ch\" OR @mikgroup1 OR \"MIK Group\" \"Agent Check\") -is:retweet"
 }

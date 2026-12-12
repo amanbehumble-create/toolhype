@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro'; import Shell from '../components/Shell.astro';
+import { crumbsLd } from '../lib/ld';
+const desc = 'toolhype is a public directory of AI tools and software, ranked by the Live X Buzz Score, with submissions, comparisons and Prompt Drop.';
+---
+<Base title="About toolhype" description={desc} jsonld={[crumbsLd([['Home', '/'], ['About', '/about']])]}>
+<Shell><article class="card prose">
+  <h1>About toolhype</h1>
+  <p>toolhype is a public directory of AI tools and software. Each listing has a verdict, a pricing note and a <a href="/buzz">Live X Buzz Score</a> built from public posts on X. The default order on the site follows that score.</p>
+  <p>Tools are grouped into communities such as <a href="/c/coding">coding</a> and <a href="/c/agents">agents</a>, with <a href="/best">best-of lists</a> and <a href="/vs">side-by-side comparisons</a>. <a href="/new">New this week</a> shows tools added in the last seven days.</p>
+  <h2>Submissions</h2>
+  <p>Makers can <a href="/submit">submit a tool</a> for free. Submissions are reviewed before anything is listed. A featured placement, when one is offered, is labelled and does not change the Buzz Score order.</p>
+  <h2>Prompt Drop</h2>
+  <p><a href="/prompts">Prompt Drop</a> is the newsletter: a weekly note on tools and a set of prompts. Signup opens on <a href="https://substack.com/@amanbehumble">Substack</a>.</p>
+  <h2>Outbound links</h2>
+  <p>Visit links go through <code>/go/</code> and then on to the tool's own site, with <code>ref=toolhype.dev</code> added. The directory is not the tool maker.</p>
+  <p>Questions and corrections: <a href="https://x.com/amanbehumble">@amanbehumble</a> on X. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>.</p>
+</article></Shell></Base>

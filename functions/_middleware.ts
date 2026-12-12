@@ -19,5 +19,10 @@ export const onRequest: PagesFunction<Env> = async (ctx) => {
         .bind(day, m[0]).run().catch(() => {}));
     }
   } catch {}
-  return ctx.next();
+  const path = new URL(ctx.request.url).pathname.replace(/\/$/, '') || '/';
+  const res = await ctx.next();
+  if (path !== '/404' && path !== '/404.html') return res;
+  const headers = new Headers(res.headers);
+  headers.set('X-Robots-Tag', 'noindex');
+  return new Response(res.body, { status: 404, headers });
 };

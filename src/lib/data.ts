@@ -2,6 +2,7 @@
 import toolsJson from '../data/tools.json';
 import commJson from '../data/communities.json';
 import buzzJson from '../data/buzz.json';
+import { stripResearchNotes } from './verdict';
 
 export interface BuzzPost { id: string; url: string; author: string | null; text: string; created_at: string; likes: number; reposts: number; replies: number; quotes: number; views?: number | null }
 export interface Buzz {
@@ -24,7 +25,7 @@ const withBuzz = (t: Tool): Tool => {
   if (!b || b.status !== 'live') return { ...t, buzz: { ...t.buzz, score: null, status: 'pending' } };
   return { ...t, buzz: { ...b, status: 'live', score: b.score, mentions7d: b.mentions7d, updatedAt: b.computedAt } };
 };
-const ALL = (toolsJson as Tool[]).map(withBuzz);
+const ALL = (toolsJson as Tool[]).map((t) => withBuzz({ ...t, verdict: stripResearchNotes(t.verdict) }));
 export const getTools = (): Tool[] => ALL;
 export const byBuzz = (a: Tool, b: Tool) => (b.buzz.score ?? -1) - (a.buzz.score ?? -1);
 // Velocity is 24h ÷ prior daily average (floored at 1), so a brand-new launch with ~0 prior posts shows absurd
@@ -37,6 +38,12 @@ export const hkt = (iso: string) => new Date(iso).toLocaleString('en-GB', { time
 export const LABEL: Record<string, string> = { hype: 'Hype', rising: '↗ Rising', steady: 'Steady', quiet: 'Quiet' };
 export const getTool = (slug: string) => getTools().find((t) => t.slug === slug);
 export const getCommunities = (): Community[] => commJson as Community[];
+/** Mid-sentence category name, keeping the AI acronym capitalized. */
+export const catLabel = (name: string) => name.toLowerCase().replace(/\bai\b/g, 'AI');
+/** Human title for a /c page. Agents does not become "Best AI agents AI tools". */
+export const communityTitle = (c: Community) => (c.slug === 'agents' ? 'Best AI agent tools' : c.slug === 'crypto' ? 'Best crypto tools' : `Best ${c.name} AI tools`);
+export const communityLink = (c: Community) => (c.slug === 'agents' ? 'best AI agent tools' : c.slug === 'crypto' ? 'best crypto tools' : `best ${catLabel(c.name)} AI tools`);
+export const toolCount = (n: number) => `${n} ${n === 1 ? 'tool' : 'tools'}`;
 export const getCommunity = (slug: string) => getCommunities().find((c) => c.slug === slug);
 export const toolsIn = (c: string) => getTools().filter((t) => t.useCases.includes(c));
 export const newThisWeek = (now = new Date()) =>
@@ -45,9 +52,9 @@ export const byNew = (a: Tool, b: Tool) => b.addedAt.localeCompare(a.addedAt);
 export const outUrl = (t: Tool) => t.affiliateUrl || t.url;
 export const goUrl = (t: Tool, from: string) => `/go/${t.slug}?from=${encodeURIComponent(from)}`;
 
-// Hot = upvotes (log) + X Buzz Score + recency boost that fades over ~3 days. Same formula runs client-side in Feed.astro.
+// Unused blend of upvotes, Buzz Score and recency. The feed's Hot tab sorts by Buzz Score only (Feed.astro).
 export function hot(votes: number, buzz: number | null, addedAt: string, now = Date.now()) {
   const ageH = Math.max(0, (now - new Date(addedAt).getTime()) / 36e5);
   return Math.log10(Math.max(votes, 1)) * 2 + (buzz ?? 0) / 20 + 3 * Math.exp(-ageH / 72);
 }
-export const SITE = { name: 'toolhype', tagline: 'AI tools + software, ranked by builders and buzz on X' };
+export const SITE = { name: 'toolhype', tagline: 'AI tools + software, ranked by live buzz on X' };

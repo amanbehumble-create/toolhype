@@ -30,7 +30,7 @@ const rows: [string, string, string][] = [
   ['Website', a.url, b.url],
 ];
 ---
-<Base title={notes?.title ?? `${a.name} vs ${b.name}: pricing, use cases & buzz`} description={notes?.description ?? `${a.name} vs ${b.name} compared: ${a.pricing} vs ${b.pricing}, use cases and live X buzz. ${buzzLine}`} jsonld={[faqLd(faq), appLd(a), appLd(b), crumbsLd([['Home', '/'], ['Comparisons', '/vs'], [`${a.name} vs ${b.name}`, `/vs/${p.slug}`]])]}>
+<Base title={notes?.title ?? `${a.name} vs ${b.name}: pricing, use cases & buzz`} description={notes?.description ?? `${a.name} vs ${b.name} compared: ${a.pricing} vs ${b.pricing}, use cases and live X buzz. ${buzzLine}`} ogImage={`/og/vs-${p.slug}.png`} jsonld={[faqLd(faq), appLd(a), appLd(b), crumbsLd([['Home', '/'], ['Comparisons', '/vs'], [`${a.name} vs ${b.name}`, `/vs/${p.slug}`]])]}>
 <Shell active="vs"><article class="card prose">
   <h1>{a.name} vs {b.name}</h1><p class="muted">Updated {new Date(BUZZ_AT).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "Asia/Hong_Kong" })}</p>
   <p><b>Short answer:</b> {notes?.bottomLine ? <>{notes.bottomLine} </> : <>{summary} </>}{buzzLine}</p>

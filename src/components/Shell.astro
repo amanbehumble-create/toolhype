@@ -28,7 +28,7 @@ const latestDrop = getIssues()[0];
     <slot name="about"/>
     <XCard place="sidebar"/>
     <AdSlot/>
-    <div class="card"><h3>The weekly drop</h3><p style="margin:.4rem 0"><a href={`/prompts/${latestDrop.slug}`} style="color:var(--accent-ink)">📋 Read Prompt Drop #{latestDrop.n} →</a></p>
+    <div class="card"><h3>Prompt Drop</h3><p style="margin:.4rem 0"><a href={`/prompts/${latestDrop.slug}`} style="color:var(--accent-ink)">📋 Read Prompt Drop #{latestDrop.n} →</a></p>
       <Subscribe label="Subscribe" place="sidebar" /></div>
     <div class="card"><h3>Trending on X</h3>
       <ol class="trend">{trendingOnX(5).map((t, i) => <li><span class="rk">{i + 1}</span>{t.logo && <img src={t.logo} alt={`${t.name} logo`} width="20" height="20" loading="lazy"/>}<a href={`/tools/${t.slug}`}>{t.name}</a><span class:list={['buzz', 'sm', t.buzz.label]}>{t.buzz.label === 'hype' ? '🔥' : ''}{t.buzz.score}</span></li>)}</ol>

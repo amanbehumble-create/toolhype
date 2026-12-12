@@ -19,11 +19,11 @@ const answer = tools.length
   : 'No new tools this week yet.';
 const ld = [listLd('New AI tools this week', tools), crumbsLd([['Home', '/'], ['New this week', '/new']]),
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: 'https://toolhype.dev/new', dateModified: BUZZ_AT, isPartOf: { '@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev' } },
-  ...(tools.length ? [faqLd([['What new AI tools came out this week?', answer], ['Where does toolhype find new AI tools?', 'A daily scan of Product Hunt, GitHub Trending and X, plus free community submissions. Every tool gets a real logo, an honest one-line verdict and a live X Buzz Score from public X data.']])] : [])];
+  ...(tools.length ? [faqLd([['What new AI tools came out this week?', answer], ['Where does toolhype find new AI tools?', 'A daily scan of Product Hunt, GitHub Trending and X, plus free community submissions. Every tool gets a real logo, an honest verdict and a live X Buzz Score from public X data.']])] : [])];
 ---
-<Base title={title} description={description} jsonld={ld}>
+<Base title={title} description={description} ogImage="/og/new.png" jsonld={ld}>
 <Shell active="new"><h1>New this week</h1>
-<p class="muted">The weekly drop, also sent as the newsletter. <a href="/rss.xml">RSS</a></p>
+<p class="muted">New AI tools added in the last 7 days. Also in <a href="/prompts">Prompt Drop</a>. <a href="/rss.xml">RSS</a></p>
 {tools.length > 0 && <div class="card answer" style="margin:.8rem 0">
   <p style="margin:0 0 .5rem">{answer}</p>
   <ul style="margin:0;padding-left:1.1rem">{newest.map((t) => <li><a href={`/tools/${t.slug}`}>{t.name}</a> <a class="chip c" href={`/c/${t.category}`} style="margin-left:.35rem;font-size:.7rem">c/{t.category}</a> <span class="muted">(added {t.addedAt}{SRC[t.source] && <> via {SRC[t.source]}</>})</span>: {t.useThisIf ? `use it if ${t.useThisIf}` : t.verdict}</li>)}</ul>

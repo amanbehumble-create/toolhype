@@ -11,7 +11,7 @@ const faq: [string, string][] = [
 ];
 const packsLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'X creator starter packs', numberOfItems: packs.length, itemListElement: packs.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: `Starter Pack #${p.n}: ${p.title}`, url: `https://toolhype.dev/creators/${p.slug}` })) };
 ---
-<Base title="X creators worth following for AI and vibe coding" description="toolhype's handpicked list of X creators worth following for AI and vibe coding, with a new creator unlocked daily. Every creator gets a page with their bio and X link." jsonld={[creatorsItemListLd('X creators worth following: Essentials', ess), packsLd, faqLd(faq), crumbsLd([['Home', '/'], ['X Creators', '/creators']])]}>
+<Base title="X creators worth following for AI and vibe coding" description="toolhype's handpicked list of X creators worth following for AI and vibe coding, with a new creator unlocked daily. Every creator gets a page with their bio and X link." ogImage="/og/creators.png" jsonld={[creatorsItemListLd('X creators worth following: Essentials', ess), packsLd, faqLd(faq), crumbsLd([['Home', '/'], ['X Creators', '/creators']])]}>
 <BadgeStyles />
 <Shell active="creators"><article class="card prose cr-page">
   <h1>X creators worth following for AI and vibe coding</h1>

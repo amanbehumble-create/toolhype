@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro'; import Shell from '../components/Shell.astro';
+import { crumbsLd } from '../lib/ld';
+const desc = 'How to use toolhype: a directory of AI tools, with submissions, Prompt Drop and links out to each tool.';
+---
+<Base title="Terms" description={desc} jsonld={[crumbsLd([['Home', '/'], ['Terms', '/terms']])]}>
+<Shell><article class="card prose">
+  <h1>Terms</h1>
+  <p>toolhype is a public directory of AI tools and software. These notes describe how the site works. They are not a contract and they do not claim that the site meets any particular law.</p>
+  <h2>Listings</h2>
+  <p>Verdicts, prices and scores are editorial notes from public pages and public posts on X. They can be incomplete or out of date. Check the tool's own site before you rely on a price, a plan or a feature. Rank order follows the <a href="/buzz">Live X Buzz Score</a> unless a page says otherwise. Featured placements are labelled and do not change that order.</p>
+  <h2>Links</h2>
+  <p>Visit links leave toolhype through <code>/go/</code> and open the tool's own website. toolhype does not run those products.</p>
+  <h2>Submissions</h2>
+  <p>Sending a tool through <a href="/submit">the form</a> asks for a review. It does not promise a listing, a rank, or a feature. Don't submit a tool you don't have the right to describe.</p>
+  <h2>Prompt Drop</h2>
+  <p><a href="/prompts">Prompt Drop</a> is the newsletter. Subscribing happens on <a href="https://substack.com/@amanbehumble">Substack</a>.</p>
+  <p>See <a href="/about">About</a> and <a href="/privacy">Privacy</a>. Questions: <a href="https://x.com/amanbehumble">@amanbehumble</a>.</p>
+</article></Shell></Base>

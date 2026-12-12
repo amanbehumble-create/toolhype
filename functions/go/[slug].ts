@@ -2,7 +2,7 @@
 // Only slugs in the build-time map redirect (no open redirect). Clicks go to private D1 (binding DB).
 import MAP from './_map.json';
 
-interface Env { DB?: D1Database; IP_SALT?: string }
+interface Env { DB?: D1Database; IP_SALT?: string; ASSETS?: Fetcher }
 const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|headless|python|curl|wget|httpclient|axios|node-fetch|go-http|java\/|scrapy|toolhype-scan|undici|lighthouse|pingdom|uptime|monitor|gptbot|chatgpt|claude|perplexity|bytespider|semrush|ahrefs/i;
 
 async function hash(s: string) {
@@ -10,10 +10,20 @@ async function hash(s: string) {
   return [...new Uint8Array(d)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
+async function notFound(ctx: EventContext<Env, string, unknown>, method: string) {
+  const headers = { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' };
+  if (method === 'HEAD') return new Response(null, { status: 404, headers });
+  if (ctx.env.ASSETS) {
+    const page = await ctx.env.ASSETS.fetch(new URL('/404', ctx.request.url));
+    return new Response(page.body, { status: 404, headers });
+  }
+  return new Response('Not found', { status: 404, headers: { ...headers, 'Content-Type': 'text/plain; charset=utf-8' } });
+}
+
 export const onRequestGet: PagesFunction<Env> = async (ctx) => {
   const slug = String(ctx.params.slug || '').toLowerCase();
   const base = (MAP as Record<string, string>)[slug];
-  if (!base) return Response.redirect(new URL('/', ctx.request.url).toString(), 302);
+  if (!base) return notFound(ctx, 'GET');
   const dest = new URL(base);
   dest.searchParams.set('ref', 'toolhype.dev');
   const req = ctx.request; const url = new URL(req.url);
@@ -44,7 +54,7 @@ export const onRequestGet: PagesFunction<Env> = async (ctx) => {
 // HEAD (link checkers, previews): same redirect, never logged.
 export const onRequestHead: PagesFunction<Env> = async (ctx) => {
   const base = (MAP as Record<string, string>)[String(ctx.params.slug || '').toLowerCase()];
-  if (!base) return Response.redirect(new URL('/', ctx.request.url).toString(), 302);
+  if (!base) return notFound(ctx, 'HEAD');
   const dest = new URL(base); dest.searchParams.set('ref', 'toolhype.dev');
   return new Response(null, { status: 302, headers: { Location: dest.toString(), 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
 };

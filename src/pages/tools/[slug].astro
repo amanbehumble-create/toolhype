@@ -1,7 +1,8 @@
 ---
 import SubStrip from '../../components/SubStrip.astro'; import BadgeSnippet from '../../components/BadgeSnippet.astro';
 import Base from '../../layouts/Base.astro'; import Shell from '../../components/Shell.astro';
-import { getTools, getTool, outUrl, goUrl, hkt, LABEL, getCommunity, toolsIn, byBuzz, velText, type Tool } from '../../lib/data'; import { appLd, faqLd, crumbsLd } from '../../lib/ld'; import { pairsFor } from '../../lib/geo';
+import { getTools, getTool, outUrl, goUrl, hkt, LABEL, getCommunity, toolsIn, byBuzz, velText, catLabel, type Tool } from '../../lib/data'; import { appLd, faqLd, crumbsLd } from '../../lib/ld'; import { pairsFor } from '../../lib/geo';
+import { firstSentence, shortVerdict, countLabel } from '../../lib/verdict';
 export const getStaticPaths = () => getTools().map((t) => ({ params: { slug: t.slug }, props: { t } }));
 const { t } = Astro.props as { t: Tool };
 const b = t.buzz;
@@ -22,8 +23,12 @@ const freeAnswer = (t: Tool) => {
   if (p === 'open-source') return `Yes. ${t.name} is open source, so you can use and self-host it for free. Any hosted version or the AI model it calls may cost extra.`;
   if (p === 'open-weight') return `${t.name} has open weights you can download and run yourself for free (check the license). Hosted API access is usually paid.`;
   if (p === 'pricing not published') return `${t.name} doesn't publish its pricing yet.`;
-  const inPlan = p.match(/^paid \((?:in )?(.*)\)$/)?.[1];
-  if (inPlan) return `No. ${t.name} is paid; it comes with ${inPlan}.`;
+  const paid = p.match(/^paid \((.*)\)$/);
+  if (paid) {
+    const inner = paid[1];
+    if (/^in /i.test(inner)) return `No. ${t.name} is paid; it comes with ${inner.slice(3)}.`;
+    return `No. ${t.name} is paid (${inner}).`;
+  }
   return `No. ${t.name} is a paid tool. See the verdict above for prices and any free trial.`;
 };
 // "a" vs "an" before the pricing word ("an open-source …", "a freemium …").
@@ -33,14 +38,11 @@ const art = (w: string) => (/^[aeiou]/i.test(w) ? 'an' : 'a');
 // Communities whose name already says "AI" or "assistant" get their own phrase, so the answer box doesn't read
 // "an AI agents AI tool" or "a chat assistants AI tool".
 const NOUN: Record<string, string> = { agents: 'AI agent tool', chat: 'AI chat assistant', crypto: 'crypto app' };
-const noun = NOUN[cat?.slug ?? t.category] ?? `${cat ? cat.name.toLowerCase() : t.category} AI tool`;
+const noun = NOUN[cat?.slug ?? t.category] ?? `${cat ? catLabel(cat.name) : t.category} AI tool`;
 const paidIn = t.pricing.match(/^paid \((.*)\)$/)?.[1];
 const kind = /^(free|freemium|paid|open-source|open-weight)$/.test(t.pricing) ? `${art(t.pricing)} ${t.pricing} ${noun}` : paidIn ? `a paid ${noun} (${paidIn})` : `${art(noun)} ${noun} (${t.pricing})`;
-// "In short" answer box: the verdict's first sentence (two if the first is very short) instead of repeating the
-// whole verdict, which is shown in full right below it.
-const cut = (v: string, from = 0): number => { const re = /[.!?]["')]?\s+(?=[A-Z0-9"'(])/g; re.lastIndex = from; let m;
-  while ((m = re.exec(v))) { if (!/\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S)\.$/.test(v.slice(0, m.index + 1))) return m.index + m[0].trimEnd().length; } return v.length; };
-const lead = ((i) => (i < 60 ? t.verdict.slice(0, cut(t.verdict, i)) : t.verdict.slice(0, i)))(cut(t.verdict)).trim();
+// "In short" and the "What is X?" FAQ use a short summary. The full verdict is shown once, under Verdict.
+const lead = shortVerdict(t.verdict);
 // Meta description: end on a sentence (or a semicolon/dash clause, or failing that a comma, outside parentheses) instead of cutting mid-thought
 // with an ellipsis. Falls back to the old word-boundary cut with "…" only when no clean boundary fits in 160 chars.
 const META_ABBR = /\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S|No)\.$/;
@@ -76,18 +78,35 @@ const metaDescription = (name: string, verdict: string): string => {
   }
   return base.slice(0, 157).replace(/\s+\S*$/, '') + '…';
 };
+const metaWithFacts = (t: Tool): string => {
+  let d = metaDescription(t.name, t.verdict);
+  if (d.length >= 120) return d;
+  const bits: string[] = [];
+  if (t.pricing && !d.toLowerCase().includes(t.pricing.toLowerCase())) bits.push(`Pricing: ${t.pricing}.`);
+  if (t.useThisIf && !d.includes(t.useThisIf.slice(0, 24))) bits.push(`Use it if ${t.useThisIf.replace(/\.$/, '')}.`);
+  if (t.buzz.status === 'live' && t.buzz.score != null && !d.includes('Buzz Score')) bits.push(`X Buzz Score ${t.buzz.score}/100.`);
+  for (const b of bits) {
+    if (d.length >= 120) break;
+    const next = `${d} ${b}`.replace(/\s+/g, ' ').trim();
+    if (next.length <= 160) { d = next; continue; }
+    const room = 160 - d.length - 1;
+    if (room >= 40) d = `${d} ${b.slice(0, room).replace(/[\s,;:]+$/g, '').replace(/\s+\S*$/, '')}.`;
+    break;
+  }
+  return d;
+};
 const faq: [string, string][] = [
-  [`What is ${t.name}?`, t.verdict],
+  [`What is ${t.name}?`, lead],
   [`Who should use ${t.name}?`, `Use ${t.name} if ${t.useThisIf}`],
   [`Is ${t.name} free?`, freeAnswer(t)],
   ...(altNames.length ? [[`What are alternatives to ${t.name}?`, `Alternatives include ${altNames.join(', ')}.`] as [string, string]] : []),
 ];
 ---
-<Base title={`${t.name}: review, use cases & alternatives`} description={metaDescription(t.name, t.verdict)} ogImage={`/og/tool-${t.slug}.png`} jsonld={[appLd(t), faqLd(faq), crumbsLd([['Home', '/'], ...(cat ? [[`Best ${cat.name} tools`, `/best/${cat.slug}`] as [string, string]] : []), [t.name, `/tools/${t.slug}`]])]}>
+<Base title={`${t.name}: review, use cases & alternatives`} description={metaWithFacts(t)} ogImage={`/og/tool-${t.slug}.png`} jsonld={[appLd(t), faqLd(faq), crumbsLd([['Home', '/'], ...(cat ? [[`Best ${cat.name} tools`, `/best/${cat.slug}`] as [string, string]] : []), [t.name, `/tools/${t.slug}`]])]}>
 <Shell><article class="card prose">
   <div style="display:flex;gap:1rem;align-items:center"><div class="vote" data-vote={t.slug}><button aria-label="Upvote">▲</button><span class="n">0</span></div>
   {t.logo ? <img class="avatar logo" src={t.logo} alt={`${t.name} logo`} width="56" height="56" /> : <div class="avatar">{t.name[0]}</div>}<h1 style="margin:0">{t.name}</h1></div>
-  <p class="answer"><b>In short:</b> {t.name} is {kind}. {lead}{t.buzz.status === 'live' ? ` X Buzz Score: ${t.buzz.score}/100 (${t.buzz.mentions7d?.toLocaleString('en-US')} posts in 7 days).` : ''}</p>
+  <p class="answer"><b>In short:</b> {t.name} is {kind}. {lead}{t.buzz.status === 'live' ? ` X Buzz Score: ${t.buzz.score}/100 (${countLabel(t.buzz.mentions7d, 'post', 'posts')} in 7 days).` : ''}</p>
   <p><b>Verdict:</b> {t.verdict}</p>{t.riskNote && <p class="muted"><b>Note:</b> {t.riskNote}</p>}<p><b>Use this if</b> {t.useThisIf}</p>
   <div class="meta">{t.useCases.filter((c) => getCommunity(c)).map((c) => <a class="chip c" href={`/c/${c}`}>c/{c}</a>)}<span class="chip">{t.pricing}</span></div>
   <p><a class="btn primary" data-track="visit:tool-page" href={goUrl(t, '/tools/' + t.slug)} rel={t.affiliateUrl ? 'sponsored nofollow noopener' : 'nofollow noopener'} target="_blank">Visit {t.name} →</a></p>
@@ -106,11 +125,11 @@ const faq: [string, string][] = [
       <a class="xpost" href={p.url} target="_blank" rel="noopener nofollow"><span class="m">@{p.author ?? 'x'} · {p.created_at.slice(0, 10)}</span><p>{p.text}</p>
       <span class="m">♥ {fmt(p.likes)} · ⟲ {fmt(p.reposts)} · 💬 {fmt(p.replies)}{p.views ? ` · 👁 ${fmt(p.views)}` : ''}</span></a>)}</> : <p class="muted" style="font-size:.8rem">No standout X posts yet (we only show posts with 100+ likes or 10K+ views).</p>}
   </> : <p class="muted">Score pending: this tool hasn't been through the daily X scan yet.</p>}
-  {alts.length > 0 && <><h2>Alternatives</h2><ul>{alts.map((a) => <li><a href={`/tools/${a.slug}`}>{a.name}</a>: {a.verdict}</li>)}</ul></>}
+  {alts.length > 0 && <><h2>Alternatives</h2><ul>{alts.map((a) => <li><a href={`/tools/${a.slug}`}>{a.name}</a>: {firstSentence(a.verdict)}</li>)}</ul></>}
   <p class="share" style="display:flex;gap:.5rem;flex-wrap:wrap;margin:1.25rem 0"><a class="btn" target="_blank" rel="noopener" href={`https://x.com/intent/post?text=${encodeURIComponent(`${t.name} on toolhype`)}&url=${encodeURIComponent(`https://toolhype.dev/tools/${t.slug}`)}`}>Share on X</a><button class="btn" type="button" data-copy={`https://toolhype.dev/tools/${t.slug}`} onclick="navigator.clipboard.writeText(this.dataset.copy).then(()=>{this.textContent='Copied!'})">Copy link</button></p>
-  {related.length > 0 && <><h2>Similar AI tools</h2><ul>{related.map((a) => <li><a href={`/tools/${a.slug}`}>{a.name}</a>: {a.verdict}</li>)}</ul></>}
+  {related.length > 0 && <><h2>Similar AI tools</h2><ul>{related.map((a) => <li><a href={`/tools/${a.slug}`}>{a.name}</a>: {firstSentence(a.verdict)}</li>)}</ul></>}
   {vs.length > 0 && <><h2>Comparisons</h2><ul>{vs.map((p) => <li><a href={`/vs/${p.slug}`}>{p.a.name} vs {p.b.name}</a></li>)}</ul></>}
-  {cat && <p>See all: <a href={`/best/${cat.slug}`}>best AI tools for {cat.name.toLowerCase()}</a> · <a href="/trending">trending AI tools today</a></p>}
+  {cat && <p>See all: <a href={`/best/${cat.slug}`}>best AI tools for {catLabel(cat.name)}</a> · <a href="/trending">trending AI tools today</a></p>}
   <h2>FAQ</h2>{faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
   <details id="badge"><summary><b>Get your badge</b>: maker of {t.name}? Add a free "Featured on toolhype" badge</summary><BadgeSnippet slug={t.slug} name={t.name} /><p class="muted"><a href="/badge">About the badge</a></p></details>
   <SubStrip place="tool-page" title="Never miss the next hot tool" sub="Weekly: what's hyped on X, and what's worth it."/>

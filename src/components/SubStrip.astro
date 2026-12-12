@@ -1,6 +1,6 @@
 ---
 import { SUBSCRIBE_URL } from './Subscribe.astro';
-const { place = 'substrip', title = 'Get the weekly drop', sub = 'Top AI tools + prompts. Free.' } = Astro.props;
+const { place = 'substrip', title = 'Get Prompt Drop', sub = 'Top AI tools + prompts. Free.' } = Astro.props;
 ---
 <form data-track={`sub:${place}`} class="substrip" action={SUBSCRIBE_URL} method="get" target="_blank" rel="noopener">
   <div class="ss-t"><b>✉️ {title}</b><span>{sub}</span></div>

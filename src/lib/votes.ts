@@ -3,6 +3,7 @@
 const KEY = 'th:votes';
 type Store = Record<string, 1>;
 const read = (): Store => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
+export const readVotes = (): Store => read();
 export const hasVoted = (slug: string) => !!read()[slug];
 export function toggle(slug: string): boolean {
   const s = read(); const on = !s[slug];

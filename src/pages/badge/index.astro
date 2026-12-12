@@ -4,10 +4,10 @@ import { getTools } from '../../lib/data'; import { crumbsLd, faqLd } from '../.
 const faq: [string, string][] = [
   ['Is the Featured on toolhype badge free?', 'Yes. Any tool listed on toolhype can use it for free. There is no payment, sign-up or tracking pixel; it is a plain SVG image.'],
   ['Where should the badge link?', "To your tool's own toolhype page (toolhype.dev/tools/your-tool). The snippet on your tool page already has the right link."],
-  ['Does the badge affect my ranking?', 'No. Rankings come from community upvotes and the Live X Buzz Score only.'],
+  ['Does the badge affect my ranking?', 'No. Rankings come from the Live X Buzz Score. The badge never changes them.'],
 ];
 ---
-<Base title="Featured on toolhype badge for makers" description="Free 'Featured on toolhype' badge for listed AI tools. Light and dark SVG, copy-paste HTML and Markdown, no tracking." jsonld={[faqLd(faq), crumbsLd([['Home', '/'], ['Badge', '/badge']])]}>
+<Base title="Featured on toolhype badge for makers" description="Free 'Featured on toolhype' badge for listed AI tools. Light and dark SVG, copy-paste HTML and Markdown, no tracking." ogImage="/og/badge.png" jsonld={[faqLd(faq), crumbsLd([['Home', '/'], ['Badge', '/badge']])]}>
 <Shell><article class="card prose">
   <h1>Featured on toolhype badge</h1>
   <p class="answer"><b>Short answer:</b> if your tool is listed on toolhype, add this free badge to your site or README. Open your tool's page and copy the snippet from "Get your badge", or swap <code>your-tool</code> below for your slug.</p>

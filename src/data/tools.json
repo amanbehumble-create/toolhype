@@ -3682,7 +3682,7 @@
       "design"
     ],
     "pricing": "freemium",
-    "verdict": "Upload a photo of your real room (and optional product/material references), describe the change, and get a realistic AI redesign that keeps layout and windows intact—furniture swaps, paint, kitchens, bathrooms, yards. Focused on decision-ready previews before you buy or renovate. Domain registered Sep 2026; brand new.",
+    "verdict": "Upload a photo of your real room (and optional product/material references), describe the change, and get a realistic AI redesign that keeps layout and windows intact—furniture swaps, paint, kitchens, bathrooms, yards. Focused on decision-ready previews before you buy or renovate.",
     "useThisIf": "you want to see how a sofa, paint color or layout would look in your actual room before committing.",
     "alternatives": [
       "canva",
@@ -4019,7 +4019,7 @@
       "coding"
     ],
     "pricing": "freemium",
-    "verdict": "API and MCP server that returns real eBay sold listings (up to 200 per call) with sold prices, item details and seller data, so your app or AI agent can price items from actual sales. Starts with 100 free units, then paid usage. Independent service, not affiliated with eBay; new site (domain registered Oct 2026).",
+    "verdict": "API and MCP server that returns real eBay sold listings (up to 200 per call) with sold prices, item details and seller data, so your app or AI agent can price items from actual sales. Starts with 100 free units, then paid usage. Independent service, not affiliated with eBay.",
     "useThisIf": "you resell on eBay or build pricing tools and want sold-price comps via API or MCP instead of scraping.",
     "alternatives": [],
     "source": "submission",
@@ -4859,7 +4859,7 @@
       "productivity"
     ],
     "pricing": "free",
-    "verdict": "One-click burner email inbox with no signup; messages last up to 8 days and the inbox is tied to your browser session. New site (domain registered Oct 2026).",
+    "verdict": "One-click burner email inbox with no signup; messages last up to 8 days and the inbox is tied to your browser session.",
     "useThisIf": "you want to try a tool or grab a download without handing over your real email.",
     "alternatives": [],
     "source": "submission",
@@ -5665,7 +5665,7 @@
       "coding"
     ],
     "pricing": "freemium",
-    "verdict": "Managed persistent Chrome for AI agents: isolated cloud browsers with saved login state, CDP connect, live view, plus fork/pause/resume. Free plan is 1 browser-hour/month; Basic $20/mo (250 hours) and Pro $99/mo. Submitted to toolhype Nov 4 2026; domain registered Oct 29 2026 so the product is very new — verify uptime and data handling before putting production credentials in a session.",
+    "verdict": "Managed persistent Chrome for AI agents: isolated cloud browsers with saved login state, CDP connect, live view, plus fork/pause/resume. Free plan is 1 browser-hour/month; Basic $20/mo (250 hours) and Pro $99/mo. The product is very new — verify uptime and data handling before putting production credentials in a session.",
     "useThisIf": "you need agents to keep logged-in browser state across runs and drive pages over CDP without hosting Chromium yourself.",
     "alternatives": [
       "strawberry",
@@ -5693,7 +5693,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Operations board for teams of AI agents and humans: run CrewAI/LangGraph/AutoGen (or custom) agents on one board with human-in-the-loop approvals, durable memory, MCP server and an audit trail. Free during public beta (generous limits); activity-event billing later with launch discounts. Submitted Nov 3 2026. Provider-agnostic — you still bring models and agent code.",
+    "verdict": "Operations board for teams of AI agents and humans: run CrewAI/LangGraph/AutoGen (or custom) agents on one board with human-in-the-loop approvals, durable memory, MCP server and an audit trail. Free during public beta (generous limits); activity-event billing later with launch discounts. Provider-agnostic — you still bring models and agent code.",
     "useThisIf": "you already build agents in several frameworks and need one place for approvals, memory and who-did-what logging.",
     "alternatives": [
       "agent-inbox",
@@ -5721,7 +5721,7 @@
       "chat"
     ],
     "pricing": "free",
-    "verdict": "Free desktop AI workspace (Windows/macOS) from Teatak: connect leading models, keep separate conversations, and use a built-in browser plus file/command tools, Studio docs/tables, scheduled tasks and plugins. Free for personal and commercial use; you bring your own model API keys. Submitted Nov 1 2026. Desktop install required — not a browser-only chat UI.",
+    "verdict": "Free desktop AI workspace (Windows/macOS) from Teatak: connect leading models, keep separate conversations, and use a built-in browser plus file/command tools, Studio docs/tables, scheduled tasks and plugins. Free for personal and commercial use; you bring your own model API keys. Desktop install required — not a browser-only chat UI.",
     "useThisIf": "you want one local app that mixes chat, browser, files and scheduled agent tasks across multiple model providers.",
     "alternatives": [
       "chatgpt",
@@ -5750,7 +5750,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Product-idea and listing helper for Etsy makers: discover ideas that match your skills/materials, check live market evidence and asking prices, then plan the make and prepare a listing. Idea checks are free without signup; deeper workflow sits behind an account. Submitted Nov 3 2026. Focused on physical handmade goods — not a general ecommerce research suite.",
+    "verdict": "Product-idea and listing helper for Etsy makers: discover ideas that match your skills/materials, check live market evidence and asking prices, then plan the make and prepare a listing. Idea checks are free without signup; deeper workflow sits behind an account. Focused on physical handmade goods — not a general ecommerce research suite.",
     "useThisIf": "you sell handmade goods on Etsy and want evidence-backed next-product ideas plus listing prep in one flow.",
     "alternatives": [
       "riff",
@@ -5778,7 +5778,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "AI audience panels for product and pricing validation: build personas, ask questions, surface objections before you build. 750 free trial credits; paid plans from $9.99/mo (Starter) and $29.99/mo (Growth). Domain since 2024; submitted Nov 3 2026. Synthetic panels are a research aid — not a substitute for talking to real customers.",
+    "verdict": "AI audience panels for product and pricing validation: build personas, ask questions, surface objections before you build. 750 free trial credits; paid plans from $9.99/mo (Starter) and $29.99/mo (Growth). Synthetic panels are a research aid — not a substitute for talking to real customers.",
     "useThisIf": "you want a quick AI stand-in audience to pressure-test a product idea, price or pitch before real user interviews.",
     "alternatives": [
       "empacer",
@@ -5806,7 +5806,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "AI visibility tracking for brands and agencies: ask ChatGPT, Claude, Gemini, Grok and Google AI Overviews the questions buyers ask, then see whether your brand appears, which competitors are named, citation sources and ranked Actions. Free Scan checks 10 questions across 3 models (no card); Starter $49/mo (1 workspace) and Growth $199/mo (3 workspaces); MCP included on every plan. Domain since Dec 2025; submitted Nov 5 2026. Synthetic AI answers are a research signal — not a substitute for real search analytics or customer interviews.",
+    "verdict": "AI visibility tracking for brands and agencies: ask ChatGPT, Claude, Gemini, Grok and Google AI Overviews the questions buyers ask, then see whether your brand appears, which competitors are named, citation sources and ranked Actions. Free Scan checks 10 questions across 3 models (no card); Starter $49/mo (1 workspace) and Growth $199/mo (3 workspaces); MCP included on every plan. Synthetic AI answers are a research signal — not a substitute for real search analytics or customer interviews.",
     "useThisIf": "you need evidence of how AI assistants name your brand vs competitors on buyer questions, with shareable Actions for content fixes.",
     "alternatives": [
       "audience-analysis",
@@ -5835,7 +5835,7 @@
       "coding"
     ],
     "pricing": "paid",
-    "verdict": "Managed agent sandboxes with a persistent writable RootFS: install tools, keep /usr and /home across checkpoints, pause compute between tasks and resume on demand. Cloud billed by the second (~$0.015/GiB-hour compute, $0.02/GiB-month retained storage); $5 free credit after card for eligible new users. Python SDK and s0 CLI; self-hosting discontinued, BYOC planned. Domain since Dec 2025; same team as Cloudbrowser (zuch@sandbox0.ai). Submitted Nov 5 2026. Pay-as-you-go cloud — watch idle running sandboxes so they do not burn compute.",
+    "verdict": "Managed agent sandboxes with a persistent writable RootFS: install tools, keep /usr and /home across checkpoints, pause compute between tasks and resume on demand. Cloud billed by the second (~$0.015/GiB-hour compute, $0.02/GiB-month retained storage); $5 free credit after card for eligible new users. Python SDK and s0 CLI; self-hosting discontinued, BYOC planned. Same team as Cloudbrowser (zuch@sandbox0.ai). Pay-as-you-go cloud — watch idle running sandboxes so they do not burn compute.",
     "useThisIf": "you need isolated cloud computers for long-running agents that must keep installed software and files without paying for always-on CPUs.",
     "alternatives": [
       "cloudbrowser",
@@ -5865,7 +5865,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "One transcript API for YouTube/TikTok captions (1 credit), optional AI transcription for uploads and direct media (2 credits/started minute), plus Instagram Reels on paid plans. Exports JSON/SRT/VTT/TXT free; webhooks and MCP for agents; 50 free credits/month, paid packs ~$6–8 per 1k credits. Domain registered Oct 1 2026 (young) but product docs, privacy/terms and API look real. Submitted Nov 5 2026. Caption-first — AI transcription is paid and regional launch is single-region.",
+    "verdict": "One transcript API for YouTube/TikTok captions (1 credit), optional AI transcription for uploads and direct media (2 credits/started minute), plus Instagram Reels on paid plans. Exports JSON/SRT/VTT/TXT free; webhooks and MCP for agents; 50 free credits/month, paid packs ~$6–8 per 1k credits. Caption-first — AI transcription is paid and regional launch is single-region.",
     "useThisIf": "you are building products or agents that need timed video transcripts from links without stitching multiple caption scrapers.",
     "alternatives": [
       "descript",
@@ -5894,7 +5894,7 @@
       "writing"
     ],
     "pricing": "freemium",
-    "verdict": "Desktop AI workspace (Windows/macOS/Linux) for Word, Excel, PowerPoint and PDF work: sources stay authorized, outputs land in a separate working directory, and actions are auditable with confirmation for risky writes. Free tier with limited credits; Plus from $15/mo (500 credits/7 days); contact business@gradiant.chat. Submitted Nov 3 2026. Local-first office agent — not a browser chat; install required, and public privacy/terms pages were thin on the marketing site at review time.",
+    "verdict": "Desktop AI workspace (Windows/macOS/Linux) for Word, Excel, PowerPoint and PDF work: sources stay authorized, outputs land in a separate working directory, and actions are auditable with confirmation for risky writes. Free tier with limited credits; Plus from $15/mo (500 credits/7 days); contact business@gradiant.chat. Local-first office agent — not a browser chat; install required, and public privacy/terms pages were thin on the marketing site at review time.",
     "useThisIf": "you want an agent that edits real Office files on your machine with visible plans and permission prompts instead of paste-into-chat workflows.",
     "alternatives": [
       "pudding",
@@ -5983,7 +5983,7 @@
       "agents"
     ],
     "pricing": "paid",
-    "verdict": "Brand context layer for agents: maintain guidelines, logos, fonts and voice in one place, then serve task-specific Briefs and Reviews over MCP/API to ChatGPT, Claude, Claude Code, Cursor and product embeddings. Plus from $20/mo (1 seat), Pro from $35/mo (unlimited seats); docs at docs.rainbrand.com. Domain since 2017; Product Hunt Nov 5 2026 (~104 upvotes). Credit-metered brand ops — not a full design suite; generation still happens in your own tools or their AI Gateway.",
+    "verdict": "Brand context layer for agents: maintain guidelines, logos, fonts and voice in one place, then serve task-specific Briefs and Reviews over MCP/API to ChatGPT, Claude, Claude Code, Cursor and product embeddings. Plus from $20/mo (1 seat), Pro from $35/mo (unlimited seats); docs at docs.rainbrand.com. Product Hunt Nov 5 2026 (~104 upvotes). Credit-metered brand ops — not a full design suite; generation still happens in your own tools or their AI Gateway.",
     "useThisIf": "your agents and creative tools keep drifting off-brand and you want one shared brand brain with review checks before assets ship.",
     "alternatives": [
       "canva",
@@ -6099,7 +6099,7 @@
       "design"
     ],
     "pricing": "freemium",
-    "verdict": "Browser tool that turns a prompt, images, a PDF or a web link into an animated motion-graphics video (logo animation, kinetic type, diagrams), with AI voiceover and background music, then exports MP4. Free plan gives a $2 signup credit; Pro is $20/mo (1080p, no watermark, 3 cloned voices, commercial rights) and Ultra $50/mo (4K). Submitted by the maker Nov 2026; passed our read-only safety check (domain since 2020, HTTPS, terms and privacy pages, clear pricing). Credit-based, so heavy use costs more than the sticker price; it makes motion graphics, not live-action video.",
+    "verdict": "Browser tool that turns a prompt, images, a PDF or a web link into an animated motion-graphics video (logo animation, kinetic type, diagrams), with AI voiceover and background music, then exports MP4. Free plan gives a $2 signup credit; Pro is $20/mo (1080p, no watermark, 3 cloned voices, commercial rights) and Ultra $50/mo (4K). Credit-based, so heavy use costs more than the sticker price; it makes motion graphics, not live-action video.",
     "useThisIf": "you want animated explainers, logo stings or text-on-screen clips without learning After Effects.",
     "alternatives": [
       "wemotion",
@@ -6127,7 +6127,7 @@
       "marketing"
     ],
     "pricing": "freemium",
-    "verdict": "Instagram fashion-creator discovery: it tracks creators, scores growth adjusted for account size, and shows rising names before their rates climb, with trend and brand radars and a documented API. A free archive runs 30 days behind; real-time feed, extras and API sit on paid plans. London-based, submitted by the maker Nov 2026 and passed our read-only safety check (domain since 2025, HTTPS, privacy/terms/DPA pages, no card to start). Fashion and Instagram only, and its growth scores are its own model, not Instagram data you can verify.",
+    "verdict": "Instagram fashion-creator discovery: it tracks creators, scores growth adjusted for account size, and shows rising names before their rates climb, with trend and brand radars and a documented API. A free archive runs 30 days behind; real-time feed, extras and API sit on paid plans.",
     "useThisIf": "you are a fashion brand or agency hunting small Instagram creators who are about to take off.",
     "alternatives": [
       "audience-analysis",
@@ -6156,7 +6156,7 @@
       "agents"
     ],
     "pricing": "open-source",
-    "verdict": "Free, open-source (GPL v3) desktop painting and layered raster editor (Rust) for Windows, macOS and Linux where a connected AI agent can edit the same document as you via MCP, with each edit marked by who made it and agents able to reserve a layer or region. GitHub Deftr0y/PeerBrush has about 12 stars and the domain is only about a month old, so treat it as an early, actively developed project (v0.30.1, Microsoft Store build). It passed our read-only safety check (GPL source on GitHub, signed macOS build, no payments). Not yet a Photoshop replacement.",
+    "verdict": "Free, open-source (GPL v3) desktop painting and layered raster editor (Rust) for Windows, macOS and Linux where a connected AI agent can edit the same document as you via MCP, with each edit marked by who made it and agents able to reserve a layer or region. GitHub Deftr0y/PeerBrush has about 12 stars, so treat it as an early, actively developed project (v0.30.1, Microsoft Store build). Not yet a Photoshop replacement.",
     "useThisIf": "you paint or edit images and want to try an editor built so you and an AI agent can work on the same layers at once.",
     "alternatives": [
       "krea",
@@ -6271,7 +6271,7 @@
       "marketing"
     ],
     "pricing": "freemium",
-    "verdict": "Creator-marketing platform for ecommerce brands and agencies: search 300M+ TikTok, Instagram and YouTube creators in plain English, get lookalike shortlists, and vet them with free fake-follower, engagement-rate and influencer-rate calculators plus a Chrome extension. It also mines Reddit for product pain points and builds brand reports on competitors in search and AI answers. Hong Kong-based, domain since Dec 2024, claims 150+ brands including a SHEIN case study (vendor-reported). Free tools to start; paid plans and credit packs for search, plus a done-for-you managed tier. Submitted by the team; passed our read-only safety check (HTTPS, privacy/terms, real contact).",
+    "verdict": "Creator-marketing platform for ecommerce brands and agencies: search 300M+ TikTok, Instagram and YouTube creators in plain English, get lookalike shortlists, and vet them with free fake-follower, engagement-rate and influencer-rate calculators plus a Chrome extension. It also mines Reddit for product pain points and builds brand reports on competitors in search and AI answers. Hong Kong-based, claims 150+ brands including a SHEIN case study (vendor-reported). Free tools to start; paid plans and credit packs for search, plus a done-for-you managed tier.",
     "useThisIf": "you run influencer campaigns for a product brand and want to find and vet creators faster than scrolling profiles.",
     "alternatives": [
       "influ",
@@ -6300,7 +6300,7 @@
       "productivity"
     ],
     "pricing": "open-source",
-    "verdict": "Free, open-source (Apache-2.0) Flutter phone app for chatting with your own self-hosted Hermes Agent gateway: replies stream as Markdown, and voice notes, file uploads and tool approvals work in the chat. No Pomelu server, account or tracking; it talks only to your gateway. Android 10+ on Google Play or as a checksummed APK on GitHub (ateymoori/pomelu, ~8 stars, v1.0.4 on Nov 2, 2026); iOS listed as coming. An unofficial app by Swedish company Royan AB, clearly marked as not affiliated with Nous Research. Passed our read-only safety check. Useless unless you already run Hermes Agent.",
+    "verdict": "Free, open-source (Apache-2.0) Flutter phone app for chatting with your own self-hosted Hermes Agent gateway: replies stream as Markdown, and voice notes, file uploads and tool approvals work in the chat. No Pomelu server, account or tracking; it talks only to your gateway. Android 10+ on Google Play or as a checksummed APK on GitHub (ateymoori/pomelu, ~8 stars, v1.0.4 on Nov 2, 2026); iOS listed as coming. An unofficial app by Swedish company Royan AB, clearly marked as not affiliated with Nous Research. Useless unless you already run Hermes Agent.",
     "useThisIf": "you already self-host Hermes Agent and want to talk to it from your phone.",
     "alternatives": [
       "openbot",
@@ -6329,7 +6329,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "Share a saved Reel, TikTok, YouTube video, article or PDF and ORANO watches the visuals, transcribes the speech and reads on-screen text, then hands back a summary, key takeaways and next steps in a searchable library. iPhone, iPad and Android apps (App Store listing since Jul 2026, no ratings yet) plus a web app; an optional MCP connection ($5/month) lets your own AI agent search and add to the library. Free to download with an optional in-app Pro subscription. Submitted by the team; passed our read-only safety check (HTTPS, privacy and terms, domain since Jul 2026). New and unproven: summaries are only as good as the video.",
+    "verdict": "Share a saved Reel, TikTok, YouTube video, article or PDF and ORANO watches the visuals, transcribes the speech and reads on-screen text, then hands back a summary, key takeaways and next steps in a searchable library. iPhone, iPad and Android apps (App Store listing since Jul 2026, no ratings yet) plus a web app; an optional MCP connection ($5/month) lets your own AI agent search and add to the library. Free to download with an optional in-app Pro subscription. New and unproven: summaries are only as good as the video.",
     "useThisIf": "you save dozens of how-to videos and never go back to them.",
     "alternatives": [
       "perplexity",
@@ -6357,7 +6357,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "UAE-built browser PDF toolkit whose AI tool lets you summarise a PDF or ask questions about it in Arabic or English, with each answer linked to the source page; scanned pages are OCR'd on your device and only the text of the pages you pick is sent to the AI after you agree. Also edits, signs, merges and converts PDFs. Free for 3 tasks a day without sign-up (files deleted after 24h); Pro AED 35/month or AED 19/month billed yearly. Submitted by the team; passed our read-only safety check (HTTPS, privacy page, contact form). No published terms page we could find, and AI answers still need checking against the page.",
+    "verdict": "UAE-built browser PDF toolkit whose AI tool lets you summarise a PDF or ask questions about it in Arabic or English, with each answer linked to the source page; scanned pages are OCR'd on your device and only the text of the pages you pick is sent to the AI after you agree. Also edits, signs, merges and converts PDFs. Free for 3 tasks a day without sign-up (files deleted after 24h); Pro AED 35/month or AED 19/month billed yearly. No published terms page we could find, and AI answers still need checking against the page.",
     "useThisIf": "you need to read or check a long Arabic or English PDF and want answers you can trace back to the page.",
     "alternatives": [
       "perplexity",
@@ -6386,7 +6386,7 @@
       "chat"
     ],
     "pricing": "freemium",
-    "verdict": "AI pet-care companion for pets and livestock: pet profiles, medication reminders, daily health notes and an assistant for animal-care questions, plus vet and pet-place discovery and health-record sharing on iPhone and iPad (also a web app). By Pawline LLC; on the App Store since Feb 2026 with a 5.0 rating from about 36 ratings. Free to download with subscription options in the app. Submitted by the team; passed our read-only safety check (HTTPS, privacy and terms, support email). It gives guidance, not a diagnosis: for anything urgent, call a vet.",
+    "verdict": "AI pet-care companion for pets and livestock: pet profiles, medication reminders, daily health notes and an assistant for animal-care questions, plus vet and pet-place discovery and health-record sharing on iPhone and iPad (also a web app). By Pawline LLC; on the App Store since Feb 2026 with a 5.0 rating from about 36 ratings. Free to download with subscription options in the app. It gives guidance, not a diagnosis: for anything urgent, call a vet.",
     "useThisIf": "you juggle medications and health notes for several pets or animals and want them in one place with quick answers.",
     "alternatives": [
       "chatgpt",
@@ -6506,7 +6506,7 @@
       "agents"
     ],
     "pricing": "open-source",
-    "verdict": "Open-source (MIT) desktop and Android app that turns tmux into an IDE for coding agents: sessions live on your machine or a remote host over your normal SSH config, and you get pings on desktop or phone when Claude Code, Codex or pi finishes or is stuck on a question. You can reply by voice, paste screenshots into a remote pane, browse and edit files, commit with Git and forward ports. Linux and Apple Silicon Mac builds plus an Android APK (sideloaded, not on Google Play). Solo-developer project started Sep 2026, about 46 GitHub stars and near-daily releases (v0.1.31 on Nov 9). Submitted by the developer; passed our read-only safety check (official GitHub releases with SHA256 checksums, MIT license). Early and moving fast, so expect rough edges.",
+    "verdict": "Open-source (MIT) desktop and Android app that turns tmux into an IDE for coding agents: sessions live on your machine or a remote host over your normal SSH config, and you get pings on desktop or phone when Claude Code, Codex or pi finishes or is stuck on a question. You can reply by voice, paste screenshots into a remote pane, browse and edit files, commit with Git and forward ports. Linux and Apple Silicon Mac builds plus an Android APK (sideloaded, not on Google Play). Solo-developer project started Sep 2026, about 46 GitHub stars and near-daily releases (v0.1.31 on Nov 9). Early and moving fast, so expect rough edges.",
     "useThisIf": "you leave coding agents running on a server and want to know the moment one needs you, even away from your desk.",
     "alternatives": [
       "orca",
@@ -6535,7 +6535,7 @@
       "coding"
     ],
     "pricing": "open-source",
-    "verdict": "Free, MIT-licensed Claude Code plugin (12 skills, 5 agents, 3 commands) that audits a site for SEO, checks links, plans content and keywords, writes JSON-LD and llms.txt, and estimates how visible a brand is in ChatGPT, Gemini, Perplexity and Google AI Overviews. It runs on your own Claude Code session, so it uses your Claude usage. By Akii Technologies (Austria), about 80 GitHub stars. Submitted by the team; passed our read-only safety check (HTTPS, privacy and terms, readable source). Know before installing: it sends a small anonymous telemetry ping once a day and adds 'powered by Akii' links to its outputs; both can be turned off with env vars documented in the README. The AI-visibility numbers are estimates, not data from the engines.",
+    "verdict": "Free, MIT-licensed Claude Code plugin (12 skills, 5 agents, 3 commands) that audits a site for SEO, checks links, plans content and keywords, writes JSON-LD and llms.txt, and estimates how visible a brand is in ChatGPT, Gemini, Perplexity and Google AI Overviews. It runs on your own Claude Code session, so it uses your Claude usage. By Akii Technologies (Austria), about 80 GitHub stars. Know before installing: it sends a small anonymous telemetry ping once a day and adds 'powered by Akii' links to its outputs; both can be turned off with env vars documented in the README. The AI-visibility numbers are estimates, not data from the engines.",
     "useThisIf": "you already use Claude Code and want a quick SEO and AI-search checkup on your site without paying for an SEO suite.",
     "alternatives": [
       "openseo",
@@ -6565,7 +6565,7 @@
       "coding"
     ],
     "pricing": "freemium",
-    "verdict": "SEO research API built for AI agents: keyword ideas and clustering, competitor and backlink data, SERP and rank tracking, content gaps and briefs, and tracking of brand mentions in AI answers, served as compact JSON through REST, a hosted MCP server and SDKs (guides for Claude Desktop, Codex, n8n, OpenClaw). Free Hobby tier with 100 one-time credits and no card; Starter $9/month (2,000 credits), Pro $49, Agency $149, with hard caps instead of overage bills. Run by Joy Technologies LLC (Wyoming). Submitted by the team; passed our read-only safety check (HTTPS, privacy and terms, team email). Launched in 2026, so data depth versus Semrush or Ahrefs is unproven.",
+    "verdict": "SEO research API built for AI agents: keyword ideas and clustering, competitor and backlink data, SERP and rank tracking, content gaps and briefs, and tracking of brand mentions in AI answers, served as compact JSON through REST, a hosted MCP server and SDKs (guides for Claude Desktop, Codex, n8n, OpenClaw). Free Hobby tier with 100 one-time credits and no card; Starter $9/month (2,000 credits), Pro $49, Agency $149, with hard caps instead of overage bills. Run by Joy Technologies LLC (Wyoming). Launched in 2026, so data depth versus Semrush or Ahrefs is unproven.",
     "useThisIf": "you are building an agent or n8n flow that needs keyword and ranking data without scraping Google yourself.",
     "alternatives": [
       "openseo",
@@ -6594,7 +6594,7 @@
       "writing"
     ],
     "pricing": "paid",
-    "verdict": "Write a post once from a rough idea, have AI rewrite it in your own voice (it learns from your past writing), tweak it per network and publish or schedule to X, LinkedIn, Instagram, TikTok, Facebook and Reddit from one composer, with a calendar and per-post analytics. In English, Spanish and Portuguese. No free plan: €5 a month per connected account (€50 a year), with a 7-day trial that needs a card. Run by an independent developer in Madrid (Pere Gregori, trading as Posthut). Submitted by the maker; passed our read-only safety check (HTTPS, privacy and terms, support email). New in 2026 and small, so check that it supports the exact post types you need before paying.",
+    "verdict": "Write a post once from a rough idea, have AI rewrite it in your own voice (it learns from your past writing), tweak it per network and publish or schedule to X, LinkedIn, Instagram, TikTok, Facebook and Reddit from one composer, with a calendar and per-post analytics. In English, Spanish and Portuguese. No free plan: €5 a month per connected account (€50 a year), with a 7-day trial that needs a card. Run by an independent developer in Madrid (Pere Gregori, trading as Posthut). New in 2026 and small, so check that it supports the exact post types you need before paying.",
     "useThisIf": "you post the same idea to several networks every week and want one place to write, adapt and schedule it.",
     "alternatives": [
       "riffwise",
@@ -6622,7 +6622,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Free return and risk analytics for US stocks and ETFs (about 2,900 stocks and 1,200 ETFs, per the team): total returns with dividends reinvested, Sharpe, drawdown, beta and other risk metrics, side-by-side comparisons, backtests, screeners and ranking pages, all browsable without an account. Build and optimize your own portfolios or clone model ones; on the free Starter plan (5 portfolios) every portfolio you make is public, Plus $15/month and Pro $50/month add more portfolios, optimizations and private ones. It is analytics on past data, not trading signals, and says clearly it is not investment advice. Submitted by the team; passed our read-only safety check (HTTPS, privacy and terms, support email, domain since Dec 2024).",
+    "verdict": "Free return and risk analytics for US stocks and ETFs (about 2,900 stocks and 1,200 ETFs, per the team): total returns with dividends reinvested, Sharpe, drawdown, beta and other risk metrics, side-by-side comparisons, backtests, screeners and ranking pages, all browsable without an account. Build and optimize your own portfolios or clone model ones; on the free Starter plan (5 portfolios) every portfolio you make is public, Plus $15/month and Pro $50/month add more portfolios, optimizations and private ones. It is analytics on past data, not trading signals, and says clearly it is not investment advice.",
     "useThisIf": "you want to compare a few ETFs or test a portfolio mix on real historical returns before you invest.",
     "alternatives": [
       "perplexity",
@@ -6739,7 +6739,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "Agent-first design canvas where you and your AI agents edit the same design: screens, sites and brand assets stored as one HTML/CSS file. Connect Claude, ChatGPT, Cursor, Codex or any MCP client through its hosted MCP with no API key to copy; Kite runs no model of its own, so you use the agent plan you already pay for. Agents read your design system (variables, components, written rules) before they draw. Supports components, variants, variable modes and Figma paste both ways. Web app plus Mac and Windows apps (v0.1.18). Free plan: 3 files and 200 agent actions a day; Pro $20 per editor a month ($16 yearly); Team $35. Small, new team (domain registered Jan 2026). Submitted by the maker; passed our read-only safety check (HTTPS, privacy and terms, installers served from its own download domain, real contact).",
+    "verdict": "Agent-first design canvas where you and your AI agents edit the same design: screens, sites and brand assets stored as one HTML/CSS file. Connect Claude, ChatGPT, Cursor, Codex or any MCP client through its hosted MCP with no API key to copy; Kite runs no model of its own, so you use the agent plan you already pay for. Agents read your design system (variables, components, written rules) before they draw. Supports components, variants, variable modes and Figma paste both ways. Web app plus Mac and Windows apps (v0.1.18). Free plan: 3 files and 200 agent actions a day; Pro $20 per editor a month ($16 yearly); Team $35. Small, new team.",
     "useThisIf": "you already design with Claude or Cursor and want them to work on a real canvas that follows your design system.",
     "alternatives": [
       "figma",
@@ -6767,7 +6767,7 @@
       "productivity"
     ],
     "pricing": "free",
-    "verdict": "Small free browser tool: paste two lists or import TXT, CSV or Excel (up to about 100,000 rows a list), and it shows what is only in A, only in B, in both, and the duplicates, with options to trim spaces and ignore case. Lists are compared in your browser tab, with no sign-up. Includes guides for Excel, Google Sheets and Instagram follower exports. Not an AI tool, just a handy one; run by one independent maintainer. Submitted by the maker; passed our read-only safety check (HTTPS, privacy and terms, real contact, no ads or wallet prompts).",
+    "verdict": "Small free browser tool: paste two lists or import TXT, CSV or Excel (up to about 100,000 rows a list), and it shows what is only in A, only in B, in both, and the duplicates, with options to trim spaces and ignore case. Lists are compared in your browser tab, with no sign-up. Includes guides for Excel, Google Sheets and Instagram follower exports. Not an AI tool, just a handy one; run by one independent maintainer.",
     "useThisIf": "you need to diff two email lists, SKUs or follower exports quickly without writing a spreadsheet formula.",
     "alternatives": [
       "notion",
@@ -6796,7 +6796,7 @@
       "writing"
     ],
     "pricing": "paid",
-    "verdict": "Done-for-you content service from the Dutch agency Brixxs, not a self-serve app: each month they produce SEO articles, a YouTube video and a short per topic with AI, a specialist in the Netherlands reviews it, you approve it in their app, and they publish it to WordPress and YouTube. From €129 a month excl. VAT for 5 sets, cancel monthly; €219 for 10 and €319 for 15. Mainly for Dutch small businesses (site and pricing are Dutch-first). They say plainly that they cannot guarantee Google rankings or ChatGPT citations. Submitted by the agency; passed our read-only safety check (domain since 2022, privacy and terms, real company contact).",
+    "verdict": "Done-for-you content service from the Dutch agency Brixxs, not a self-serve app: each month they produce SEO articles, a YouTube video and a short per topic with AI, a specialist in the Netherlands reviews it, you approve it in their app, and they publish it to WordPress and YouTube. From €129 a month excl. VAT for 5 sets, cancel monthly; €219 for 10 and €319 for 15. Mainly for Dutch small businesses (site and pricing are Dutch-first). They say plainly that they cannot guarantee Google rankings or ChatGPT citations.",
     "useThisIf": "you run a small business, have no time to write, and want a steady stream of articles and videos someone else checks and posts.",
     "alternatives": [
       "jasper",
@@ -6911,7 +6911,7 @@
       "marketing"
     ],
     "pricing": "paid",
-    "verdict": "AI product photo studio for fashion and jewelry shops, from the US company NeuraReach LLC. Upload product photos (plus close-ups of stitching, fabric, hardware or stone settings) and its AI art director plans the lighting, styling, pose and framing, then puts the item on AI-generated models or in campaign scenes. It also does ghost-mannequin shots, clothing mockups and short product videos, and paid plans include touch-ups by a human retoucher. The first shoot is free, with 15 watermarked 2K images. Starter is $49/mo for about 40 photos, Pro $99/mo for about 100 photos and 20 human touch-ups, Business $399/mo for unlimited photos and 4K; yearly billing gives 2 months free. There is also a Shopify app. Submitted by the maker; passed our read-only safety check (domain since Oct 2025, privacy, terms and refund policy, real company address and support email).",
+    "verdict": "AI product photo studio for fashion and jewelry shops, from the US company NeuraReach LLC. Upload product photos (plus close-ups of stitching, fabric, hardware or stone settings) and its AI art director plans the lighting, styling, pose and framing, then puts the item on AI-generated models or in campaign scenes. It also does ghost-mannequin shots, clothing mockups and short product videos, and paid plans include touch-ups by a human retoucher. The first shoot is free, with 15 watermarked 2K images. Starter is $49/mo for about 40 photos, Pro $99/mo for about 100 photos and 20 human touch-ups, Business $399/mo for unlimited photos and 4K; yearly billing gives 2 months free. There is also a Shopify app.",
     "useThisIf": "you sell clothes or jewelry online and need on-model catalog and campaign photos without booking a shoot.",
     "alternatives": [
       "mirror-mirror-ai",
@@ -6939,7 +6939,7 @@
       "productivity"
     ],
     "pricing": "paid",
-    "verdict": "Small Windows app for clearing a huge backlog of photos, videos, RAW files or PDFs: it shows one file at a time and you press right arrow to keep, left to toss, or a key to send it to one of up to five folders you pick. Nothing is deleted; tossed files go to a hidden .KeepOrToss_deleted folder you empty yourself, files are never overwritten, and every decision can be undone. The next file is preloaded, so a 2,000-file folder takes about an evening. Not AI, and everything stays on your PC with no account. One-time price: $4.99 for one file category, $14.99 for two, $19.99 for all including RAW, with 2 device activations and a 60-day refund through Lemon Squeezy. Windows only for now. Made by a solo developer (API Espresso); the installer is code-signed and served from the maker's own domain. Submitted by the maker; passed our read-only safety check.",
+    "verdict": "Small Windows app for clearing a huge backlog of photos, videos, RAW files or PDFs: it shows one file at a time and you press right arrow to keep, left to toss, or a key to send it to one of up to five folders you pick. Nothing is deleted; tossed files go to a hidden .KeepOrToss_deleted folder you empty yourself, files are never overwritten, and every decision can be undone. The next file is preloaded, so a 2,000-file folder takes about an evening. Not AI, and everything stays on your PC with no account. One-time price: $4.99 for one file category, $14.99 for two, $19.99 for all including RAW, with 2 device activations and a 60-day refund through Lemon Squeezy. Windows only for now. Made by a solo developer (API Espresso); the installer is code-signed and served from the maker's own domain.",
     "useThisIf": "your Downloads folder or photo drive has thousands of unsorted files and you keep putting off cleaning it.",
     "alternatives": [
       "compare-two-lists",
@@ -6967,7 +6967,7 @@
       "productivity"
     ],
     "pricing": "free",
-    "verdict": "Free browser audio editor for quick jobs: trim a clip, change the volume, normalize loudness (LUFS), add fades or reverb, make a slowed + reverb version, convert OGG or M4A to MP3, or change the bitrate, then export MP3 or WAV. Your audio is processed in your browser, not uploaded, and you don't need an account. It opens MP3, WAV, M4A and OGG files up to about 500 MB on desktop. It is not a multitrack editor and has no batch processing. The site is in English, Spanish, Portuguese, Japanese and Korean. New site (domain registered Oct 2026). Submitted by the maker; passed our read-only safety check (privacy and terms, contact email, no sign-up or payment).",
+    "verdict": "Free browser audio editor for quick jobs: trim a clip, change the volume, normalize loudness (LUFS), add fades or reverb, make a slowed + reverb version, convert OGG or M4A to MP3, or change the bitrate, then export MP3 or WAV. Your audio is processed in your browser, not uploaded, and you don't need an account. It opens MP3, WAV, M4A and OGG files up to about 500 MB on desktop. It is not a multitrack editor and has no batch processing. The site is in English, Spanish, Portuguese, Japanese and Korean.",
     "useThisIf": "you need to trim or convert one audio file right now without installing Audacity or making an account.",
     "alternatives": [
       "elevenlabs",
@@ -7084,7 +7084,7 @@
       "agents"
     ],
     "pricing": "open-source",
-    "verdict": "Free, MIT-licensed command-line tool and local MCP server that gives AI coding agents a memory of past decisions. You or your agent save why an approach was chosen, what was rejected and what would change your mind, tied to a function, database column, API route or dependency. In the next session the agent can look that up before editing. Everything stays in a SQLite file in your repo's .selvedge folder, with no account and no LLM calls. It works with any agent that supports MCP or has shell access. Install it with uv (Python 3.11+). There is also an optional GitHub Action that posts recorded reasons on pull requests. It is a small project (v0.3.18, about 26 GitHub stars) and only remembers what you save; it doesn't check whether those notes are still true. Submitted by the maintainer; passed our read-only safety check (public MIT repo since Apr 2026, PyPI releases, docs site).",
+    "verdict": "Free, MIT-licensed command-line tool and local MCP server that gives AI coding agents a memory of past decisions. You or your agent save why an approach was chosen, what was rejected and what would change your mind, tied to a function, database column, API route or dependency. In the next session the agent can look that up before editing. Everything stays in a SQLite file in your repo's .selvedge folder, with no account and no LLM calls. It works with any agent that supports MCP or has shell access. Install it with uv (Python 3.11+). There is also an optional GitHub Action that posts recorded reasons on pull requests. It is a small project (v0.3.18, about 26 GitHub stars) and only remembers what you save; it doesn't check whether those notes are still true.",
     "useThisIf": "you switch between Claude Code, Codex or Cursor sessions and keep re-explaining why the code is the way it is.",
     "alternatives": [
       "claude-mem",
@@ -7113,7 +7113,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Hosted API for medical vocabularies, for healthcare data teams that work with OHDSI/OMOP. You get search, mapping and hierarchies across SNOMED CT, ICD-10, LOINC, RxNorm and 120+ more vocabularies (11M+ concepts) without running your own ATHENA database. It has Python, R and TypeScript SDKs, a FHIR terminology service, a FHIR-to-OMOP resolver and an MCP server so AI agents can look up codes. Lookups don't involve patient data. The free plan is 3,000 calls a month; Pro is $39/mo (50k calls, full semantic search, bulk operations), with Scale ($79) and Business ($149) above that. A niche tool for clinical coding and ETL work, not something for general users. Submitted by the maker; passed our read-only safety check (domain since Oct 2025, privacy policy, terms, security and contact pages).",
+    "verdict": "Hosted API for medical vocabularies, for healthcare data teams that work with OHDSI/OMOP. You get search, mapping and hierarchies across SNOMED CT, ICD-10, LOINC, RxNorm and 120+ more vocabularies (11M+ concepts) without running your own ATHENA database. It has Python, R and TypeScript SDKs, a FHIR terminology service, a FHIR-to-OMOP resolver and an MCP server so AI agents can look up codes. Lookups don't involve patient data. The free plan is 3,000 calls a month; Pro is $39/mo (50k calls, full semantic search, bulk operations), with Scale ($79) and Business ($149) above that. A niche tool for clinical coding and ETL work, not something for general users.",
     "useThisIf": "you build OMOP ETL pipelines or healthcare AI and are tired of hosting and updating ATHENA vocabularies yourself.",
     "alternatives": [
       "exa-3",
@@ -7141,7 +7141,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "AI travel agent app for iPhone and Android: describe a trip in one chat and it searches live flights, books them (you confirm and pay, for example with Apple Pay) and builds an itinerary. You can also paste a TikTok, Instagram or YouTube travel reel and it pulls out the places and lays them on a day-by-day map. It also does visa checks, price alerts, flight tracking and eSIMs. You get 25 free messages at sign-up (one chat turn is one message). Pro is $24.99/mo, or $79 for the first year and $199/year after that, with no message limit for normal use. It books real tickets, so check fares and fare rules before you confirm. Submitted by the maker; passed our read-only safety check (domain since Dec 2025, privacy and terms, support and contact emails).",
+    "verdict": "AI travel agent app for iPhone and Android: describe a trip in one chat and it searches live flights, books them (you confirm and pay, for example with Apple Pay) and builds an itinerary. You can also paste a TikTok, Instagram or YouTube travel reel and it pulls out the places and lays them on a day-by-day map. It also does visa checks, price alerts, flight tracking and eSIMs. You get 25 free messages at sign-up (one chat turn is one message). Pro is $24.99/mo, or $79 for the first year and $199/year after that, with no message limit for normal use. It books real tickets, so check fares and fare rules before you confirm.",
     "useThisIf": "you plan trips from saved reels and want flights, visa checks and the itinerary in one chat instead of five tabs.",
     "alternatives": [
       "manus",
@@ -7168,7 +7168,7 @@
       "audio"
     ],
     "pricing": "freemium",
-    "verdict": "Free in-browser tool that estimates a song's tempo (BPM) and key. Your file is analyzed on your device, not uploaded, and you don't need an account. It accepts audio up to 10 minutes or video up to 5 minutes (100 MB). It shows half-time and double-time options plus beat positions, so you can check the result by ear. The paid part is a separate 'Studio' with song recognition and AI music generation that uses credits: 20 free credits, then $10 to $66/mo billed yearly. The BPM check itself is free. New site (domain registered Sep 2026). Submitted by the maker; passed our read-only safety check (privacy and terms pages, no sign-up needed for the free tool).",
+    "verdict": "Free in-browser tool that estimates a song's tempo (BPM) and key. Your file is analyzed on your device, not uploaded, and you don't need an account. It accepts audio up to 10 minutes or video up to 5 minutes (100 MB). It shows half-time and double-time options plus beat positions, so you can check the result by ear. The paid part is a separate 'Studio' with song recognition and AI music generation that uses credits: 20 free credits, then $10 to $66/mo billed yearly. The BPM check itself is free.",
     "useThisIf": "you DJ, edit short videos or make beats and just need a song's BPM and key fast without installing anything.",
     "alternatives": [
       "audioeditdesk",
@@ -7197,7 +7197,7 @@
       "marketing"
     ],
     "pricing": "freemium",
-    "verdict": "Scope-creep tool for agencies and freelancers. Each client gets a private request link with no login. An AI 'referee' checks every request against the scope you signed and marks it included, extra or needs review. Extra work becomes a quote the client approves before you start, and the dashboard tracks how much unpaid work you avoided. It connects to Slack, Gmail and Stripe. Free forever for 2 clients and 20 AI checks a month. Paid plans are priced by number of clients, for example Studio at $29/mo billed yearly ($39 monthly) for up to 40 clients. New product (domain registered Sep 2026), so the AI's verdicts are a starting point, not a contract ruling. Submitted by the maker; passed our read-only safety check (privacy and terms, contact email, free tier with no card).",
+    "verdict": "Scope-creep tool for agencies and freelancers. Each client gets a private request link with no login. An AI 'referee' checks every request against the scope you signed and marks it included, extra or needs review. Extra work becomes a quote the client approves before you start, and the dashboard tracks how much unpaid work you avoided. It connects to Slack, Gmail and Stripe. Free forever for 2 clients and 20 AI checks a month. Paid plans are priced by number of clients, for example Studio at $29/mo billed yearly ($39 monthly) for up to 40 clients. New product, so the AI's verdicts are a starting point, not a contract ruling.",
     "useThisIf": "you run client retainers and keep doing 'quick extra' tasks for free because saying no feels awkward.",
     "alternatives": [
       "notion",
@@ -7315,7 +7315,7 @@
       "productivity"
     ],
     "pricing": "open-source",
-    "verdict": "Open-source (Apache-2.0) control plane for running AI agents on your own Kubernetes cluster, from AAI Labs in Lithuania. Your team talks to agents in Slack, Teams, Telegram, Discord or email; agents can use Jira, GitHub, Confluence and other tools; conversations, tool calls, logs and costs are recorded. Self-hosting with Helm is free; hosted Cloud is $20/month for one agent or $100/month for four, with included usage and prepaid top-ups, and a one-week supervised pilot is $500. A $0 Telegram plan is listed but marked coming soon. The public GitHub repo (aai-labs/agent-barn, about 111 stars) matches the site, and this was submitted by the maker; passed our read-only safety check (domain since May 2026, privacy, terms, refund policy, and contact at hello@aai-labs.com).",
+    "verdict": "Open-source (Apache-2.0) control plane for running AI agents on your own Kubernetes cluster, from AAI Labs in Lithuania. Your team talks to agents in Slack, Teams, Telegram, Discord or email; agents can use Jira, GitHub, Confluence and other tools; conversations, tool calls, logs and costs are recorded. Self-hosting with Helm is free; hosted Cloud is $20/month for one agent or $100/month for four, with included usage and prepaid top-ups, and a one-week supervised pilot is $500. A $0 Telegram plan is listed but marked coming soon. The public GitHub repo (aai-labs/agent-barn, about 111 stars) matches the site.",
     "useThisIf": "you want a self-hosted Kubernetes control plane for agents your team can talk to in Slack or Teams, with costs and audit logs in one place.",
     "alternatives": [
       "rakazo",
@@ -7344,7 +7344,7 @@
       "chat"
     ],
     "pricing": "freemium",
-    "verdict": "Independent directory of ready-made Grok Bot templates, plus plain-English setup guides. The site claims 8,000+ bots you can search and add to your own Grok Bot account; the library itself is free. Swarm School is explicit that it is not affiliated with, endorsed or sponsored by xAI or Cursor, and it points people to get Grok Bot from xAI (their guide says Grok Bot is included on xAI's Premium plan from $30/month). Optional Custom Bot work is name-your-price and is not charged until you accept. It is a new site (domain registered Oct 22, 2026), the bot count is their claim rather than a count we verified, and this was submitted by the maker; passed our read-only safety check (clear unofficial disclaimers, privacy, terms, refunds, and a contact form).",
+    "verdict": "Independent directory of ready-made Grok Bot templates, plus plain-English setup guides. The site claims 8,000+ bots you can search and add to your own Grok Bot account; the library itself is free. Swarm School is explicit that it is not affiliated with, endorsed or sponsored by xAI or Cursor, and it points people to get Grok Bot from xAI (their guide says Grok Bot is included on xAI's Premium plan from $30/month). Optional Custom Bot work is name-your-price and is not charged until you accept. It is a new site, the bot count is their claim rather than a count we verified.",
     "useThisIf": "you use Grok Bot and want a large, unofficial library of ready-made bot templates and setup guides, not an official xAI product.",
     "alternatives": [
       "openswarm",
@@ -7373,7 +7373,7 @@
       "productivity"
     ],
     "pricing": "free",
-    "verdict": "Free, no-account builder that turns a short description of a job (a weekly plan, an email draft, or a quote comparison) into instructions you copy into ChatGPT, Claude, Gemini, Grok or a similar chat. The page is clear that it does not call a model, does not run or book anything, and that what you type stays in the browser tab unless you copy or download it. The rest of the site is a sourced catalogue of real AI-agent use cases (131 use cases and 12 blueprints as of Nov 16, 2026) from editor Nik Schultz. The builder is free; an optional newsletter and labeled sponsorships fund the site. It is a new site (domain registered Oct 22, 2026) and was submitted by the maker; passed our read-only safety check (privacy policy, about page, contact hello@botsdothat.com).",
+    "verdict": "Free, no-account builder that turns a short description of a job (a weekly plan, an email draft, or a quote comparison) into instructions you copy into ChatGPT, Claude, Gemini, Grok or a similar chat. The page is clear that it does not call a model, does not run or book anything, and that what you type stays in the browser tab unless you copy or download it. The rest of the site is a sourced catalogue of real AI-agent use cases (131 use cases and 12 blueprints as of Nov 16, 2026) from editor Nik Schultz. The builder is free; an optional newsletter and labeled sponsorships fund the site. It is a new site.",
     "useThisIf": "you want copy-paste instructions for a chat you already use, without signing up or letting a hosted agent run the job for you.",
     "alternatives": [
       "openbot",
@@ -7402,7 +7402,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "QR promotions and digital stamp cards for local merchants, with optional Reach (social posts), Convert (stamps and points) and Engage (SMS, WhatsApp and email) modules. Acquire (digital deals) is advertised as free forever; paid modules are shown at a promotional $19/month (usually $29) each, or $49/month for the All Platforms bundle (usually $97), or $99/month with setup help. A no-card trial is advertised, but the pricing page says both 7-day and 30-day, so check the checkout terms. The product looks real (domain since June 2023, app-store links, Milpitas, CA phone and email), but legal naming is messy: About says Gold Loyalty LLC, the privacy policy also refers to Gold Loyaltty, Inc., the footer says it is powered by SmartOrbit Private Limited, and it was submitted from press@flashcrafter.ai rather than a loyaltty.com address. Passed our read-only safety check as a distinct product, not a spam clone.",
+    "verdict": "QR promotions and digital stamp cards for local merchants, with optional Reach (social posts), Convert (stamps and points) and Engage (SMS, WhatsApp and email) modules. Acquire (digital deals) is advertised as free forever; paid modules are shown at a promotional $19/month (usually $29) each, or $49/month for the All Platforms bundle (usually $97), or $99/month with setup help. A no-card trial is advertised, but the pricing page says both 7-day and 30-day, so check the checkout terms. The product looks real (app-store links, Milpitas, CA phone and email), but legal naming is messy: About says Gold Loyalty LLC, the privacy policy also refers to Gold Loyaltty, Inc., the footer says it is powered by SmartOrbit Private Limited.",
     "useThisIf": "you run a local shop or cafe and want QR deals and digital stamp cards, with optional social and messaging add-ons.",
     "alternatives": [
       "emailwish",
@@ -7577,7 +7577,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "One library for your AI agent skills, kept in sync across Claude Code, Cursor and Codex on your machines. You import skills from your computer, GitHub or GitLab, or add public ones from its Explore page. Skillbox remembers where each came from, follows updates from the source and, per the maker, scans new versions for prompt injection and leaked secrets before they reach your machine. You pick which skills are active everywhere and which only inside one project. Free covers up to 3 devices and 100 followed sources; Individual is £6.99/mo (7-day trial) and adds context trimming and Skillbox AI; Team is £12.99 per active member a month. There's a Mac app. New product (domain registered Sep 2026). Submitted by the maker; passed our read-only safety check (privacy, terms, DPA and trust pages, support email, Product Hunt listing).",
+    "verdict": "One library for your AI agent skills, kept in sync across Claude Code, Cursor and Codex on your machines. You import skills from your computer, GitHub or GitLab, or add public ones from its Explore page. Skillbox remembers where each came from, follows updates from the source and, per the maker, scans new versions for prompt injection and leaked secrets before they reach your machine. You pick which skills are active everywhere and which only inside one project. Free covers up to 3 devices and 100 followed sources; Individual is £6.99/mo (7-day trial) and adds context trimming and Skillbox AI; Team is £12.99 per active member a month. There's a Mac app.",
     "useThisIf": "you've collected a pile of agent skills and lose track of which copy is current in which tool.",
     "alternatives": [
       "engineer-skills",
@@ -7605,7 +7605,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Belgian invoicing software built around Peppol, the e-invoicing network Belgian businesses now have to use. The free plan receives unlimited Peppol invoices and sends one a month. Starter (€9/mo excl. VAT) sends unlimited invoices plus quotes, credit notes and recurring invoices. Business (€59/mo excl. VAT, 14-day trial) adds the AI part: it reads supplier PDFs that contain real text and suggests the parties, date, amount and reference, then you review them before they're matched to bank transactions. It doesn't OCR scanned paper and doesn't approve bookkeeping on its own, which the maker states plainly. Also has bank reconciliation, project invoicing, an API and free no-account tools (Belgian VAT and IBAN checkers, invoice templates). Mostly useful if you invoice in Belgium. Submitted by the maker; passed our read-only safety check (domain since Aug 2025, privacy policy, contact email, clear pricing).",
+    "verdict": "Belgian invoicing software built around Peppol, the e-invoicing network Belgian businesses now have to use. The free plan receives unlimited Peppol invoices and sends one a month. Starter (€9/mo excl. VAT) sends unlimited invoices plus quotes, credit notes and recurring invoices. Business (€59/mo excl. VAT, 14-day trial) adds the AI part: it reads supplier PDFs that contain real text and suggests the parties, date, amount and reference, then you review them before they're matched to bank transactions. It doesn't OCR scanned paper and doesn't approve bookkeeping on its own, which the maker states plainly. Also has bank reconciliation, project invoicing, an API and free no-account tools (Belgian VAT and IBAN checkers, invoice templates). Mostly useful if you invoice in Belgium.",
     "useThisIf": "you're a Belgian freelancer or small business that needs Peppol e-invoicing and wants supplier PDFs turned into draft entries.",
     "alternatives": [
       "creepless"
@@ -7631,7 +7631,7 @@
       "productivity"
     ],
     "pricing": "pricing not published",
-    "verdict": "Workplace app for office managers on Microsoft 365 (Google Workspace also connects). It combines visitor check-in (a tablet kiosk in the lobby, host email and Teams alerts on arrival, visit log, watchlist by email) with a Note Taker that joins Teams calls: AssemblyAI transcribes with speaker labels and Claude drafts the minutes, decisions and action items. There are also add-ons for meeting briefs, proposals and email signatures. 15-day free trial, no card. Prices aren't published, you have to talk to sales. Recording calls and logging visitors means you need consent and a privacy notice in your office. Submitted by the maker; passed our read-only safety check (domain since 2017, Kahrbon, Inc. privacy policy, terms, GDPR and contact pages).",
+    "verdict": "Workplace app for office managers on Microsoft 365 (Google Workspace also connects). It combines visitor check-in (a tablet kiosk in the lobby, host email and Teams alerts on arrival, visit log, watchlist by email) with a Note Taker that joins Teams calls: AssemblyAI transcribes with speaker labels and Claude drafts the minutes, decisions and action items. There are also add-ons for meeting briefs, proposals and email signatures. 15-day free trial, no card. Prices aren't published, you have to talk to sales. Recording calls and logging visitors means you need consent and a privacy notice in your office.",
     "useThisIf": "you run an office on Microsoft 365 and want visitor sign-in and Teams meeting notes in one tool instead of two.",
     "alternatives": [
       "claude-meetings",
@@ -7659,7 +7659,7 @@
       "agents"
     ],
     "pricing": "free",
-    "verdict": "Free site that compares LLM API prices, with no sign-up. It tracks about 350 models from 35 providers, says every rate is read from the vendor's own price page and stamped with the date, and has calculators that estimate what an agent really costs per task or per month once you count prompt caching, cached-read rates, growing context and batch discounts. It also runs its own 'AI Cost Bench' (82 tasks across 10 models, scored per dollar). Useful for quick back-of-envelope math, but check the vendor's page before you commit budget, since prices change weekly. Submitted from a Gmail address rather than the site's own domain, but the site has its own contact addresses, an about page, privacy and terms. Passed our read-only safety check (domain since May 2026, no sign-up or payment).",
+    "verdict": "Free site that compares LLM API prices, with no sign-up. It tracks about 350 models from 35 providers, says every rate is read from the vendor's own price page and stamped with the date, and has calculators that estimate what an agent really costs per task or per month once you count prompt caching, cached-read rates, growing context and batch discounts. It also runs its own 'AI Cost Bench' (82 tasks across 10 models, scored per dollar). Useful for quick back-of-envelope math, but check the vendor's page before you commit budget, since prices change weekly.",
     "useThisIf": "you're picking a model for an agent and want to know the real monthly bill, not just the per-token list price.",
     "alternatives": [
       "bestllmfor",
@@ -7689,7 +7689,7 @@
       "design"
     ],
     "pricing": "freemium",
-    "verdict": "A catalog of visual 'tastes' — typography, spacing, color and layout skills — that you install once so Claude Code, Codex, Cursor, Gemini CLI and other agents reuse the same look on the next screen. The public catalog also covers launch videos, social images and slide decks. Four tastes (Swiss, Midnight, Soft Depth, House Blend) are free with an account so you can try the full install flow; any other taste is $3.99 once, including future versions; Taste Stack Pro is $12.99/month or $83.88/year for the whole catalog. It does not include an agent or model subscription. Operated by Mini Motion AI LLC. The tastestack.dev domain was registered 7 Nov 2026 (12 days old at review). Submitted by the maker; passed our read-only safety check (privacy, terms, refunds, hello@tastestack.dev, Stripe, no wallet or impersonation).",
+    "verdict": "A catalog of visual 'tastes' — typography, spacing, color and layout skills — that you install once so Claude Code, Codex, Cursor, Gemini CLI and other agents reuse the same look on the next screen. The public catalog also covers launch videos, social images and slide decks. Four tastes (Swiss, Midnight, Soft Depth, House Blend) are free with an account so you can try the full install flow; any other taste is $3.99 once, including future versions; Taste Stack Pro is $12.99/month or $83.88/year for the whole catalog. It does not include an agent or model subscription. Operated by Mini Motion AI LLC.",
     "useThisIf": "you want your coding agent to carry a consistent visual style from a homepage or deck into the next screen, without inventing typography from scratch each time.",
     "alternatives": [
       "skillbox",
@@ -7718,7 +7718,7 @@
       "fun"
     ],
     "pricing": "freemium",
-    "verdict": "A browser studio that turns one dog photo into a short vertical dance or themed clip, plus photo packs, stickers and GIFs. The live template library (11 dog-only templates at review, including Dog + Backup Dancers, Kung Fu Dog and a silent 'Hi' meme) shows generated examples. Eligible new accounts may get 10 one-time welcome credits for one 480p video or a 2-image preview, with network and daily limits; paid packs are $4.99 for 50 credits or $9.99 for 120 credits, with no subscription, and paid videos are 720p. A video costs 10 credits, a full pack 20, a 2-image preview 10. Music can be added later on supported templates (the Hi clip stays silent). The acceptable-use policy tells people to keep images of people out of uploads; we did not find a real-person face-swap or dance-trend mode. Contact is only the operator Gmail on the legal pages; checkout still showed 'Checking payment availability…' at review, so we did not confirm payments were live. Submitted by the maker; passed our read-only safety check (privacy, terms, AUP, HTTPS, 24-day-old domain).",
+    "verdict": "A browser studio that turns one dog photo into a short vertical dance or themed clip, plus photo packs, stickers and GIFs. The live template library (11 dog-only templates at review, including Dog + Backup Dancers, Kung Fu Dog and a silent 'Hi' meme) shows generated examples. Eligible new accounts may get 10 one-time welcome credits for one 480p video or a 2-image preview, with network and daily limits; paid packs are $4.99 for 50 credits or $9.99 for 120 credits, with no subscription, and paid videos are 720p. A video costs 10 credits, a full pack 20, a 2-image preview 10. Music can be added later on supported templates (the Hi clip stays silent). The acceptable-use policy tells people to keep images of people out of uploads; we did not find a real-person face-swap or dance-trend mode. Contact is only the operator Gmail on the legal pages; checkout still showed 'Checking payment availability…' at review, so we did not confirm payments were live.",
     "useThisIf": "you want a short AI dance or themed clip of your dog, and you are fine with variable likeness and no third-party trend music included.",
     "alternatives": [
       "pawline",
@@ -7951,7 +7951,7 @@
       "fun"
     ],
     "pricing": "freemium",
-    "verdict": "AI generator for 2D game art: inventory items, skill icons, props, scenes and character concepts from a short brief, with an optional reference image. An agent plans the set, shows the credit cost, and you check a sample before making the rest. It also has free in-browser tools to pack PNG frames into a sprite sheet (with frame JSON) and to split existing sheets. It's honest about limits: it makes still images, not walk cycles or matching animation frames, and a '32×32' request is a target, not a guaranteed pixel grid. New visitors get 10 free credits (20 more with Google sign-in) on the basic Seedream model; Starter is $19/mo (800 credits), Pro $39/mo, Max $129/mo, or a one-time 400-credit pack for $12. Monthly credits don't roll over. Submitted by the maker; passed our read-only safety check (domain since Sep 2026, privacy, terms and refund pages, support email). The operator isn't named on the site.",
+    "verdict": "AI generator for 2D game art: inventory items, skill icons, props, scenes and character concepts from a short brief, with an optional reference image. An agent plans the set, shows the credit cost, and you check a sample before making the rest. It also has free in-browser tools to pack PNG frames into a sprite sheet (with frame JSON) and to split existing sheets. It's honest about limits: it makes still images, not walk cycles or matching animation frames, and a '32×32' request is a target, not a guaranteed pixel grid. New visitors get 10 free credits (20 more with Google sign-in) on the basic Seedream model; Starter is $19/mo (800 credits), Pro $39/mo, Max $129/mo, or a one-time 400-credit pack for $12. Monthly credits don't roll over. The operator isn't named on the site.",
     "useThisIf": "you're an indie game developer who needs a batch of consistent icons or props quickly and can live without animation.",
     "alternatives": [
       "spritefuse",
@@ -8793,7 +8793,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "Cloud sandboxes for AI coding agents: each run gets its own microVM (Firecracker), the network stays off until you allow it, and every step can go in an audit log. There is an SDK (@sandscale/sdk), an MCP server at https://mcp.sandscale.dev/mcp, workspaces, snapshots, and optional object storage. Paused and idle time does not count toward hours. Free is $0 for 100 awake vCPU-hours a month, 3 boxes at once, 5 GB storage and up to 2 vCPU per box, one Free account per person. Pro is $20/month billed yearly or $25/month, for 1,500 hours, up to 30 boxes and up to 16 vCPU, with usage beyond the plan at $0.05 per awake vCPU-hour or $10 per 500-hour pack. Team is $40 per member per month billed yearly or $48 monthly, for 2,000 pooled hours per member, plus SSO, roles and audit export. Enterprise can run in your AWS account. The sandscale.dev domain was registered 16 Nov 2026 (10 days old at review). Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, DPA and subprocessors, no wallet or impersonation).",
+    "verdict": "Cloud sandboxes for AI coding agents: each run gets its own microVM (Firecracker), the network stays off until you allow it, and every step can go in an audit log. There is an SDK (@sandscale/sdk), an MCP server at https://mcp.sandscale.dev/mcp, workspaces, snapshots, and optional object storage. Paused and idle time does not count toward hours. Free is $0 for 100 awake vCPU-hours a month, 3 boxes at once, 5 GB storage and up to 2 vCPU per box, one Free account per person. Pro is $20/month billed yearly or $25/month, for 1,500 hours, up to 30 boxes and up to 16 vCPU, with usage beyond the plan at $0.05 per awake vCPU-hour or $10 per 500-hour pack. Team is $40 per member per month billed yearly or $48 monthly, for 2,000 pooled hours per member, plus SSO, roles and audit export. Enterprise can run in your AWS account.",
     "useThisIf": "you want each coding-agent run in an isolated microVM, with the network off by default and an audit log, and you are comfortable using a newly launched host.",
     "alternatives": [
       "macswarm",
@@ -8816,7 +8816,7 @@
       "writing"
     ],
     "pricing": "freemium",
-    "verdict": "In-browser checker for hidden characters in pasted text: zero-width spaces, byte-order marks, unusual spaces and look-alike letters. Scan and Strip run in the tab and stay free; the site is explicit that this does not detect statistical watermarks such as textGrain, Claude's watermark or SynthID-Text, because those live in word choice. A paid Rewrite is listed separately and is not available yet as a working feature on the homepage, with Pro at $9.90/month for about 200,000 rewrite words, or $79/year, plus a $4.99 top-up of 50,000 words, and no detection guarantee. Privacy, terms, refund and contact pages are published. The domain was registered 8 Oct 2026. Submitted by the maker; passed our read-only safety check.",
+    "verdict": "In-browser checker for hidden characters in pasted text: zero-width spaces, byte-order marks, unusual spaces and look-alike letters. Scan and Strip run in the tab and stay free; the site is explicit that this does not detect statistical watermarks such as textGrain, Claude's watermark or SynthID-Text, because those live in word choice. A paid Rewrite is listed separately and is not available yet as a working feature on the homepage, with Pro at $9.90/month for about 200,000 rewrite words, or $79/year, plus a $4.99 top-up of 50,000 words, and no detection guarantee. Privacy, terms, refund and contact pages are published.",
     "useThisIf": "you want to see and remove hidden Unicode characters in a passage, and you understand that this will not catch a statistical or SynthID-style watermark.",
     "alternatives": [
       "chatgpt",
@@ -8837,7 +8837,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Browser mock interviews for a target role: pick a listed job or paste a job description, answer by voice or text, then read feedback. Free is $0/month for 3 completed answers, with a 3-minute cap per response and no sign-in required. Pro is $9.99 USD per month for unlimited answers, a 5-minute option, and a resume review for the role. Pro is sold as 1-12 months in a one-time payment and does not auto-renew. The privacy policy says DeepSeek processes the job description, answers and transcripts to generate questions and feedback. The domain was registered 28 Oct 2026. Submitted by the maker; passed our read-only safety check (HTTPS, privacy policy, contact, honest free and paid limits, no wallet or impersonation).",
+    "verdict": "Browser mock interviews for a target role: pick a listed job or paste a job description, answer by voice or text, then read feedback. Free is $0/month for 3 completed answers, with a 3-minute cap per response and no sign-in required. Pro is $9.99 USD per month for unlimited answers, a 5-minute option, and a resume review for the role. Pro is sold as 1-12 months in a one-time payment and does not auto-renew. The privacy policy says DeepSeek processes the job description, answers and transcripts to generate questions and feedback.",
     "useThisIf": "you want a short, low-cost practice interview against a job description, and you are comfortable with DeepSeek seeing your answers.",
     "alternatives": [
       "chatgpt",
@@ -9004,7 +9004,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Website audit for Google and AI-search crawlers. A free check covers up to 10 pages with no account or card and shows each issue with a fix; there is also a free AI-crawler check for GPTBot, OAI-SearchBot and others. A one-time audit of up to 500 pages is €49 with a 14-day money-back guarantee. An Agency Lifetime price of €299 including VAT was on sale until 30 Nov 2026, 23:59 Madrid time. The operator is in Spain, with a GDPR privacy policy updated 24 Nov 2026 and contact at hello@citedby.eu. It reports llms.txt as an optional notice, not an error. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, contact, no wallet or impersonation).",
+    "verdict": "Website audit for Google and AI-search crawlers. A free check covers up to 10 pages with no account or card and shows each issue with a fix; there is also a free AI-crawler check for GPTBot, OAI-SearchBot and others. A one-time audit of up to 500 pages is €49 with a 14-day money-back guarantee. An Agency Lifetime price of €299 including VAT was on sale until 30 Nov 2026, 23:59 Madrid time. The operator is in Spain, with a GDPR privacy policy updated 24 Nov 2026 and contact at hello@citedby.eu. It reports llms.txt as an optional notice, not an error.",
     "useThisIf": "you want a free, no-account check of whether Google and ChatGPT crawlers can read your pages, with a paid audit if you need the whole site.",
     "alternatives": [
       "bifura",
@@ -9032,7 +9032,7 @@
       "agents"
     ],
     "pricing": "free",
-    "verdict": "Directory and open checker for agent skills (SKILL.md) used with Claude Code, Codex and Cursor, launched on Product Hunt on Nov 29, 2026. The homepage checked that day listed 4,462 skills indexed with 58 open checks, updated Nov 26, 2026. You can browse skills or paste your own SKILL.md into a free validator; the same checks run in CI through a GitHub Action or the open-source npm CLI (@skillland/validator, MIT). Skillland does not host or sell skills and has no accounts. A score describes how a skill is written, not whether it is safe to run. Contact is hello@skillland.io, with a privacy policy and terms of use. The skillland.io domain was registered 20 Nov 2026 (10 days old at review).",
+    "verdict": "Directory and open checker for agent skills (SKILL.md) used with Claude Code, Codex and Cursor, launched on Product Hunt on Nov 29, 2026. The homepage checked that day listed 4,462 skills indexed with 58 open checks, updated Nov 26, 2026. You can browse skills or paste your own SKILL.md into a free validator; the same checks run in CI through a GitHub Action or the open-source npm CLI (@skillland/validator, MIT). Skillland does not host or sell skills and has no accounts. A score describes how a skill is written, not whether it is safe to run. Contact is hello@skillland.io, with a privacy policy and terms of use.",
     "useThisIf": "you want to score a SKILL.md before you install it, or browse popular agent skills with an open checklist, and you are comfortable using a newly registered domain.",
     "alternatives": [
       "engineer-skills",
@@ -9119,7 +9119,7 @@
       "productivity"
     ],
     "pricing": "paid ($59/mo)",
-    "verdict": "AI marketing workspace that writes, designs and schedules posts, watches Meta and Google ads, and runs outbound through GTMgenie on email and LinkedIn, with approval required before anything goes out. Launched as the top Product Hunt product on Nov 28, 2026. One Growth plan covers the product, including unlimited seats, workspaces, ad accounts and publish channels, plus 500 image and video credits a month, 25 AI suggestions a day, API keys, webhooks and an MCP server. The pricing page checked Nov 30, 2026 listed Growth at $59/month (shown as a sale from $99), or $5.99 today then $59 a month, cancellable anytime, and a yearly option that saves $118 a year. Contact is hello@overads.io, with privacy and terms at overads.io/legal/privacy and /legal/terms. The overads.io domain was registered 21 May 2026.",
+    "verdict": "AI marketing workspace that writes, designs and schedules posts, watches Meta and Google ads, and runs outbound through GTMgenie on email and LinkedIn, with approval required before anything goes out. Launched as the top Product Hunt product on Nov 28, 2026. One Growth plan covers the product, including unlimited seats, workspaces, ad accounts and publish channels, plus 500 image and video credits a month, 25 AI suggestions a day, API keys, webhooks and an MCP server. The pricing page checked Nov 30, 2026 listed Growth at $59/month (shown as a sale from $99), or $5.99 today then $59 a month, cancellable anytime, and a yearly option that saves $118 a year. Contact is hello@overads.io, with privacy and terms at overads.io/legal/privacy and /legal/terms.",
     "useThisIf": "you want one approved-before-it-posts workspace for social, ads and outbound, and a single $59/month plan is acceptable.",
     "alternatives": [
       "jasper",
@@ -9148,7 +9148,7 @@
       "coding"
     ],
     "pricing": "open-source",
-    "verdict": "Self-hosted Chrome sessions for AI agents, with live viewing and one-click human takeover for logins, 2FA or CAPTCHAs, then hand-back to the same browser. Agents connect over MCP or REST. The software is AGPL-3.0, with no usage fees; you pay for the Linux server it runs on and for any external agents. The official repo is github.com/julianosig/easi.run (157 stars at review), with docs at docs.easi.run and a live demo at easi.run/demo/. Persistent sessions can store logins in a vault unlocked by your password. Submitted by the maker; passed our read-only safety check (HTTPS, public GitHub + AGPL license, no wallet or impersonation). The easi.run domain was registered 24 Aug 2026.",
+    "verdict": "Self-hosted Chrome sessions for AI agents, with live viewing and one-click human takeover for logins, 2FA or CAPTCHAs, then hand-back to the same browser. Agents connect over MCP or REST. The software is AGPL-3.0, with no usage fees; you pay for the Linux server it runs on and for any external agents. The official repo is github.com/julianosig/easi.run (157 stars at review), with docs at docs.easi.run and a live demo at easi.run/demo/. Persistent sessions can store logins in a vault unlocked by your password.",
     "useThisIf": "you want agents to drive a real Chrome on your own Linux server, and you can step in when a site asks for a login or 2FA.",
     "alternatives": [
       "macswarm",
@@ -9176,7 +9176,7 @@
       "video"
     ],
     "pricing": "paid ($15/mo)",
-    "verdict": "AI video editor for footage you already filmed: upload a video, describe the edit, review it, ask for changes and export an MP4. The editor page is dated July 24, 2026 (updated Nov 30, 2026) and says AI editing requires a subscription. Pricing checked Nov 30, 2026: Plus is $15/month for the Studio AI editor, MCP access and 500 credits (cuts, captions, reframing, music and b-roll, plus recording a website as a demo video); Pro is $50/month with Valmera AI included and 1,500 credits; Max is $100/month with 4,000 credits and the most advanced edits. Annual billing is offered as two months free. Enterprise is done-for-you 4K editing quoted from support@valmera.io. Terms, privacy, refund and acceptable-use policies are at valmera.io/legal. Submitted by the maker; passed our read-only safety check (HTTPS, legal pages, contact, no wallet or impersonation). The valmera.io domain was registered 24 Mar 2026.",
+    "verdict": "AI video editor for footage you already filmed: upload a video, describe the edit, review it, ask for changes and export an MP4. The editor page is dated July 24, 2026 (updated Nov 30, 2026) and says AI editing requires a subscription. Pricing checked Nov 30, 2026: Plus is $15/month for the Studio AI editor, MCP access and 500 credits (cuts, captions, reframing, music and b-roll, plus recording a website as a demo video); Pro is $50/month with Valmera AI included and 1,500 credits; Max is $100/month with 4,000 credits and the most advanced edits. Annual billing is offered as two months free. Enterprise is done-for-you 4K editing quoted from support@valmera.io. Terms, privacy, refund and acceptable-use policies are at valmera.io/legal.",
     "useThisIf": "you want an AI editor for videos you already shot, and you are ready to pay from $15/month to export.",
     "alternatives": [
       "descript",
@@ -9205,7 +9205,7 @@
       "agents"
     ],
     "pricing": "paid (€99/mo)",
-    "verdict": "AI phone receptionist for small businesses: answers calls, handles approved FAQs, takes messages, can book compatible-calendar appointments, and sends call summaries. Operated from Dublin, Ireland. A live trial needs no card. Pricing checked Nov 30, 2026 starts at €99/month for Starter (500 included minutes, a local number, booking capture and summaries); Growth is €299/month for 1,000 minutes; Pro is €599/month for 2,000 minutes. Extra-minute packs are sold without automatic overage; a hard stop can pause new inbound AI calls at a verified zero balance until you top up. Privacy notice, business terms and a DPA were dated 28 July 2026. Submitted by the maker; passed our read-only safety check (HTTPS, legal pages, contact, no wallet or impersonation). The voicefleet.ai domain was registered 4 Jan 2026.",
+    "verdict": "AI phone receptionist for small businesses: answers calls, handles approved FAQs, takes messages, can book compatible-calendar appointments, and sends call summaries. Operated from Dublin, Ireland. A live trial needs no card. Pricing checked Nov 30, 2026 starts at €99/month for Starter (500 included minutes, a local number, booking capture and summaries); Growth is €299/month for 1,000 minutes; Pro is €599/month for 2,000 minutes. Extra-minute packs are sold without automatic overage; a hard stop can pause new inbound AI calls at a verified zero balance until you top up. Privacy notice, business terms and a DPA were dated 28 July 2026.",
     "useThisIf": "you want an after-hours AI receptionist for a small business, and a €99/month starting plan with a no-card trial is acceptable.",
     "alternatives": [
       "hai",
@@ -9234,7 +9234,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Read-only public-surface scan for apps built with AI tools such as Lovable, Bolt, Replit, Cursor and v0. You paste a URL you own or have permission to test; it looks for issues such as exposed keys, open data and missing headers, and does not sign in. Pricing checked Nov 30, 2026 (page updated 25 Nov 2026): a free scan grades the app and includes the first fix; Fix is $9 one-time for every finding's fixes, builder prompts, a PDF and a private link; Fix + Guard is $29 one-time and adds deploy-hook rescans and four weekly rechecks for 30 days; Buyer Due Diligence is $79 one-time for a signed public-surface report. There is no subscription. A 14-day money-back guarantee is offered via support@proofforge.live. Privacy and terms are on the site. Submitted by the maker; passed our read-only safety check (HTTPS, legal pages, contact, no wallet or impersonation). The proofforge.live domain was registered 7 May 2026.",
+    "verdict": "Read-only public-surface scan for apps built with AI tools such as Lovable, Bolt, Replit, Cursor and v0. You paste a URL you own or have permission to test; it looks for issues such as exposed keys, open data and missing headers, and does not sign in. Pricing checked Nov 30, 2026 (page updated 25 Nov 2026): a free scan grades the app and includes the first fix; Fix is $9 one-time for every finding's fixes, builder prompts, a PDF and a private link; Fix + Guard is $29 one-time and adds deploy-hook rescans and four weekly rechecks for 30 days; Buyer Due Diligence is $79 one-time for a signed public-surface report. There is no subscription. A 14-day money-back guarantee is offered via support@proofforge.live. Privacy and terms are on the site.",
     "useThisIf": "you want a no-login, public-surface check of an AI-built app, and you can start with the free scan.",
     "alternatives": [
       "citedby",
@@ -9379,7 +9379,7 @@
     ],
     "pricing": "pricing not published",
     "operatingSystem": "Windows, macOS",
-    "verdict": "Local-first voice and screen assistant for contact-center desktops. It runs offline on the agent's machine, with speech and AI on the device, and works with the apps already on screen (the page shows Salesforce). Windows and Mac are available; Linux is marked coming soon. The Edge page says it is free to install and includes 10 days of premium features. No regular list price was published on 1 Dec 2026: the page offered a demo, and a Black Friday banner showed 25% off with code EDGE25, which is a promotion rather than a list price. The same page lists SOC 2 Type II, GDPR, ISO 42001 and HIPAA, and says an independent auditor checked the SOC 2 Type II controls. Privacy policy and terms are on thunai.ai. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, no wallet or impersonation). The thunai.ai domain was registered 11 Nov 2024.",
+    "verdict": "Local-first voice and screen assistant for contact-center desktops. It runs offline on the agent's machine, with speech and AI on the device, and works with the apps already on screen (the page shows Salesforce). Windows and Mac are available; Linux is marked coming soon. The Edge page says it is free to install and includes 10 days of premium features. No regular list price was published on 1 Dec 2026: the page offered a demo, and a Black Friday banner showed 25% off with code EDGE25, which is a promotion rather than a list price. The same page lists SOC 2 Type II, GDPR, ISO 42001 and HIPAA, and says an independent auditor checked the SOC 2 Type II controls. Privacy policy and terms are on thunai.ai.",
     "useThisIf": "you want a contact-center desktop assistant that runs on the agent's own machine, and you can use the 10 days of premium access before asking sales for a price.",
     "alternatives": [
       "hai",
@@ -9408,7 +9408,7 @@
       "design"
     ],
     "pricing": "freemium",
-    "verdict": "Traces PNG, JPG, WebP, GIF and other images (the site also lists TIFF, BMP and ICO) into SVG paths. SVG download is free with no account. Images are uploaded to pic2svg's server, and larger ones are scaled to about 0.6 megapixels. A remote MCP server at pic2svg.com/api/mcp (tool trace_image_to_svg) and the public API at api.pic2svg.com/api/v1/trace need no account. Tracing is free within a daily allowance of 50 traces per client. The local pic2svg-mcp package was still not on npm on 1 Dec 2026. Pricing checked that day on pic2svg.com/pricing, shown as yearly by default, with VAT and sales tax included: every new account gets 7 days of Pro free, no card, and after that SVG stays free. Starter is $6.58/month billed $79/year (200 PDF exports per billing period, personal-use licence). Pro is $13.25/month billed $159/year (unlimited exports of SVG, PDF, EPS, AI and DXF, commercial licence). Advanced is $33.25/month billed $399/year (resale rights and extra-smooth DXF). Checkout is with Waffo, and the store name may show as any2svg. A first-time subscriber can request a full refund within 7 days of the first charge. Failed exports go back to the allowance. Contact is support@pic2svg.com, with a privacy policy and terms on the site. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The pic2svg.com domain was registered 26 Sep 2026.",
+    "verdict": "Traces PNG, JPG, WebP, GIF and other images (the site also lists TIFF, BMP and ICO) into SVG paths. SVG download is free with no account. Images are uploaded to pic2svg's server, and larger ones are scaled to about 0.6 megapixels. A remote MCP server at pic2svg.com/api/mcp (tool trace_image_to_svg) and the public API at api.pic2svg.com/api/v1/trace need no account. Tracing is free within a daily allowance of 50 traces per client. The local pic2svg-mcp package was still not on npm on 1 Dec 2026. Pricing checked that day on pic2svg.com/pricing, shown as yearly by default, with VAT and sales tax included: every new account gets 7 days of Pro free, no card, and after that SVG stays free. Starter is $6.58/month billed $79/year (200 PDF exports per billing period, personal-use licence). Pro is $13.25/month billed $159/year (unlimited exports of SVG, PDF, EPS, AI and DXF, commercial licence). Advanced is $33.25/month billed $399/year (resale rights and extra-smooth DXF). Checkout is with Waffo, and the store name may show as any2svg. A first-time subscriber can request a full refund within 7 days of the first charge. Failed exports go back to the allowance. Contact is support@pic2svg.com, with a privacy policy and terms on the site.",
     "useThisIf": "you want a real SVG trace of a logo or drawing, free with no account, and you only need PDF, EPS or DXF if you later pay.",
     "alternatives": [
       "svgicons",
@@ -9437,7 +9437,7 @@
       "productivity"
     ],
     "pricing": "free",
-    "verdict": "Research workbench from WestlakeNLP at Westlake University. You pose a problem in natural language or TeX, review the Lean 4 statement, follow proof attempts and keep the verification record. The browser workbench needs no local Lean install, and the site offers \"Try it without a key.\" The platform is $0 in beta; you bring your own API key and the model provider bills the calls. Request access is an allowlist beta. The open-source workbench and CLI are AGPL-3.0-only at github.com/HuggingMath/theorem-os; that repo's guide describes a local Linux run with Bun and Lean, and a Linux Docker Compose deploy of the web workbench. The product site and proof archive are in github.com/HuggingMath/TheoremOS. Privacy and terms, updated 17 Nov 2026, are at theoremos.top/en/privacy, and the workbench links to its own notice at app.theoremos.top. Contact is liuzhenhao@westlake.edu.cn. Submitted by the maker; passed our read-only safety check (HTTPS, privacy and terms, public GitHub, no wallet or impersonation). The theoremos.top domain was registered 27 Oct 2026.",
+    "verdict": "Research workbench from WestlakeNLP at Westlake University. You pose a problem in natural language or TeX, review the Lean 4 statement, follow proof attempts and keep the verification record. The browser workbench needs no local Lean install, and the site offers \"Try it without a key.\" The platform is $0 in beta; you bring your own API key and the model provider bills the calls. Request access is an allowlist beta. The open-source workbench and CLI are AGPL-3.0-only at github.com/HuggingMath/theorem-os; that repo's guide describes a local Linux run with Bun and Lean, and a Linux Docker Compose deploy of the web workbench. The product site and proof archive are in github.com/HuggingMath/TheoremOS. Privacy and terms, updated 17 Nov 2026, are at theoremos.top/en/privacy, and the workbench links to its own notice at app.theoremos.top. Contact is liuzhenhao@westlake.edu.cn.",
     "useThisIf": "you want to turn a math problem into a Lean 4 statement and keep a verification record in the browser, and you can bring your own model API key.",
     "alternatives": [
       "chatgpt",
@@ -9466,7 +9466,7 @@
       "agents"
     ],
     "pricing": "paid ($197/mo)",
-    "verdict": "Revenue automation from Engine Labs Inc. A Content Engine makes posts and ads, a Marketing Engine runs campaigns, and Jessica, an AI sales agent, calls, texts, emails, qualifies and books. Pricing checked 1 Dec 2026 on theengine.dev/pricing: a 7-day trial includes 300 credits and needs no card. Those credits work across all three engines, and the page says nothing is charged when the trial ends until you choose a plan. Basic is $197/month (1,600 credits, 1 phone number). Growth is $397/month (3,500 credits, 2 numbers). Scale is $697/month (7,000 credits, 3 numbers). Enterprise is custom. There are no annual prices. The privacy policy (effective 26 Nov 2026) and terms are on the site. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The theengine.dev domain was registered 22 Apr 2026.",
+    "verdict": "Revenue automation from Engine Labs Inc. A Content Engine makes posts and ads, a Marketing Engine runs campaigns, and Jessica, an AI sales agent, calls, texts, emails, qualifies and books. Pricing checked 1 Dec 2026 on theengine.dev/pricing: a 7-day trial includes 300 credits and needs no card. Those credits work across all three engines, and the page says nothing is charged when the trial ends until you choose a plan. Basic is $197/month (1,600 credits, 1 phone number). Growth is $397/month (3,500 credits, 2 numbers). Scale is $697/month (7,000 credits, 3 numbers). Enterprise is custom. There are no annual prices. The privacy policy (effective 26 Nov 2026) and terms are on the site.",
     "useThisIf": "you want one product for social and ad content plus an AI agent that calls and texts leads, and a 7-day no-card trial is enough to test the $197/month plan.",
     "alternatives": [
       "overads",
@@ -9668,7 +9668,7 @@
       "writing"
     ],
     "pricing": "freemium",
-    "verdict": "AI resume, ATS-check and cover-letter workspace from Silverline Technologies LLC. You describe your experience in a chat (or upload), and the site says it writes only from what you share, then checks the resume against a job description and can draft a matching cover letter. Pricing checked 2 Dec 2026 on cvobjective.com/pricing: Free is $0 with no credit card — 1 resume draft, 1 cover letter draft, ATS checks in the workspace, and 2 resume PDF downloads in total. Pro is $19.99/month, cancel anytime, with up to 20 saved resumes, 30 saved cover letters, and unlimited PDF and DOCX downloads. Lifetime is $129 one-time for the same paid features and no subscription. Privacy, terms, about and contact pages are live; contact is support@cvobjective.com. Submitted by the maker; passed our read-only safety check (HTTPS 200 at cvobjective.com with no redirects, privacy, terms, contact, honest free tier). The cvobjective.com domain was registered 24 Apr 2026.",
+    "verdict": "AI resume, ATS-check and cover-letter workspace from Silverline Technologies LLC. You describe your experience in a chat (or upload), and the site says it writes only from what you share, then checks the resume against a job description and can draft a matching cover letter. Pricing checked 2 Dec 2026 on cvobjective.com/pricing: Free is $0 with no credit card — 1 resume draft, 1 cover letter draft, ATS checks in the workspace, and 2 resume PDF downloads in total. Pro is $19.99/month, cancel anytime, with up to 20 saved resumes, 30 saved cover letters, and unlimited PDF and DOCX downloads. Lifetime is $129 one-time for the same paid features and no subscription. Privacy, terms, about and contact pages are live; contact is support@cvobjective.com.",
     "useThisIf": "you want one workspace to chat-build a resume from your real experience, check it against a job description, and draft a matching cover letter, and two free PDF downloads are enough to try it before paying.",
     "alternatives": [
       "mock-interview-practice",
@@ -9836,7 +9836,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "Lets ChatGPT, Claude or another assistant you already use publish a landing page with a working form, then read section-by-section visitor data and propose one change that you approve before it goes live. Pricing checked 3 Dec 2026 on pageree.com/pricing: Free is $0 with no card, for up to 3 pages and unlimited form submissions. Solo is $5/month or $50 billed yearly; Personal is $20/month or $200 yearly; Pro is $40/month or $400 yearly. A team plan is listed at $40/seat as coming soon. Privacy, terms and a data-processing agreement are live; the operator named on those pages is Aleksandr Shelestov PR JustOneDev in Belgrade, Serbia, with support@pageree.com. Passed our read-only safety check (HTTPS 200 at pageree.com with no redirects, privacy, terms, contact). The pageree.com domain was registered 18 Aug 2026.",
+    "verdict": "Lets ChatGPT, Claude or another assistant you already use publish a landing page with a working form, then read section-by-section visitor data and propose one change that you approve before it goes live. Pricing checked 3 Dec 2026 on pageree.com/pricing: Free is $0 with no card, for up to 3 pages and unlimited form submissions. Solo is $5/month or $50 billed yearly; Personal is $20/month or $200 yearly; Pro is $40/month or $400 yearly. A team plan is listed at $40/seat as coming soon. Privacy, terms and a data-processing agreement are live; the operator named on those pages is Aleksandr Shelestov PR JustOneDev in Belgrade, Serbia, with support@pageree.com.",
     "useThisIf": "you want an assistant you already use to publish a small landing page and form, and three free pages with no card are enough to try it.",
     "alternatives": [
       "chatgpt",
@@ -9864,7 +9864,7 @@
       "writing"
     ],
     "pricing": "freemium",
-    "verdict": "A desktop Chrome extension that drafts social replies in your voice on X, LinkedIn, Threads, Reddit and Facebook, using saved writing examples. You edit and send each reply yourself. Pricing checked 3 Dec 2026 on getvoxily.com: Free is $0 forever, with no credit card, and includes three AI replies per day. Pro is $12.99 per month (an annual option is offered on the same page) and adds higher volume plus personas, Feed Queue and Follow-Up Tracker. Privacy and terms are live; contact is support@getvoxily.com. Passed our read-only safety check (HTTPS 200 at getvoxily.com with no redirects, privacy, terms, contact). The getvoxily.com domain was registered 3 Apr 2026.",
+    "verdict": "A desktop Chrome extension that drafts social replies in your voice on X, LinkedIn, Threads, Reddit and Facebook, using saved writing examples. You edit and send each reply yourself. Pricing checked 3 Dec 2026 on getvoxily.com: Free is $0 forever, with no credit card, and includes three AI replies per day. Pro is $12.99 per month (an annual option is offered on the same page) and adds higher volume plus personas, Feed Queue and Follow-Up Tracker. Privacy and terms are live; contact is support@getvoxily.com.",
     "useThisIf": "you want in-box AI reply drafts that start from your own writing samples, and three free replies a day are enough to try it before $12.99 a month.",
     "alternatives": [
       "chatgpt",
@@ -9892,7 +9892,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Turns notes, interviews, transcripts and other sources you already have into an editable ebook outline and chapter drafts, then exports PDF or EPUB. Pricing checked 3 Dec 2026 on scribora.ai/pricing: the Free plan is $0 with no credit card, 15 credits per month, one ebook project, and an outline plus two sample chapters. Starter is $29/month plus tax for 150 credits and up to three ebook projects; Pro is $79/month plus tax for 700 credits, seven projects, and multi-pass writing. One-time book prices were still loading on that page when we checked, so they are not quoted here. Privacy and terms are live. Passed our read-only safety check (HTTPS 200 at scribora.ai with no redirects, privacy, terms, contact). The scribora.ai domain was registered 26 Jan 2026. The site's '66+ books written with Scribora' figure is the vendor's.",
+    "verdict": "Turns notes, interviews, transcripts and other sources you already have into an editable ebook outline and chapter drafts, then exports PDF or EPUB. Pricing checked 3 Dec 2026 on scribora.ai/pricing: the Free plan is $0 with no credit card, 15 credits per month, one ebook project, and an outline plus two sample chapters. Starter is $29/month plus tax for 150 credits and up to three ebook projects; Pro is $79/month plus tax for 700 credits, seven projects, and multi-pass writing. One-time book prices were still loading on that page when we checked, so they are not quoted here. Privacy and terms are live. The site's '66+ books written with Scribora' figure is the vendor's.",
     "useThisIf": "you already have notes or transcripts and want a source-first ebook outline and sample chapters for free before paying $29 or $79 a month to finish and export.",
     "alternatives": [
       "chatgpt",
@@ -9921,7 +9921,7 @@
       "agents"
     ],
     "pricing": "paid",
-    "verdict": "A public-beta GPU rental and model-API platform billed from one prepaid balance, with an OpenAI-compatible gateway and an MCP server so an agent can get a quote and run an approved job under a budget. Pricing checked 3 Dec 2026 on cloudgpu.app/pricing includes hourly GPU rates such as RTX 2080 at $0.15/hr, RTX 4090 24G at $0.39/hr, RTX 5090 32G at $0.69/hr, A100 80G at $1.59/hr, and H100 80G at $3.46/hr (spot and other cards are listed too). Privacy and terms are live; contact is support@cloudgpu.app. The privacy policy says card numbers are entered on the processor's checkout page, not on cloudgpu.app, and that USDT (TRC-20) is also accepted as a top-up method. Passed our read-only safety check (HTTPS 200 at cloudgpu.app with no redirects, privacy, terms, contact). The cloudgpu.app domain was registered 15 Apr 2026.",
+    "verdict": "A public-beta GPU rental and model-API platform billed from one prepaid balance, with an OpenAI-compatible gateway and an MCP server so an agent can get a quote and run an approved job under a budget. Pricing checked 3 Dec 2026 on cloudgpu.app/pricing includes hourly GPU rates such as RTX 2080 at $0.15/hr, RTX 4090 24G at $0.39/hr, RTX 5090 32G at $0.69/hr, A100 80G at $1.59/hr, and H100 80G at $3.46/hr (spot and other cards are listed too). Privacy and terms are live; contact is support@cloudgpu.app. The privacy policy says card numbers are entered on the processor's checkout page, not on cloudgpu.app, and that USDT (TRC-20) is also accepted as a top-up method.",
     "useThisIf": "you want prepaid GPU hours or an OpenAI-compatible model API, including an MCP path with a spending cap, and you are fine using a public beta.",
     "alternatives": [
       "chatgpt",
@@ -9949,7 +9949,7 @@
       "agents"
     ],
     "pricing": "pricing not published",
-    "verdict": "A private-beta research workspace that takes a question, searches the literature, runs experiments against baselines, checks which claims the data support, and drafts a paper with LaTeX and code. The site checked 3 Dec 2026 lists OpenAlex, Crossref, arXiv and Semantic Scholar among literature sources, and says access needs admin approval, with 5,000 starter credits for approved members as a limited allowance. Pricing is not announced. Privacy policy, terms of service and a contact form are on the site (rendered in the web app); contact is support@autoresearch.me. Passed our read-only safety check (HTTPS 200 at autoresearch.me with no hijack redirects, privacy, terms, contact). The autoresearch.me domain was registered 23 Sep 2026.",
+    "verdict": "A private-beta research workspace that takes a question, searches the literature, runs experiments against baselines, checks which claims the data support, and drafts a paper with LaTeX and code. The site checked 3 Dec 2026 lists OpenAlex, Crossref, arXiv and Semantic Scholar among literature sources, and says access needs admin approval, with 5,000 starter credits for approved members as a limited allowance. Pricing is not announced. Privacy policy, terms of service and a contact form are on the site (rendered in the web app); contact is support@autoresearch.me.",
     "useThisIf": "you want a private-beta, approval-gated research-to-paper workspace and are fine waiting on unpublished pricing after the starter credits.",
     "alternatives": [
       "chatgpt",
@@ -10147,7 +10147,7 @@
       "coding"
     ],
     "pricing": "freemium",
-    "verdict": "A hosted browser workspace for inspecting a website, codebase or file with REA, Ghidra and Android tools. The homepage demo is Play Orbite. The open-source toolkit is at github.com/morluto/rea, with guides at rea.tools/guides/. Stated tested targets are Electron, WebAssembly, native Linux executables, Android packages and saved network captures. The operator is Alexandre Le Corre, a sole trader in France (SIREN 842701443), at 12 Rue du Grand Pré, 49124 Saint-Barthélemy-d'Anjou; contact is a.elreco@gmail.com. Privacy is dated 1 Dec 2026, and terms, a legal notice, contact and sales terms are on the site. Hosting is Fly.io. The terms require analyzing only software or data the user is authorized to inspect. Named providers are Fly.io, Daytona, Supabase, Resend, Google sign-in, Stripe and OpenAI for the included model. Pricing checked 4 Dec 2026 on reacloud.app/pricing: the first investigation is free, with 109 credits for the included model, web search and workspace time, valid 7 days, and no credit card. Then monthly: Starter $5 (136 credits), Solo $29 (650) and Pro $79 (2,100). A one-time top-up is 400 credits for $15. Workspace time is billed at 18 credits per active hour. The site says your own AI provider bills its usage separately. Passed our read-only safety check (HTTPS 200 at reacloud.app with no redirects, TLS OK, privacy, terms, legal notice and contact). The reacloud.app domain was registered 30 Nov 2026, about four days old at this check.",
+    "verdict": "A hosted browser workspace for inspecting a website, codebase or file with REA, Ghidra and Android tools. The homepage demo is Play Orbite. The open-source toolkit is at github.com/morluto/rea, with guides at rea.tools/guides/. Stated tested targets are Electron, WebAssembly, native Linux executables, Android packages and saved network captures. The operator is Alexandre Le Corre, a sole trader in France (SIREN 842701443), at 12 Rue du Grand Pré, 49124 Saint-Barthélemy-d'Anjou; contact is a.elreco@gmail.com. Privacy is dated 1 Dec 2026, and terms, a legal notice, contact and sales terms are on the site. Hosting is Fly.io. The terms require analyzing only software or data the user is authorized to inspect. Named providers are Fly.io, Daytona, Supabase, Resend, Google sign-in, Stripe and OpenAI for the included model. Pricing checked 4 Dec 2026 on reacloud.app/pricing: the first investigation is free, with 109 credits for the included model, web search and workspace time, valid 7 days, and no credit card. Then monthly: Starter $5 (136 credits), Solo $29 (650) and Pro $79 (2,100). A one-time top-up is 400 credits for $15. Workspace time is billed at 18 credits per active hour. The site says your own AI provider bills its usage separately.",
     "useThisIf": "you want a private Linux analysis workspace in the browser, with REA and OpenCode ready, and a short free investigation is enough to try it before $5 a month.",
     "alternatives": [
       "opencode",
@@ -10175,7 +10175,7 @@
       "audio"
     ],
     "pricing": "freemium",
-    "verdict": "Turns a birthday, anniversary or other personal story into a custom song. The about page says lyrics and titles use OpenAI GPT-5.5 via the Brioi API, and that MeloLetter is independent: those model names do not imply an official tie. Pricing checked 4 Dec 2026 on meloletter.com/pricing: the first personalized preview is $0, with editable lyrics and then 30 seconds of each of two versions, and no card. Unlock is a Song Pack at $19.90 one-time per song (two versions, one included regenerate, MP3s and a gift page) or $9.90/month for 3 song packs, renewing monthly. Gift pages you publish are link-public, not password-protected. Privacy was last updated 23 Sep 2026 and terms on 21 Sep 2026; contact is support@meloletter.com, with about and contact pages on the site. Passed our read-only safety check (HTTPS 200 at meloletter.com with no redirects, privacy, terms, contact and about). The meloletter.com domain was registered 7 Jul 2026.",
+    "verdict": "Turns a birthday, anniversary or other personal story into a custom song. The about page says lyrics and titles use OpenAI GPT-5.5 via the Brioi API, and that MeloLetter is independent: those model names do not imply an official tie. Pricing checked 4 Dec 2026 on meloletter.com/pricing: the first personalized preview is $0, with editable lyrics and then 30 seconds of each of two versions, and no card. Unlock is a Song Pack at $19.90 one-time per song (two versions, one included regenerate, MP3s and a gift page) or $9.90/month for 3 song packs, renewing monthly. Gift pages you publish are link-public, not password-protected. Privacy was last updated 23 Sep 2026 and terms on 21 Sep 2026; contact is support@meloletter.com, with about and contact pages on the site.",
     "useThisIf": "you want to turn a birthday, anniversary or other personal story into a custom song and are willing to pay $19.90 after a free 30-second preview.",
     "alternatives": [
       "suno",
@@ -10203,7 +10203,7 @@
       "audio"
     ],
     "pricing": "freemium",
-    "verdict": "A browser vocal remover and stem splitter that also does cleanup and can turn audio into MIDI or sheet music. The footer says it is an independent site. Calling it a free vocal remover overstates the product: samples play without an account, but your own file needs a sign-in and credits. Pricing checked 4 Dec 2026 on vocalremove.ai/pricing: new accounts get welcome credits, and the amount is not published. Subscriptions are Starter $9.90/month or $79/year, Standard $19.90/month or $119.88/year, and Premium $59.90/month or $499/year. One-time packs are $14.99 for 100 credits valid 90 days, $34.90 for 350 credits valid 180 days, and $99 for 1200 credits valid 365 days. Standard vocal removal costs 2 credits, and failed runs are refunded. Privacy, terms and a support email are on the site. Passed our read-only safety check (HTTPS 200 at www.vocalremove.ai with no redirects). The vocalremove.ai domain was registered 15 Aug 2025.",
+    "verdict": "A browser vocal remover and stem splitter that also does cleanup and can turn audio into MIDI or sheet music. The footer says it is an independent site. Calling it a free vocal remover overstates the product: samples play without an account, but your own file needs a sign-in and credits. Pricing checked 4 Dec 2026 on vocalremove.ai/pricing: new accounts get welcome credits, and the amount is not published. Subscriptions are Starter $9.90/month or $79/year, Standard $19.90/month or $119.88/year, and Premium $59.90/month or $499/year. One-time packs are $14.99 for 100 credits valid 90 days, $34.90 for 350 credits valid 180 days, and $99 for 1200 credits valid 365 days. Standard vocal removal costs 2 credits, and failed runs are refunded. Privacy, terms and a support email are on the site.",
     "useThisIf": "you want to pull vocals or stems from a song in the browser and are fine paying from $14.99 or $9.90 a month after a short welcome-credit trial.",
     "alternatives": [
       "audioeditdesk",
@@ -10263,7 +10263,7 @@
       "agents"
     ],
     "pricing": "paid (MiniMax API)",
-    "verdict": "MiniMax's flagship, with the blog's datePublished set to 4 Dec 2026. MiniMax says it is natively multimodal, with 2.74 trillion total parameters, 66 billion active per token and a 1-million-token context. Those sizes are MiniMax's own figures. Weights are not public as of 7 Dec 2026: the post says MiniMax will open-source them after internal and third-party safety evaluations and hopes to finish within a few weeks, and huggingface.co/MiniMaxAI/MiniMax-M4 returned 404 that day. API pricing checked the same day on the MiniMax API docs: MiniMax-M4 is $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached-input tokens. It is also listed on M Plan and MiniMax Code. MiniMax says the public general-purpose version has some cybersecurity capabilities turned down, with a separate Cyber edition for compliant security-research institutions. Treat the post's capability and throughput claims as MiniMax's own.",
+    "verdict": "MiniMax's flagship, with the blog's datePublished set to 4 Dec 2026. MiniMax says it is natively multimodal, with 2.74 trillion total parameters, 66 billion active per token and a 1-million-token context. Those sizes are MiniMax's own figures. Weights are not public as of 7 Dec 2026: the post says MiniMax will open-source them after internal and third-party safety evaluations and hopes to finish within a few weeks. API pricing checked the same day on the MiniMax API docs: MiniMax-M4 is $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached-input tokens. It is also listed on M Plan and MiniMax Code. MiniMax says the public general-purpose version has some cybersecurity capabilities turned down, with a separate Cyber edition for compliant security-research institutions. Treat the post's capability and throughput claims as MiniMax's own.",
     "useThisIf": "you want MiniMax's newest flagship through the API, at the published per-token rates, and you do not need downloadable weights yet.",
     "alternatives": [
       "qwen4-max",
@@ -10320,7 +10320,7 @@
       "coding"
     ],
     "pricing": "open-weight",
-    "verdict": "Google's open model for health AI developers, announced 3 Dec 2026 and built on Gemma 4. It is not a consumer doctor and not a diagnostic app. The model card says outputs are not intended to directly inform clinical diagnosis, patient management, treatment recommendations or clinical calculations, and that developers must validate and adapt the model before any clinical use. Two instruction-tuned checkpoints: MedGemma 2 E4B (about 4B effective parameters, text, image and audio, including offline on-device builds) and MedGemma 2 26B MoE (about 4B active, text and vision, for a server). Use is under the Health AI Developer Foundations terms, not a standard open-source license. Those terms define clinical use as diagnosis or treatment, require passing the use restrictions on if you redistribute, and bar uses that could lead a regulator to treat Google as a medical-device manufacturer. The prohibited-use policy is part of the terms. Weights are on Hugging Face; google/medgemma-2-E4B-it returned HTTPS 200 on 7 Dec 2026. No per-token price is published. You download and run the weights, or deploy them on Google Cloud. The developer page was last updated 3 Dec 2026.",
+    "verdict": "Google's open model for health AI developers, announced 3 Dec 2026 and built on Gemma 4. It is not a consumer doctor and not a diagnostic app. The model card says outputs are not intended to directly inform clinical diagnosis, patient management, treatment recommendations or clinical calculations, and that developers must validate and adapt the model before any clinical use. Two instruction-tuned checkpoints: MedGemma 2 E4B (about 4B effective parameters, text, image and audio, including offline on-device builds) and MedGemma 2 26B MoE (about 4B active, text and vision, for a server). Use is under the Health AI Developer Foundations terms, not a standard open-source license. Those terms define clinical use as diagnosis or treatment, require passing the use restrictions on if you redistribute, and bar uses that could lead a regulator to treat Google as a medical-device manufacturer. The prohibited-use policy is part of the terms. Weights are on Hugging Face. No per-token price is published. You download and run the weights, or deploy them on Google Cloud. The developer page was last updated 3 Dec 2026.",
     "useThisIf": "you are a health-AI developer who will adapt and validate the model under clinician oversight, including an offline on-device build, and you will follow the Health AI Developer Foundations terms.",
     "alternatives": [
       "gemini",
@@ -10407,7 +10407,7 @@
       "productivity"
     ],
     "pricing": "free",
-    "verdict": "An expense splitter that lives in a group chat, from finerd. finerd.ai/split, checked 7 Dec 2026, says there is no subscription and no app to install. The on-page reply says finerd split is free, with no limits. The free list covers expenses in the group chat, reading receipts, splitting a dinner by what each person had, settle-up, and seeing splits on the web. The page has how-it-works sections for iMessage and WhatsApp. The hero also shows a Telegram icon, but there is no Telegram walkthrough in the page text, so Telegram support is not confirmed here. finerd Pro is a separate product at $14.99 a month for connecting banks and tracking your own money. It is not a charge for split. finerd itself was not already in the catalog.",
+    "verdict": "An expense splitter that lives in a group chat, from finerd. finerd.ai/split, checked 7 Dec 2026, says there is no subscription and no app to install. Finerd split is free, with no limits. The free list covers expenses in the group chat, reading receipts, splitting a dinner by what each person had, settle-up, and seeing splits on the web. The page has how-it-works sections for iMessage and WhatsApp. The hero also shows a Telegram icon, but there is no Telegram walkthrough in the page text, so Telegram support is not confirmed here. finerd Pro is a separate product at $14.99 a month for connecting banks and tracking your own money. It is not a charge for split.",
     "useThisIf": "you split trip or dinner costs in an iMessage or WhatsApp group and want the bot to read receipts without a subscription or a separate app.",
     "alternatives": [
       "notion",
@@ -10435,7 +10435,7 @@
       "agents"
     ],
     "pricing": "paid ($9.90 lifetime)",
-    "verdict": "A Dynamic Island-style pill for Windows from lo.cafe, with widgets for music, files, notes and WhatsApp, plus an AI-agents view that follows Claude Code and Codex. The Windows page, checked 7 Dec 2026, prices NotchNook Pro at $9.90 once for up to 2 PCs, after a 48-hour trial of everything. It requires Windows 10 22H2 or Windows 11 on x64. The FAQ says notes, files, clipboard and settings stay on the PC. There is also a Mac app. Terms and privacy are at /terms and /privacy. Both returned HTTPS 200, and the homepage did not redirect away from notchnook.win. Support is support@getnotchnook.com. The terms name the operator as lo.cafe Ltda., CNPJ 35.124.367/0001-00, Brazil. They also describe monthly Classic and Pro subscriptions and a 7-day refund for new Stripe purchases, so read them if you are buying the Mac app rather than this Windows lifetime license. The notchnook.win domain was registered 28 Nov 2026.",
+    "verdict": "A Dynamic Island-style pill for Windows from lo.cafe, with widgets for music, files, notes and WhatsApp, plus an AI-agents view that follows Claude Code and Codex. The Windows page, checked 7 Dec 2026, prices NotchNook Pro at $9.90 once for up to 2 PCs, after a 48-hour trial of everything. It requires Windows 10 22H2 or Windows 11 on x64. The FAQ says notes, files, clipboard and settings stay on the PC. There is also a Mac app. Terms and privacy are at /terms and /privacy. Support is support@getnotchnook.com. The terms name the operator as lo.cafe Ltda., CNPJ 35.124.367/0001-00, Brazil. They also describe monthly Classic and Pro subscriptions and a 7-day refund for new Stripe purchases, so read them if you are buying the Mac app rather than this Windows lifetime license.",
     "useThisIf": "you want a notch-style pill on Windows that can show music, files and Claude Code or Codex progress, and a $9.90 lifetime license is enough.",
     "alternatives": [
       "claude-code",
@@ -10463,7 +10463,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "Desktop meeting notes that record on your computer, so no bot joins the call, for Mac, Windows, iOS and Android. lansy.ai/pricing returned 404 on 7 Dec 2026. Prices are on lansy.ai/desk. For the UAE region shown on that page they are in dirhams, excluding VAT. Free is AED 0 and includes 2 full meetings, MCP access and 10 AI assistant requests, plus 3 more meetings if you share a report. Pro is AED 59 a month, or AED 39 a month billed annually. Team, from 3 people, is AED 79 per user a month, or AED 59 billed annually. Enterprise is contact-only. The page also lists Singapore, Malaysia, Indonesia, the Philippines and South Africa, but those prices were not in the HTML we received, so they are not quoted here. Coverage percentages on the page are Lansy's own 24 Nov 2026 test of 30 meetings, not an independent audit. Privacy and terms returned HTTPS 200. Contact is sales@lansy.ai. The homepage did not redirect away from lansy.ai. The lansy.ai domain was registered 14 Apr 2026.",
+    "verdict": "Desktop meeting notes that record on your computer, so no bot joins the call, for Mac, Windows, iOS and Android. Prices are on lansy.ai/desk. For the UAE region shown on that page they are in dirhams, excluding VAT. Free is AED 0 and includes 2 full meetings, MCP access and 10 AI assistant requests, plus 3 more meetings if you share a report. Pro is AED 59 a month, or AED 39 a month billed annually. Team, from 3 people, is AED 79 per user a month, or AED 59 billed annually. Enterprise is contact-only. The page also lists Singapore, Malaysia, Indonesia, the Philippines and South Africa, but those prices were not in the HTML we received, so they are not quoted here. Coverage percentages on the page are Lansy's own 24 Nov 2026 test of 30 meetings, not an independent audit. Contact is sales@lansy.ai.",
     "useThisIf": "you want meeting notes on your own Mac or Windows machine, with no bot in the call, and a short free try before an AED subscription.",
     "alternatives": [
       "granola",
@@ -10492,7 +10492,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "Pay-as-you-go web data APIs and AI scrapers, over REST and an MCP server at mcp.scrapewise.ai/mcp. Checked 7 Dec 2026: there is no monthly plan. The pricing page says 200 free requests with no card, plain pages at €0.00015 each (€0.15 per 1,000), browser-rendered pages at €0.75 per 1,000, residential-proxy pages at €1.50 per 1,000, and render plus proxy at €3.75 per 1,000. Top-ups are any amount from €5 to €1,000. The balance does not expire and added money is not refunded. Failed pages are not charged. One FAQ answer on the same pricing page still says a 5-request trial, which does not match the 200-request offer in the price table, so confirm the allowance in the account. Scraped data is kept 90 days. The terms say data collected through the service is owned by Scrapewise.ai, while files you upload yourself stay yours, and governing law is Estonia. Privacy is at /privacy-policy and terms at /terms-of-service. Both returned HTTPS 200. /terms itself 404s. The site lists siim.brazier@scrapewise.ai, and the terms also list support@scrapewise.ai. The homepage did not redirect away from scrapewise.ai. The scrapewise.ai domain was registered 19 May 2025.",
+    "verdict": "Pay-as-you-go web data APIs and AI scrapers, over REST and an MCP server at mcp.scrapewise.ai/mcp. Checked 7 Dec 2026: there is no monthly plan. The pricing page says 200 free requests with no card, plain pages at €0.00015 each (€0.15 per 1,000), browser-rendered pages at €0.75 per 1,000, residential-proxy pages at €1.50 per 1,000, and render plus proxy at €3.75 per 1,000. Top-ups are any amount from €5 to €1,000. The balance does not expire and added money is not refunded. Failed pages are not charged. One FAQ answer on the same pricing page still says a 5-request trial, which does not match the 200-request offer in the price table, so confirm the allowance in the account. Scraped data is kept 90 days. The terms say data collected through the service is owned by Scrapewise.ai, while files you upload yourself stay yours, and governing law is Estonia. Privacy is at /privacy-policy and terms at /terms-of-service. The site lists siim.brazier@scrapewise.ai, and the terms also list support@scrapewise.ai.",
     "useThisIf": "you want prepaid web-data APIs or an MCP scraper, with a small free request allowance, and you have read the terms on who owns scraped data.",
     "alternatives": [
       "n8n",
@@ -10520,7 +10520,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "An email verification API with a hosted MCP server at api.email-validation.org/mcp, plus an EU endpoint, so an agent can check addresses with the same credits as the REST API. Nothing extra to install. Pricing checked 7 Dec 2026: there is no subscription. Sign-up includes up to 500 free credits and no card. Unknown results do not use a credit. Packs run from 10,000 credits for $22 ($2.20 per 1,000) to 50 million credits for $7,499 ($0.15 per 1,000). Credits last 24 months. Prices are in USD, excluding tax. The site says it is maintained by Email Validation LLC. Privacy is at /legal/privacy/ and terms at /legal/terms/. Both returned HTTPS 200 on the same host. Support is support@email-validation.org. The homepage did not redirect away from email-validation.org. The domain was registered 28 Oct 2018.",
+    "verdict": "An email verification API with a hosted MCP server at api.email-validation.org/mcp, plus an EU endpoint, so an agent can check addresses with the same credits as the REST API. Nothing extra to install. Pricing checked 7 Dec 2026: there is no subscription. Sign-up includes up to 500 free credits and no card. Unknown results do not use a credit. Packs run from 10,000 credits for $22 ($2.20 per 1,000) to 50 million credits for $7,499 ($0.15 per 1,000). Credits last 24 months. Prices are in USD, excluding tax. The site says it is maintained by Email Validation LLC. Privacy is at /legal/privacy/ and terms at /legal/terms/. Support is support@email-validation.org.",
     "useThisIf": "you want an email-check API or hosted MCP for an agent workflow, with a few hundred free credits and published pack prices.",
     "alternatives": [
       "n8n",
@@ -10548,7 +10548,7 @@
       "design"
     ],
     "pricing": "freemium",
-    "verdict": "An AI app and website builder in Arabic and English, with right-to-left layouts. Pricing checked 7 Dec 2026 on codeyy.ai/en/pricing. Charges are in USD. SAR and AED figures on the page are labeled approximate. Free is $0 and is pay as you go, with a live preview, one-click web deploy and one concurrent build. Pro is $20 a month with 2,500 credits that reset and do not roll over, team collaboration and 4 concurrent builds. Enterprise is custom. Top-ups are $1 per 100 credits. Hosting a published project costs 30, 60 or 120 credits per 24 hours, depending on the tier. Example build costs on the page are from 27 Sep 2026 and are labeled examples, not fixed prices. Privacy and terms are on the site and both returned HTTPS 200. Support is support@codeyy.ai in Dubai. The homepage did not redirect away from codeyy.ai. The codeyy.ai domain was registered 13 Jun 2026.",
+    "verdict": "An AI app and website builder in Arabic and English, with right-to-left layouts. Pricing checked 7 Dec 2026 on codeyy.ai/en/pricing. Charges are in USD. SAR and AED figures on the page are labeled approximate. Free is $0 and is pay as you go, with a live preview, one-click web deploy and one concurrent build. Pro is $20 a month with 2,500 credits that reset and do not roll over, team collaboration and 4 concurrent builds. Enterprise is custom. Top-ups are $1 per 100 credits. Hosting a published project costs 30, 60 or 120 credits per 24 hours, depending on the tier. Example build costs on the page are from 27 Sep 2026 and are labeled examples, not fixed prices. Support is support@codeyy.ai in Dubai.",
     "useThisIf": "you want to describe an app or site in Arabic or English, including RTL layouts, and start without a subscription.",
     "alternatives": [
       "lovable",
@@ -10663,7 +10663,7 @@
       "video"
     ],
     "pricing": "freemium",
-    "verdict": "Web2Labs Studio finds moments in spoken recordings such as podcasts, talks and vlogs, cuts them into captioned clips sized for Shorts, TikTok, Reels and X, and writes post text, with a transcript editor for trimming and searching. The maker describes it as AI-assisted editing and clipping. Pricing checked 9 Dec 2026 on web2labs.com/pricing, in USD: Free is $0 a month with 60 credits a month (about 1 hour of source footage) and no card; the first successful Free export is watermark-free and later Free exports carry a watermark. Starter is $20 a month (250 credits, about 4 hours) and Creator is $50 a month (600 credits, about 10 hours), both billed monthly. Legend is $800 once for 10,000 credits that never expire (about 167 hours). One credit is one minute of source video. First subscriptions have a 30-day refund. The terms say accounts are 18+ and that accounts and purchases are not offered to users located in the United Kingdom. The impressum names the operator as Web2Labs, owned by Philipp Fanta, a sole proprietorship in Hoyerswerda, Germany. Privacy (/privacy) and terms (/terms-of-service) returned HTTPS 200 and were last updated 5 Dec 2026. Contact is mail@web2labs.com on the contact page. The Studio page returned HTTPS 200 with no redirects. The web2labs.com domain was registered 8 May 2016 (HKT).",
+    "verdict": "Web2Labs Studio finds moments in spoken recordings such as podcasts, talks and vlogs, cuts them into captioned clips sized for Shorts, TikTok, Reels and X, and writes post text, with a transcript editor for trimming and searching. The maker describes it as AI-assisted editing and clipping. Pricing checked 9 Dec 2026 on web2labs.com/pricing, in USD: Free is $0 a month with 60 credits a month (about 1 hour of source footage) and no card; the first successful Free export is watermark-free and later Free exports carry a watermark. Starter is $20 a month (250 credits, about 4 hours) and Creator is $50 a month (600 credits, about 10 hours), both billed monthly. Legend is $800 once for 10,000 credits that never expire (about 167 hours). One credit is one minute of source video. First subscriptions have a 30-day refund. The terms say accounts are 18+ and that accounts and purchases are not offered to users located in the United Kingdom. The impressum names the operator as Web2Labs, owned by Philipp Fanta, a sole proprietorship in Hoyerswerda, Germany. Contact is mail@web2labs.com on the contact page.",
     "useThisIf": "you have long spoken recordings and want captioned short clips picked out for you, with a free hour of footage a month, and you are not in the UK.",
     "alternatives": [
       "opusclip",
@@ -10690,7 +10690,7 @@
       "video"
     ],
     "pricing": "paid",
-    "verdict": "An AI creator workspace built around turning long videos into short captioned clips, with extra tools for AI video, image and voiceover generation, caption and subtitle removal, translation and dubbing, plus a video API and an MCP server for Claude Code and Cursor. Pricing checked 9 Dec 2026 on www.reclip.io/pricing: the FAQ says creating an account is free and that paid plans add processing credits, so this is not a free clipper. Monthly subscriptions are Starter $19 (300 credits a month), Pro $49 (800) and Creator $149 (2,500). On annual billing the monthly equivalents are $15 ($180 a year), $25 ($300 a year) and $75 ($900 a year). One-time credit packs run from 100 credits for $9.90 to 2,000 credits for $199, and purchased credits never expire. Prices exclude tax. The terms say Reclip does not offer refunds. Privacy is at /privacy-policy (last updated 1 Feb 2026) and terms at /terms (last updated 20 Sep 2026); both returned HTTPS 200. Contact is hello@reclip.io on both pages; the terms do not name a company. The homepage returned HTTPS 200 with no redirects. The reclip.io domain was registered 23 Aug 2025.",
+    "verdict": "An AI creator workspace built around turning long videos into short captioned clips, with extra tools for AI video, image and voiceover generation, caption and subtitle removal, translation and dubbing, plus a video API and an MCP server for Claude Code and Cursor. Pricing checked 9 Dec 2026 on www.reclip.io/pricing: the FAQ says creating an account is free and that paid plans add processing credits, so this is not a free clipper. Monthly subscriptions are Starter $19 (300 credits a month), Pro $49 (800) and Creator $149 (2,500). On annual billing the monthly equivalents are $15 ($180 a year), $25 ($300 a year) and $75 ($900 a year). One-time credit packs run from 100 credits for $9.90 to 2,000 credits for $199, and purchased credits never expire. Prices exclude tax. The terms say Reclip does not offer refunds. Privacy is at /privacy-policy (last updated 1 Feb 2026) and terms at /terms (last updated 20 Sep 2026). Contact is hello@reclip.io on both pages; the terms do not name a company.",
     "useThisIf": "you want one workspace for clipping long videos and cleaning up or localizing them, and you are fine paying from $9.90 for credits or $19 a month.",
     "alternatives": [
       "opusclip",
@@ -10718,7 +10718,7 @@
       "design"
     ],
     "pricing": "freemium",
-    "verdict": "A browser AI image upscaler: upload a JPG, PNG or WebP up to 10 MB, sign in, and enlarge it 2× or 4×, with a PNG download and no watermark. The page title says \"Upscale Image to 4K & 16K for Free\", but the pricing page says 16K needs a paid plan, and free use is a one-time 30 credits on sign-up. Pricing checked 9 Dec 2026 on www.imageupscale.com/pricing: Free is $0 with 30 credits once, no card, about 3 upscales up to 24 MP. An upscale up to 24 MP costs 10 credits, and larger results cost more. Monthly plans are Starter $4.90 (200 credits), Pro $9.90 (500) and Premium $18.90 (1,200). On yearly billing they are $3.40 a month ($40.80 a year), $6.90 a month ($82.80 a year) and $13.90 a month ($166.80 a year). Failed jobs are refunded automatically. There is no batch upload or API. Privacy (/privacy-policy) and terms (/terms-conditions) returned HTTPS 200. Contact is support@imageupscale.com on the contact page. The homepage returned HTTPS 200 with no redirects. The imageupscale.com domain was registered 5 Dec 2020 (HKT).",
+    "verdict": "A browser AI image upscaler: upload a JPG, PNG or WebP up to 10 MB, sign in, and enlarge it 2× or 4×, with a PNG download and no watermark. The page title says \"Upscale Image to 4K & 16K for Free\", but the pricing page says 16K needs a paid plan, and free use is a one-time 30 credits on sign-up. Pricing checked 9 Dec 2026 on www.imageupscale.com/pricing: Free is $0 with 30 credits once, no card, about 3 upscales up to 24 MP. An upscale up to 24 MP costs 10 credits, and larger results cost more. Monthly plans are Starter $4.90 (200 credits), Pro $9.90 (500) and Premium $18.90 (1,200). On yearly billing they are $3.40 a month ($40.80 a year), $6.90 a month ($82.80 a year) and $13.90 a month ($166.80 a year). Failed jobs are refunded automatically. There is no batch upload or API. Contact is support@imageupscale.com on the contact page.",
     "useThisIf": "you want to enlarge photos 2× or 4× in the browser, can try it with 30 free credits, and don't mind that 16K output needs a paid plan.",
     "alternatives": [
       "krea",
@@ -10745,7 +10745,7 @@
       "marketing"
     ],
     "pricing": "freemium",
-    "verdict": "A social media workspace for brands, agencies and creators running several accounts: plan and schedule posts across 11 platforms, handle comments and DMs in one inbox, monitor posts and competitors, and use AI to draft captions, images and videos. The about page names the company as SAASBASE PTE. LTD., founded 2025. Pricing checked 9 Dec 2026 on www.socialecho.net/pricing, priced per connected social account: the Free plan is $0 forever for 1 social account, with comments and DMs, AI content, analytics and 300 bonus credits. For 5 social accounts, Basic is shown at $15.00 a month with a struck-through $18.75 and $180.00 per year, and Team at $20.00 a month with a struck-through $25.00 and $240.00 per year; the yearly billing option is labeled 20% off, so the lower figures are the yearly-billing rate. Paid plans have a 7-day free trial with no credit card. Privacy (/privacy/) and terms (/terms/, effective 3 Jan 2026) returned HTTPS 200 and both name SAASBASE PTE. LTD. The site lists support@socialecho.net and marketing@socialecho.net. The homepage returned HTTPS 200 with no redirects. The socialecho.net domain was registered 27 Mar 2025.",
+    "verdict": "A social media workspace for brands, agencies and creators running several accounts: plan and schedule posts across 11 platforms, handle comments and DMs in one inbox, monitor posts and competitors, and use AI to draft captions, images and videos. The about page names the company as SAASBASE PTE. LTD., founded 2025. Pricing checked 9 Dec 2026 on www.socialecho.net/pricing, priced per connected social account: the Free plan is $0 forever for 1 social account, with comments and DMs, AI content, analytics and 300 bonus credits. For 5 social accounts, Basic is shown at $15.00 a month with a struck-through $18.75 and $180.00 per year, and Team at $20.00 a month with a struck-through $25.00 and $240.00 per year; the yearly billing option is labeled 20% off, so the lower figures are the yearly-billing rate. Paid plans have a 7-day free trial with no credit card. LTD. The site lists support@socialecho.net and marketing@socialecho.net.",
     "useThisIf": "you manage several brand or client social accounts and want scheduling, a shared inbox and AI captions in one workspace, starting on a free plan for one account.",
     "alternatives": [
       "posthut",
@@ -10773,7 +10773,7 @@
       "productivity"
     ],
     "pricing": "freemium",
-    "verdict": "A transcript tool for public YouTube, TikTok and Instagram links, with copy and TXT, SRT and VTT downloads. It reads an existing caption track when there is one; for TikTok videos without captions and for Instagram it can run speech recognition on the audio, and it also takes uploaded audio or video files up to 20 minutes. Pricing checked 9 Dec 2026 on watchtotext.com/pricing/: transcripts are free with no sign-up. Optional one-time YouTube credit packs are 100 transcripts for $4.99 and 250 for $9.99; they only apply to YouTube videos that have captions but block the free reader, not to TikTok, Instagram or uploaded files. Credits do not expire, and unused packs can be refunded within 14 days if 5 credits or fewer were used. Limits per network are 3 links a minute, plus 30 minutes of speech recognition a day for TikTok and Instagram. Privacy (/privacy/, last updated 30 Nov 2026) and terms (/terms/, last updated 2 Nov 2026) returned HTTPS 200. Contact is contact@watchtotext.com on the contact page; the about page says the team does not publish personal names. The TikTok page returned HTTPS 200 with no redirects. The watchtotext.com domain was registered 17 Sep 2026.",
+    "verdict": "A transcript tool for public YouTube, TikTok and Instagram links, with copy and TXT, SRT and VTT downloads. It reads an existing caption track when there is one; for TikTok videos without captions and for Instagram it can run speech recognition on the audio, and it also takes uploaded audio or video files up to 20 minutes. Pricing checked 9 Dec 2026 on watchtotext.com/pricing/: transcripts are free with no sign-up. Optional one-time YouTube credit packs are 100 transcripts for $4.99 and 250 for $9.99; they only apply to YouTube videos that have captions but block the free reader, not to TikTok, Instagram or uploaded files. Credits do not expire, and unused packs can be refunded within 14 days if 5 credits or fewer were used. Limits per network are 3 links a minute, plus 30 minutes of speech recognition a day for TikTok and Instagram. Contact is contact@watchtotext.com on the contact page; the about page says the team does not publish personal names.",
     "useThisIf": "you want a quick free transcript of a public TikTok, YouTube or Instagram video as text or an SRT file, without an account.",
     "alternatives": [
       "transcript-dock",
@@ -10857,7 +10857,7 @@
       "agents"
     ],
     "pricing": "open-source",
-    "verdict": "Self-hosted, open-source (Apache 2.0) GitHub orchestration for coding agents from Unchained Development OÜ in Estonia. You label a GitHub issue, ProPR runs Claude Code, Codex, Antigravity CLI, OpenCode, Mistral Vibe or Pi in an isolated container and git worktree on your own Linux Docker host or Fly.io account, and it opens a pull request you review and merge in GitHub; review comments steer follow-up commits. Putting several model labels on one issue opens one PR per model so you can compare them. It also plans large features into issues and posts read-only AI reviews with /review. You bring your own agent subscriptions or API keys; ProPR says it never marks up tokens. It is GitHub-only (no GitLab or Bitbucket). Pricing checked 10 Dec 2026 on propr.dev/pricing: Community self-hosting is $0 forever, with Connect webhook routing for up to 3 developers; Plus is $15 per user per month ($100 per user per year) for more developers and a secure tunnel to your UI; ProPR Hosted, a dedicated instance run by the ProPR team, is €59/month Solo, €149/month Team and €349/month Scale, excluding VAT. The site says 0.9.4 shipped 2 Dec 2026. The GitHub repo integry/propr had 52 stars when checked. The name is easy to confuse with an unrelated prop-trading firm also called Propr. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The propr.dev domain was registered 1 Dec 2025.",
+    "verdict": "Self-hosted, open-source (Apache 2.0) GitHub orchestration for coding agents from Unchained Development OÜ in Estonia. You label a GitHub issue, ProPR runs Claude Code, Codex, Antigravity CLI, OpenCode, Mistral Vibe or Pi in an isolated container and git worktree on your own Linux Docker host or Fly.io account, and it opens a pull request you review and merge in GitHub; review comments steer follow-up commits. Putting several model labels on one issue opens one PR per model so you can compare them. It also plans large features into issues and posts read-only AI reviews with /review. You bring your own agent subscriptions or API keys; ProPR says it never marks up tokens. It is GitHub-only (no GitLab or Bitbucket). Pricing checked 10 Dec 2026 on propr.dev/pricing: Community self-hosting is $0 forever, with Connect webhook routing for up to 3 developers; Plus is $15 per user per month ($100 per user per year) for more developers and a secure tunnel to your UI; ProPR Hosted, a dedicated instance run by the ProPR team, is €59/month Solo, €149/month Team and €349/month Scale, excluding VAT. The site says 0.9.4 shipped 2 Dec 2026. The GitHub repo integry/propr had 52 stars when checked. The name is easy to confuse with an unrelated prop-trading firm also called Propr.",
     "useThisIf": "your team works in GitHub and wants coding agents to pick up labelled issues and return pull requests you review, on your own server.",
     "alternatives": [
       "orca",
@@ -10885,7 +10885,7 @@
       "design"
     ],
     "pricing": "freemium",
-    "verdict": "Browser tool that turns PNG, JPG, WebP or SVG artwork into multi-layer SVG and true-arc R12 DXF cut files for LightBurn, xTool, Glowforge, Cricut and Silhouette. Standard tracing runs locally in your browser with no upload and no account, and its exports are free. Optional AI Clean Up uses Google's Nano Banana 3 image model through WaveSpeed to flatten glare on 3D logos, strip notebook lines and stains from handwritten recipes, or straighten sign photos before tracing; that step uploads the image only when you click it. Pricing checked 10 Dec 2026 on cutready.site/pricing: the local engine is $0 forever. The first Google sign-in includes 1 free AI Clean Up, and one-time packs that never expire are Starter $4.99 for 10 runs, Maker $12.99 for 30 and Shop $27.99 for 70, with a commercial and Etsy shop licence and an automatic credit refund if a run fails. Operated by Vensira Aethelis Inc; privacy policy updated 30 Nov 2026; contact is support@cutready.site. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The cutready.site domain was registered 23 Nov 2026.",
+    "verdict": "Browser tool that turns PNG, JPG, WebP or SVG artwork into multi-layer SVG and true-arc R12 DXF cut files for LightBurn, xTool, Glowforge, Cricut and Silhouette. Standard tracing runs locally in your browser with no upload and no account, and its exports are free. Optional AI Clean Up uses Google's Nano Banana 3 image model through WaveSpeed to flatten glare on 3D logos, strip notebook lines and stains from handwritten recipes, or straighten sign photos before tracing; that step uploads the image only when you click it. Pricing checked 10 Dec 2026 on cutready.site/pricing: the local engine is $0 forever. The first Google sign-in includes 1 free AI Clean Up, and one-time packs that never expire are Starter $4.99 for 10 runs, Maker $12.99 for 30 and Shop $27.99 for 70, with a commercial and Etsy shop licence and an automatic credit refund if a run fails. Operated by Vensira Aethelis Inc; privacy policy updated 30 Nov 2026; contact is support@cutready.site.",
     "useThisIf": "you make laser, vinyl or Cricut cut files and want a free local PNG-to-SVG/DXF trace, with an optional paid AI cleanup for messy photos.",
     "alternatives": [
       "pic2svg",
@@ -10971,7 +10971,7 @@
       "agents"
     ],
     "pricing": "paid (usage-based)",
-    "verdict": "Platform from Lost Labs LLC (doing business as OpenPond AI) for training, benchmarking and serving open-weight models, built around \"Ponder Training\" for continual learning: you set up a base model, adapters, graders and evals once, then retrain on new examples or rewards. Supported workflows include supervised fine-tuning, reinforcement learning with GRPO, and decision models, mostly with LoRA-style adapters. Base models listed on the homepage include Qwen3 0.6B and 8B, Qwen3.5 4B and 9B, Qwen3.8 27B, Nemotron Nano 9B v2 and Nemotron Lightning 3.5 30B A3B. It can import agent traces from Codex, Claude Code, OpenCode, OpenClaw and others, and offers a desktop app, an MCP server and benchmarking on your own datasets. Pricing checked 11 Dec 2026 on openpond.ai/pricing, pay as you go: training compute is $3.99/hour on an NVIDIA A100 80 GB, $6.49/hour on an H100 80 GB and $10.99/hour on a B200 180 GB; hosted Qwen3 8B inference is $6.48/hour. Credits can be added by card or USDC. Aimed at developers and teams, not casual users. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet-connect prompt or impersonation). The openpond.ai domain was registered 16 Dec 2024.",
+    "verdict": "Platform from Lost Labs LLC (doing business as OpenPond AI) for training, benchmarking and serving open-weight models, built around \"Ponder Training\" for continual learning: you set up a base model, adapters, graders and evals once, then retrain on new examples or rewards. Supported workflows include supervised fine-tuning, reinforcement learning with GRPO, and decision models, mostly with LoRA-style adapters. Base models listed on the homepage include Qwen3 0.6B and 8B, Qwen3.5 4B and 9B, Qwen3.8 27B, Nemotron Nano 9B v2 and Nemotron Lightning 3.5 30B A3B. It can import agent traces from Codex, Claude Code, OpenCode, OpenClaw and others, and offers a desktop app, an MCP server and benchmarking on your own datasets. Pricing checked 11 Dec 2026 on openpond.ai/pricing, pay as you go: training compute is $3.99/hour on an NVIDIA A100 80 GB, $6.49/hour on an H100 80 GB and $10.99/hour on a B200 180 GB; hosted Qwen3 8B inference is $6.48/hour. Credits can be added by card or USDC. Aimed at developers and teams, not casual users.",
     "useThisIf": "you are a developer who wants to fine-tune or continually improve open-weight models on your own data and traces, benchmark them, and serve them, paying by the hour.",
     "alternatives": [
       "cloudgpu"
@@ -10997,7 +10997,7 @@
       "audio"
     ],
     "pricing": "freemium",
-    "verdict": "Browser AI stem splitter that separates an MP3, WAV, FLAC or M4A song (up to 50 MB and 10 minutes) into vocals and accompaniment, four stems (vocals, drums, bass, other) or five stems with piano. Results open in a Studio where you can solo or mute parts. It is free to try, but not fully free: you can run one separation per day and listen to the full tracks, and downloading WAV or ZIP stems needs credits. Pricing checked 11 Dec 2026 on tonestave.com/price: one-time credit packs are Starter $9.99 for 1 credit, Project $29.99 for 10 and Bulk $99.99 for 50, with no expiry; monthly subscriptions are Personal $19.99 (10 credits), Creator $39.99 (25), Pro $69.99 (50) and Studio $119.99 (100), with yearly plans at two months off. One credit covers up to 10 minutes of one song. Uploads and separated tracks are stored privately on Cloudflare R2 and processed on Runpod, and Studio files expire 24 hours after the task is created. Payments go through Stripe. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, contact, no wallet or impersonation). The tonestave.com domain was registered 3 Dec 2026, so it is very new.",
+    "verdict": "Browser AI stem splitter that separates an MP3, WAV, FLAC or M4A song (up to 50 MB and 10 minutes) into vocals and accompaniment, four stems (vocals, drums, bass, other) or five stems with piano. Results open in a Studio where you can solo or mute parts. It is free to try, but not fully free: you can run one separation per day and listen to the full tracks, and downloading WAV or ZIP stems needs credits. Pricing checked 11 Dec 2026 on tonestave.com/price: one-time credit packs are Starter $9.99 for 1 credit, Project $29.99 for 10 and Bulk $99.99 for 50, with no expiry; monthly subscriptions are Personal $19.99 (10 credits), Creator $39.99 (25), Pro $69.99 (50) and Studio $119.99 (100), with yearly plans at two months off. One credit covers up to 10 minutes of one song. Uploads and separated tracks are stored privately on Cloudflare R2 and processed on Runpod, and Studio files expire 24 hours after the task is created. Payments go through Stripe.",
     "useThisIf": "you want to pull vocals, drums, bass or an instrumental out of a song for practice, remixing or editing, and you are fine paying credits to download the stems.",
     "alternatives": [
       "vocalremove",
@@ -11025,7 +11025,7 @@
       "marketing"
     ],
     "pricing": "freemium",
-    "verdict": "Suite of specialized AI assistants from PAGEPOP TECHNOLOGY PTE. LTD. in Singapore that turn a plain-language request and your source materials into images, product listing visuals, posters, social posts, slide decks (exportable as PPTX), documents, product videos and short dramas, then let you refine the result in chat. It lists models including GPT Image 2.6, Nano Banana 2.1 and Seedance 2.5 and is available in several languages. Pricing checked 11 Dec 2026 on pagepop.ai/pricing, billed monthly: Free is $0 with 10 sign-up credits, 1K images, watermarked image downloads and 480P videos up to 5 seconds. Entry is $9.9 (marked limited-time), Standard $29 and Pro $79, each with daily and monthly credits, watermark-free downloads and commercial use; annual billing is advertised as 16% off. The \"limited-time\" labels mean paid prices may change. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, about page, contact, no wallet or impersonation). The pagepop.ai domain was registered 20 Mar 2025.",
+    "verdict": "Suite of specialized AI assistants from PAGEPOP TECHNOLOGY PTE. LTD. in Singapore that turn a plain-language request and your source materials into images, product listing visuals, posters, social posts, slide decks (exportable as PPTX), documents, product videos and short dramas, then let you refine the result in chat. It lists models including GPT Image 2.6, Nano Banana 2.1 and Seedance 2.5 and is available in several languages. Pricing checked 11 Dec 2026 on pagepop.ai/pricing, billed monthly: Free is $0 with 10 sign-up credits, 1K images, watermarked image downloads and 480P videos up to 5 seconds. Entry is $9.9 (marked limited-time), Standard $29 and Pro $79, each with daily and monthly credits, watermark-free downloads and commercial use; annual billing is advertised as 16% off. The \"limited-time\" labels mean paid prices may change.",
     "useThisIf": "you run a small shop or marketing team and want one chat-based tool for product images, posters, social content and slide decks, starting on a free plan with watermarked downloads.",
     "alternatives": [
       "canva",
@@ -11054,7 +11054,7 @@
       "agents"
     ],
     "pricing": "freemium",
-    "verdict": "Time tracker for freelancers, teams and companies that also records time spent by AI agents such as Claude Code, Codex and OpenClaw as their own line. The desktop TimeTracker app runs on macOS, Windows and Linux; Android is listed as coming. It counts key presses and clicks but not which keys, stops after 20 minutes idle, and lets the person recorded review screenshots and app details before a client sees them. You can share a report link and build invoices from tracked hours. The dashboard and API are MIT open source on GitHub (work-address), so companies can self-host. Pricing checked 11 Dec 2026 on address.work/en/premium: Free is $0 with every core feature, 14 days of visible history and up to two Contributors; Premium is free until 1 Feb 2027, then $4.99 per Contributor per month, with unlimited history and Contributors. The privacy policy mentions optional blockchain top-ups of account balance; we saw no wallet-connect prompt. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, terms, about, contact, no impersonation). The address.work domain was registered 14 Apr 2026.",
+    "verdict": "Time tracker for freelancers, teams and companies that also records time spent by AI agents such as Claude Code, Codex and OpenClaw as their own line. The desktop TimeTracker app runs on macOS, Windows and Linux; Android is listed as coming. It counts key presses and clicks but not which keys, stops after 20 minutes idle, and lets the person recorded review screenshots and app details before a client sees them. You can share a report link and build invoices from tracked hours. The dashboard and API are MIT open source on GitHub (work-address), so companies can self-host. Pricing checked 11 Dec 2026 on address.work/en/premium: Free is $0 with every core feature, 14 days of visible history and up to two Contributors; Premium is free until 1 Feb 2027, then $4.99 per Contributor per month, with unlimited history and Contributors. The privacy policy mentions optional blockchain top-ups of account balance; we saw no wallet-connect prompt.",
     "useThisIf": "you bill clients by the hour, including work done by coding agents, and want a transparent tracker with invoices and an open-source, self-hostable dashboard.",
     "alternatives": [
       "notion",
@@ -11082,7 +11082,7 @@
       "coding"
     ],
     "pricing": "free",
-    "verdict": "Free website checker from MIK Group GmbH, an SEO agency in Zurich, that tests whether a site is ready for AI agents and AI search. It checks robots.txt, sitemap and HTTP Link headers; llms.txt, llms-full.txt and Markdown via content negotiation; AI-bot rules and Content-Signal directives in robots.txt; discovery endpoints such as the MCP Server Card, Agent Skills and API catalog; and JSON-LD and Open Graph tags on the homepage. The interface is in German, and the page doubles as a pitch for the agency's paid GEO consulting. It is a simple one-page audit, not a monitoring product. Submitted by the maker; passed our read-only safety check (HTTPS, privacy, impressum, contact, no wallet or impersonation). The mikgroup.ch domain was registered 22 Feb 2016.",
+    "verdict": "Free website checker from MIK Group GmbH, an SEO agency in Zurich, that tests whether a site is ready for AI agents and AI search. It checks robots.txt, sitemap and HTTP Link headers; llms.txt, llms-full.txt and Markdown via content negotiation; AI-bot rules and Content-Signal directives in robots.txt; discovery endpoints such as the MCP Server Card, Agent Skills and API catalog; and JSON-LD and Open Graph tags on the homepage. The interface is in German, and the page doubles as a pitch for the agency's paid GEO consulting. It is a simple one-page audit, not a monitoring product.",
     "useThisIf": "you can read German and want a quick free check of whether your site exposes robots.txt, sitemap, llms.txt, agent discovery files and structured data for AI crawlers.",
     "alternatives": [
       "ai-text-watermark-checker"

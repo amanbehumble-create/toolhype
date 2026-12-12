@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro'; import Shell from '../components/Shell.astro';
+import { crumbsLd } from '../lib/ld';
+const desc = 'What toolhype stores when you submit a tool, subscribe to Prompt Drop, or follow a listing link.';
+---
+<Base title="Privacy" description={desc} jsonld={[crumbsLd([['Home', '/'], ['Privacy', '/privacy']])]}>
+<Shell><article class="card prose">
+  <h1>Privacy</h1>
+  <p>toolhype is a public directory. This page describes what the site itself handles. It is not a legal compliance statement.</p>
+  <h2>Tool submissions</h2>
+  <p>The <a href="/submit">submit form</a> sends the tool name, URL, optional pitch, and an email or X handle so the listing can be reviewed. The request also records a country, when the network provides one, and a hash that changes each day, used only to limit repeat submissions. The raw IP address is not stored.</p>
+  <h2>Prompt Drop</h2>
+  <p>Newsletter signup opens <a href="https://substack.com/@amanbehumble">Substack</a>. The address is entered on Substack's page, not stored by toolhype. What Substack does with it is covered by Substack.</p>
+  <h2>Listing links</h2>
+  <p>A visit button goes to <code>/go/&lt;tool&gt;</code> and then redirects to that tool's site, with <code>ref=toolhype.dev</code> on the link. The redirect can log the tool, the destination, the toolhype page you clicked from, the referring host, a country, and a hash that changes each day. The raw IP address is not stored. Unknown <code>/go/</code> paths are not redirected.</p>
+  <h2>Page activity</h2>
+  <p>Pages send a small first-party note of views, clicks, searches and form submits: the path, a short label for what was clicked, a country, whether the browser looks like a phone or a desktop, and a hash that changes each day. The raw IP address is not stored. These notes are not tied together across days.</p>
+  <p>Pages also load Cloudflare Web Analytics. toolhype's own scripts do not set cookies.</p>
+  <h2>What stays in the browser</h2>
+  <p>The site keeps a few preferences on your device: the light or dark theme, an upvote, whether you dismissed the Prompt Drop bar, and a short referral code for the visit. Those stay in the browser.</p>
+  <p>Questions: <a href="https://x.com/amanbehumble">@amanbehumble</a>. See also <a href="/about">About</a> and <a href="/terms">Terms</a>.</p>
+</article></Shell></Base>

@@ -1,6 +1,6 @@
 # toolhype
 
-AI tools + software, ranked by builders and buzz on X. A Reddit-style directory with upvotes, use-case communities (`c/agents`, `c/coding`…), a "new this week" feed and newsletter.
+AI tools + software, ranked by live buzz on X. A Reddit-style directory with upvotes, use-case communities (`c/agents`, `c/coding`…), a "new this week" feed and newsletter.
 
 Stack: **Astro 5 + TypeScript**, fully static. It deploys to Cloudflare Pages on the free plan.
 

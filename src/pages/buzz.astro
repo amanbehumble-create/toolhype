@@ -15,7 +15,7 @@ const faq = faqLd([
   ['What do Hype, Rising, Steady and Quiet mean?', 'Hype: velocity ≥ 2× with 20+ posts in 24h, or a sampled post with 5,000+ likes this week. Rising: velocity ≥ 1.3×. Steady: 50+ posts a week. Quiet: everything else.'],
 ]);
 ---
-<Base title="Live X Buzz Score: how we rank hype on X" description={description} jsonld={[crumbsLd([['Home', '/'], ['Live X Buzz Score', '/buzz']]), listLd('X Buzz Score leaderboard', live), faq, { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Live X Buzz Score', description, url: 'https://toolhype.dev/buzz', dateModified: BUZZ_AT, isPartOf: { '@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev' } }]}>
+<Base title="Live X Buzz Score: how we rank hype on X" description={description} ogImage="/og/buzz.png" jsonld={[crumbsLd([['Home', '/'], ['Live X Buzz Score', '/buzz']]), listLd('X Buzz Score leaderboard', live), faq, { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Live X Buzz Score', description, url: 'https://toolhype.dev/buzz', dateModified: BUZZ_AT, isPartOf: { '@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev' } }]}>
 <Shell><article class="card prose">
 <h1>Live X Buzz Score</h1>
 <p class="muted">Updated {hkt(BUZZ_AT)}. Every number here comes from public X data. Nothing is estimated, and paid placements never change it.</p>
@@ -31,7 +31,7 @@ const faq = faqLd([
 <li><b>Score (0-100)</b> = volume (0-50: log of 7-day posts; 100k+ = 50) + spike (0-25: log₂ of velocity, 4× = 25, damped when fewer than ~100 posts in 24h) + engagement (0-25: log of weighted engagement; 100k = 25).</li>
 <li><b>Labels.</b> 🔥 <b>Hype</b>: velocity ≥ 2× with 20+ posts in 24h, or a sampled post with 5,000+ likes this week. <b>Rising</b>: velocity ≥ 1.3×. <b>Steady</b>: 50+ posts a week. <b>Quiet</b>: everything else.</li>
 </ol>
-<p>Scores refresh with our daily scan. <b>Hot</b> in the feed blends upvotes, the Buzz Score and how new a tool is; <b>Hype on X</b> sorts purely by the score with 🔥 tools first.</p>
+<p>Scores refresh with our daily scan. <b>Hot</b> in the feed sorts by the Buzz Score. <b>Hype on X</b> sorts by the score with 🔥 tools first.</p>
 <h2>Leaderboard</h2>
 <div style="overflow-x:auto"><table class="bz"><thead><tr><th>#</th><th>Tool</th><th>Score</th><th>Label</th><th>24h</th><th>7d</th><th>Velocity</th></tr></thead><tbody>
 {live.map((t, i) => <tr><td class="n">{i + 1}</td><td><a data-track="buzz:row" href={`/tools/${t.slug}#buzz`}>{t.name}</a></td><td class="n">{t.buzz.score}</td><td>{LABEL[t.buzz.label!]}</td><td class="n">{t.buzz.mentions24h}</td><td class="n">{t.buzz.mentions7d}</td><td class="n" title={velText(t.buzz) === 'new' ? 'New this week: under 1 post a day before, so no fair multiplier yet' : undefined}>{velText(t.buzz)}</td></tr>)}

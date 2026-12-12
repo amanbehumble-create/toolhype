@@ -16,7 +16,7 @@ const faq: [string, string][] = [
   ['Are follower counts live?', `No. They are a snapshot from ${pack.asOf}.`],
 ];
 ---
-{p && <Base title={`${ess.length} best ${pack.title.replace(/ creators on X$/i, '').replace(/^./, (m) => m.toLowerCase())} creators on X (Starter Pack #${p.n})`} description={`${ess.length} essential X creators for builders, writers and thinkers: ${top.join(', ')} and more, with one-line summaries, and a new creator unlocked every day until Dec 31.`} jsonld={[creatorsItemListLd(title, ess), faqLd(faq), crumbsLd([['Home', '/'], ['X Creators', '/creators'], [`Starter Pack #${p.n}`, `/creators/${p.slug}`]])]}>
+{p && <Base title={`${ess.length} best ${pack.title.replace(/ creators on X$/i, '').replace(/^./, (m) => m.toLowerCase())} creators on X (Starter Pack #${p.n})`} description={`${ess.length} essential X creators for builders, writers and thinkers: ${top.join(', ')} and more, with one-line summaries, and a new creator unlocked every day until Dec 31.`} ogImage="/og/creators.png" jsonld={[creatorsItemListLd(title, ess), faqLd(faq), crumbsLd([['Home', '/'], ['X Creators', '/creators'], [`Starter Pack #${p.n}`, `/creators/${p.slug}`]])]}>
 <BadgeStyles />
 <Shell active="creators"><article class="card prose cr-page">
   <p class="muted"><a href="/creators">X Creators</a> › Starter Pack #{p.n}</p>
@@ -33,13 +33,16 @@ const faq: [string, string][] = [
   <p class="muted">Follower figures are a {p.asOf} snapshot. Avatars from public X profiles. Summaries are our own one-liners from public bios. Missing someone? <a href="https://x.com/amanbehumble" rel="noopener">Tell us on X</a>.</p>
   <h2>FAQ</h2>{faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
 </article></Shell></Base>}
-{c && <Base title={creatorTitle(c)} description={creatorDesc(c)} ogType="profile" jsonld={[profilePageLd(c), crumbsLd([['Home', '/'], ['X Creators', '/creators'], [`Starter Pack #1`, '/creators/starter-pack-1'], [displayName(c), `/creators/${c.handle}`]])]}>
+{c && <Base title={creatorTitle(c)} description={creatorDesc(c)} ogType="profile" ogImage="/og/creators.png" jsonld={[profilePageLd(c), crumbsLd([['Home', '/'], ['X Creators', '/creators'], [`Starter Pack #1`, '/creators/starter-pack-1'], [displayName(c), `/creators/${c.handle}`]])]}>
 <BadgeStyles />
 <Shell active="creators"><article class="card prose cr-page">
   <p class="muted"><a href="/creators">X Creators</a> › <a href="/creators/starter-pack-1">Starter Pack #1</a> › @{c.handle}</p>
   <Fragment set:html={badgeHtml(c, 'full')} />
+  <h2>Why follow</h2>
   <p class="answer"><b>{displayName(c)}</b> (@{c.handle}) {whyFollow(c).replace(/^Why follow: /, 'is ')}</p>
+  <h2>On X</h2>
   <p><a class="btn primary" href={`https://x.com/${c.handle}`} rel="noopener" target="_blank">Follow @{c.handle} on X ↗</a> <a class="btn" href="/creators">← All X creators</a></p>
+  <h2>About this page</h2>
   <p class="muted">Summary is our own one-liner from their public X bio. Follower count is a dated snapshot. toolhype is not affiliated with this creator.</p>
   <CreatorsCTA source={`creators/${c.handle}`} />
 </article></Shell></Base>}

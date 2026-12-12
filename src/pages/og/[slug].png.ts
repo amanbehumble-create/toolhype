@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro'; import sharp from 'sharp';
-import { getTools, getCommunities, byBuzz, toolsIn, LABEL, SITE, type Tool } from '../../lib/data';
+import { getTools, getCommunities, byBuzz, toolsIn, LABEL, SITE, communityTitle, type Tool } from '../../lib/data';
+import { getPairs } from '../../lib/geo';
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const wrap = (s: string, n: number, max: number) => { const out: string[] = []; let l = ''; for (const w of s.split(/\s+/)) { if ((l + ' ' + w).trim().length > n) { out.push(l); l = w; } else l = (l + ' ' + w).trim(); } if (l) out.push(l); return out.slice(0, max); };
 const compact = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k` : String(n));
@@ -11,8 +12,22 @@ const topLive = () => [...getTools()].filter((t) => t.buzz.score != null).sort(b
 export const getStaticPaths = () => {
   const lead = leadCard(topLive());
   return [
-    { params: { slug: 'default' }, props: { title: 'AI tools ranked by builders and buzz on X', sub: SITE.tagline, card: lead, showName: true } },
+    { params: { slug: 'default' }, props: { title: 'AI tools ranked by live buzz on X', sub: SITE.tagline, card: lead, showName: true } },
     { params: { slug: 'trending' }, props: { title: 'Trending AI tools today', sub: 'Ranked by live X Buzz Score', card: lead, showName: true } },
+    { params: { slug: 'vs' }, props: { title: 'AI tool comparisons', sub: 'Side-by-side pricing, use cases and live X buzz', card: lead, showName: true } },
+    { params: { slug: 'new' }, props: { title: 'New AI tools this week', sub: 'Launches from Product Hunt, GitHub and X', card: lead, showName: true } },
+    { params: { slug: 'submit' }, props: { title: 'Submit a tool', sub: 'List an AI tool on toolhype for free', card: null, showName: false } },
+    { params: { slug: 'buzz' }, props: { title: 'Live X Buzz Score', sub: 'How toolhype ranks what is hyped on X', card: lead, showName: true } },
+    { params: { slug: 'badge' }, props: { title: 'Featured on toolhype', sub: 'A free badge for listed tools', card: null, showName: false } },
+    { params: { slug: 'creators' }, props: { title: 'X creators worth following', sub: 'Starter packs for AI and vibe coding', card: null, showName: false } },
+    ...getCommunities().map((c) => {
+      const top = [...toolsIn(c.slug)].sort(byBuzz)[0];
+      return { params: { slug: `c-${c.slug}` }, props: { title: communityTitle(c), sub: c.description, card: leadCard(top), showName: true } };
+    }),
+    ...getPairs().map((p) => {
+      const top = [p.a, p.b].sort(byBuzz)[0];
+      return { params: { slug: `vs-${p.slug}` }, props: { title: `${p.a.name} vs ${p.b.name}`, sub: 'Pricing, use cases and live X buzz', card: leadCard(top), showName: true } };
+    }),
     ...getCommunities().map((c) => {
       const top = [...toolsIn(c.slug)].sort(byBuzz)[0];
       return { params: { slug: `best-${c.slug}` }, props: { title: `Best AI tools for ${c.name}`, sub: c.description, card: leadCard(top), showName: true } };

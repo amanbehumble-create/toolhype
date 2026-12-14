@@ -11,8 +11,11 @@ const newest = tools.slice(0, 5);
 const names = (l: typeof tools) => l.length > 1 ? `${l.slice(0, -1).map((t) => t.name).join(', ')} and ${l.at(-1)!.name}` : l[0]?.name ?? '';
 const topBuzz = [...tools].filter((t) => t.buzz.status === 'live').sort((a, b) => (b.buzz.score ?? 0) - (a.buzz.score ?? 0))[0];
 const title = tools.length ? `New AI tools this week (${range}): ${tools.length} new launches` : 'New AI tools this week';
+// Keep the meta description within 160 characters so search snippets are not cut off with an ellipsis:
+// name fewer of the newest tools (3, then 2, then 1) until it fits.
+const newDesc = (n: number) => `${tools.length} new AI tools added in the last 7 days, including ${names(newest.slice(0, n))}. From Product Hunt, GitHub and X, each with an honest verdict and X Buzz Score.`;
 const description = tools.length
-  ? `${tools.length} new AI tools added in the last 7 days, including ${names(newest.slice(0, 3))}. Found on Product Hunt, GitHub and X, each with an honest verdict and a live X Buzz Score.`
+  ? ([3, 2, 1].map(newDesc).find((d) => d.length <= 160) ?? `${tools.length} new AI tools added in the last 7 days, from Product Hunt, GitHub and X, each with an honest verdict and a live X Buzz Score.`)
   : 'New AI tools and software launched this week, from Product Hunt, GitHub and X.';
 const answer = tools.length
   ? `toolhype added ${tools.length} new AI tools in the 7 days from ${fmt(from)} to ${fmt(now)} ${now.getFullYear()}. The newest are ${names(newest)}.` + (topBuzz ? ` The most-talked-about newcomer on X is ${topBuzz.name} (X Buzz Score ${topBuzz.buzz.score}/100).` : '')

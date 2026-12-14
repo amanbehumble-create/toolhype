@@ -6,6 +6,8 @@ import { firstSentence, shortVerdict, countLabel } from '../../lib/verdict';
 export const getStaticPaths = () => getTools().map((t) => ({ params: { slug: t.slug }, props: { t } }));
 const { t } = Astro.props as { t: Tool };
 const b = t.buzz;
+// Show when the tool was added; tools from the last 7 days also link to the "new this week" feed.
+const isNewTool = Date.now() - new Date(t.addedAt).getTime() <= 7 * 864e5;
 const d = b.daily ?? []; const mx = Math.max(1, ...d);
 const pts = d.map((v, i) => [(i / Math.max(1, d.length - 1)) * 300, 76 - (v / mx) * 70]);
 const line = pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');
@@ -45,7 +47,7 @@ const kind = /^(free|freemium|paid|open-source|open-weight)$/.test(t.pricing) ? 
 const lead = shortVerdict(t.verdict);
 // Meta description: end on a sentence (or a semicolon/dash clause, or failing that a comma, outside parentheses) instead of cutting mid-thought
 // with an ellipsis. Falls back to the old word-boundary cut with "…" only when no clean boundary fits in 160 chars.
-const META_ABBR = /\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S|No)\.$/;
+const META_ABBR = /\b(e\.g|i\.e|vs|Inc|Ltd|Pte|PTE|LLC|Co|Mr|Ms|Dr|St|approx|U\.S|No)\.$/;
 const sentenceEnds = (v: string): number[] => { const out: number[] = [];
   for (const m of v.matchAll(/[.!?]["')]?(?=\s|$)/g)) if (!META_ABBR.test(v.slice(0, (m.index ?? 0) + 1))) out.push((m.index ?? 0) + m[0].length);
   return out; };
@@ -109,6 +111,7 @@ const faq: [string, string][] = [
   <p class="answer"><b>In short:</b> {t.name} is {kind}. {lead}{t.buzz.status === 'live' ? ` X Buzz Score: ${t.buzz.score}/100 (${countLabel(t.buzz.mentions7d, 'post', 'posts')} in 7 days).` : ''}</p>
   <p><b>Verdict:</b> {t.verdict}</p>{t.riskNote && <p class="muted"><b>Note:</b> {t.riskNote}</p>}<p><b>Use this if</b> {t.useThisIf}</p>
   <div class="meta">{t.useCases.filter((c) => getCommunity(c)).map((c) => <a class="chip c" href={`/c/${c}`}>c/{c}</a>)}<span class="chip">{t.pricing}</span></div>
+  <p class="muted" style="font-size:.8rem;margin:.4rem 0 0">Added to toolhype on <time datetime={t.addedAt}>{new Date(t.addedAt + 'T00:00:00Z').toLocaleDateString('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' })}</time>{isNewTool && <> · <a href="/new">See all new tools this week</a></>}</p>
   <p><a class="btn primary" data-track="visit:tool-page" href={goUrl(t, '/tools/' + t.slug)} rel={t.affiliateUrl ? 'sponsored nofollow noopener' : 'nofollow noopener'} target="_blank">Visit {t.name} →</a></p>
   <h2 id="buzz">Live X Buzz Score</h2>
   {b.status === 'live' ? <>

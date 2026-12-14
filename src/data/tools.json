@@ -11097,5 +11097,268 @@
       "updatedAt": null
     },
     "logo": "/logos/ai-agent-check.png"
+  },
+  {
+    "slug": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (in ChatGPT plans)",
+    "verdict": "OpenAI's new flagship model, released 11 Dec 2026 in ChatGPT, Codex and the API as gpt-6.3-astra, about three weeks after GPT-6.2 Astra. For the first time in the Astra line it understands audio and video directly, so it can pick up tone, background sounds and small movements that transcripts or still frames miss; in the Responses API a video_read tool lets it revisit parts of a recording. A new persistent mode in Codex and, in beta, the Responses API lets it work on one request for hours, up to 24 hours per turn in the API. OpenAI reports 67.3% on Terminal-Bench 4.1 and says Plus, Pro and Business users get 3x the GPT-6.3 Astra usage they had on 6.2. It is rolling out to Plus, Pro, Business, Edu and Enterprise users, not the free plan. API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 cached input and $40 per million output tokens. Benchmark figures are OpenAI's own.",
+    "useThisIf": "you pay for ChatGPT, Codex or the OpenAI API and want OpenAI's strongest model for coding, design and long-running tasks, or need a model that can watch and listen to audio and video directly.",
+    "alternatives": [
+      "gpt-6-2-astra",
+      "claude-fable-5-2",
+      "gemini-4-neon"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gpt-6-3-astra.png"
+  },
+  {
+    "slug": "weaver",
+    "name": "Weaver",
+    "url": "https://weaver.app/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "free",
+    "verdict": "AI assistant for email and calendar from Learning Machine, Inc., launched on Product Hunt on 12 Dec 2026, where it was the day's #1 product. It reads new mail as it arrives, groups related emails and events into ongoing matters such as a move, a job offer or a contract, shows what needs your attention first, and turns requests into to-dos with due dates that it checks off when your email shows they are done. It answers questions across every connected account and drafts replies from the thread's history. It works with Gmail, Google Workspace, Outlook.com and Microsoft 365 plus Google and Outlook calendars, and says it never sends an email or changes a calendar event until you approve it. An iPhone app is listed as coming soon. The makers said on launch day that Weaver is free during beta with every feature unlocked and no credit card needed; no post-beta price has been published. It is early, and it needs access to your inbox to work.",
+    "useThisIf": "your inbox is full of long threads and you want an assistant that tracks each ongoing matter, pulls out to-dos and drafts replies for you to approve, and you are comfortable connecting Gmail or Outlook during a free beta.",
+    "alternatives": [
+      "gemini-minis",
+      "notion",
+      "claude"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/weaver.png"
+  },
+  {
+    "slug": "nico",
+    "name": "Nico",
+    "url": "https://nico.app/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI desktop buddy for Mac, launched on Product Hunt on 11 Dec 2026 (#3 that day). An on-screen character sits in the corner of your screen: hold the right Command key and ask about what you are working on, circle something on screen to ask about it, or drop a file on her and say what you need, such as turning a PDF into a spreadsheet. She can point back with boxes and arrows, remembers people and plans you mention (memories are files on your Mac you can edit), and can work with files, documents and your browser in the background. Nico's own guide notes that before sending, submitting or deleting she checks the step against what you asked but does not ask you first, so review important actions. Free to download with 7 days of Plus; after that Plus is $25 a month or $240 a year with the AI and voice replies included, or you can use your own AI subscription or API key (BYOK) with text replies. Requires an Apple silicon Mac with macOS 15.4 or later.",
+    "useThisIf": "you work on an Apple silicon Mac and want a voice-first assistant that sees your screen and can handle small file and document tasks without copy-pasting into a chat.",
+    "alternatives": [
+      "claude",
+      "chatgpt",
+      "gemini"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/nico.png"
+  },
+  {
+    "slug": "softsync",
+    "name": "SoftSync",
+    "url": "https://softsync.ai/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "productivity"
+    ],
+    "pricing": "paid",
+    "verdict": "All-in-one AI CRM for founders and small teams, launched on Product Hunt on 13 Dec 2026, where it was the day's #1 product. It combines a lead database and Chrome extension, website forms, email campaigns with automatic follow-ups, SMS, meeting booking, a meeting note taker that works without a bot joining the call, quotes and e-signature, and a help desk with team inbox, tickets, website chat and customer portal, plus an AI assistant and Autopilot workflows. Pricing checked 14 Dec 2026 on softsync.ai/pricing: Pro is $29 per seat per month billed yearly ($39 monthly) for up to 5 team members, Business is $59 per seat per month billed yearly ($79 monthly) for up to 25, and Enterprise is custom. No free plan is listed; demos are booked with the team. Best judged by whether one suite can replace the separate tools you pay for today.",
+    "useThisIf": "you are a founder or small sales team juggling separate tools for leads, outreach, booking, notes, contracts and support and want them in one CRM, and you are ready to pay per seat.",
+    "alternatives": [
+      "socialecho",
+      "notion",
+      "zapier"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/softsync.png"
+  },
+  {
+    "slug": "relayme",
+    "name": "RelayMe",
+    "url": "https://www.relayme.ai/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "video",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "Visual workflow canvas for AI image and short-video production from Quguo Limited in Hong Kong. You connect reference assets, generation, editing, upscaling and outpainting steps as nodes, compare several candidates, approve one and reuse the saved workflow for the next product photo or campaign. It chains third-party models such as Nano Banana 3, GPT Image, Veo 3.1, Seedance 2.5, Vidu, Grok Imagine and MiniMax; Sora and Kling are not offered. Workflows can also be run from Claude, ChatGPT, Cursor or other MCP clients, or through a REST API. Pricing checked 14 Dec 2026 on relayme.ai/pricing: free to sign up with no card, optional monthly plans Starter US$19, Basic US$32 and Pro US$90, and pay-as-you-go top-ups (about 1,000 credits per US$1) that never expire. The interface is available in English, Traditional Chinese, Simplified Chinese and Japanese.",
+    "useThisIf": "you make product images, ad variations or short videos for many SKUs or campaigns and want to build the steps once on a canvas, then swap inputs instead of re-prompting in separate tools.",
+    "alternatives": [
+      "pagepop",
+      "nano-banana-3",
+      "canva"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/relayme.png"
+  },
+  {
+    "slug": "cadenzova",
+    "name": "Cadenzova",
+    "url": "https://cadenzova.com/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Social media scheduling and content platform founded by Glenn Thomas, for online stores, creators and agencies. You can use it as a plain scheduler, turn on autopilot so it plans a week of posts from your website or product catalog, writes captions and makes images and reels in your voice, or connect your own AI agent (ChatGPT, Claude, Grok, Cursor or another MCP client) to plan, write and schedule posts. Nothing publishes without your approval unless you choose autopilot access. It publishes to Instagram, TikTok, Pinterest, YouTube Shorts, X, Bluesky and LinkedIn personal profiles; Facebook Pages, LinkedIn Company Pages and Threads are prepared as ready-to-post kits. Pricing checked 14 Dec 2026 on cadenzova.com: Free covers 30 posts a month on 3 channels, Starter $9.99/month, Autopilot $29.99/month and Agency $79/month. The site says it is a young product, with 12 brands publishing as of 25 Nov 2026.",
+    "useThisIf": "you run social accounts for a shop, brand or clients and want a scheduler that can also draft a week of posts from your products, or let your own AI agent manage the calendar with approvals.",
+    "alternatives": [
+      "socialecho",
+      "posthut",
+      "canva"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/cadenzova.png"
+  },
+  {
+    "slug": "trueip",
+    "name": "TrueIP",
+    "url": "https://gotrueip.com/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Patent and trademark research service from Profound Perception LLC that plugs US patent data into AI assistants such as Claude, ChatGPT, Perplexity, Copilot, Harvey and Legora through connectors, or into your own tools through a REST API. For prior-art search you paste a claim or invention disclosure and get earlier US patents and published applications ranked by meaning, each quoting the matching passage with a pinpoint citation. It also offers trademark, office action and examiner lookups and free statistics pages on law firms and art units. TrueIP says searches are never stored and never used to train AI. Pricing checked 14 Dec 2026 on gotrueip.com/pricing: pay as you go, with $25 of free credit to start and no card; a Prior Art Search call is $5.00 and free if it finds nothing, and individual lookups such as search_patents are $0.10. It is a research aid for patent professionals, not legal advice.",
+    "useThisIf": "you research patents or trademarks and want prior-art and office-action search inside Claude or ChatGPT, with cited passages, paying per search.",
+    "alternatives": [
+      "perplexity",
+      "claude",
+      "chatgpt"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/trueip.png"
+  },
+  {
+    "slug": "odexy",
+    "name": "Odexy",
+    "url": "https://odexy.app/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "All-in-one business workspace from Saivra Technologies LLC for small businesses and agencies, combining CRM, projects, team chat, HR and payroll, documents, calendar, forms and invoicing. Its AI assistant finds information and prepares work within each user's permissions, for example carrying a client from lead and proposal to project delivery and billing. Pricing checked 14 Dec 2026 on odexy.app/pricing: Free is $0 for up to 5 people with 500 AI credits a month, 1 GB storage and 90 days of history; Starter is $39 per workspace per month for up to 15 people, Team $89 for up to 40 and Business $179 for up to 100, with yearly billing cheaper and a 30-day money-back guarantee on paid plans. It is a broad suite, so expect setup work to move your existing records in.",
+    "useThisIf": "you run a small business or agency and want CRM, projects, chat, HR and invoicing in one workspace with an AI assistant that respects user permissions, starting on a free plan for up to 5 people.",
+    "alternatives": [
+      "notion",
+      "chat-with-work",
+      "zapier"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/odexy.png"
+  },
+  {
+    "slug": "lockie",
+    "name": "Lockie",
+    "url": "https://lockieapp.com/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "coding"
+    ],
+    "pricing": "paid",
+    "verdict": "Pack of 14 Agent Skills for SEO and GEO (getting cited by AI assistants), made by @Kjuu_u and published by PENRA, a French sole trader. The skills cover site and indexing audits, keyword odds and content gaps, internal linking, click-through, structured data, multilingual pages, and checks on whether AI assistants mention your brand. They use the open Agent Skills format and work in Claude (Code, Claude.ai, Desktop, Cowork), ChatGPT Business, Enterprise and Edu, Codex and Gemini CLI. Pricing checked 14 Dec 2026 on lockieapp.com: a one-time €25 Christmas offer until 25 Dec 2026, then €99, with no subscription; the pack is delivered by email. The page shows Search Console results from the maker's own sites and says they are not a forecast. Lockie is independent and not affiliated with Anthropic, OpenAI or Google.",
+    "useThisIf": "you run SEO for your own site or clients and want ready-made SEO and AI-visibility skills for Claude, ChatGPT or Codex instead of building your own prompts, and a one-time purchase suits you.",
+    "alternatives": [
+      "openseo",
+      "akii-seo-optimizer",
+      "agentseo"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-14",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/lockie.png"
   }
 ]

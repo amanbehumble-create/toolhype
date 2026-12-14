@@ -393,5 +393,14 @@
   "tonestave": "(ToneStave OR url:tonestave.com OR \"tonestave.com\") -is:retweet",
   "pagepop": "(PagePop OR url:pagepop.ai OR \"pagepop.ai\") -is:retweet",
   "work-address": "(\"Work Address\" (timetracker OR \"time tracking\" OR agents OR \"address.work\") OR url:address.work OR \"address.work\") -is:retweet",
-  "ai-agent-check": "(url:mikgroup.ch OR \"mikgroup.ch\" OR @mikgroup1 OR \"MIK Group\" \"Agent Check\") -is:retweet"
+  "ai-agent-check": "(url:mikgroup.ch OR \"mikgroup.ch\" OR @mikgroup1 OR \"MIK Group\" \"Agent Check\") -is:retweet",
+  "gpt-6-3-astra": "(\"gpt-6.3 astra\" OR \"gpt-6.3-astra\" OR \"gpt 6.3 astra\" OR \"6.3 astra\") -is:retweet",
+  "weaver": "(url:weaver.app OR \"weaver.app\" OR @weaver_app_X OR (Weaver (inbox OR email OR emails OR \"Learning Machine\"))) -is:retweet",
+  "nico": "((Nico (\"desktop buddy\" OR nico.app OR Mac OR \"AI buddy\")) OR url:nico.app OR \"nico.app\") -is:retweet",
+  "softsync": "(SoftSync OR url:softsync.ai OR \"softsync.ai\") -is:retweet",
+  "relayme": "(RelayMe OR \"relayme.ai\" OR url:relayme.ai) -is:retweet",
+  "cadenzova": "(Cadenzova OR url:cadenzova.com OR \"cadenzova.com\") -is:retweet",
+  "trueip": "((TrueIP (patent OR patents OR trademark OR \"prior art\" OR MCP OR Claude)) OR url:gotrueip.com OR \"gotrueip.com\") -is:retweet",
+  "odexy": "(Odexy OR url:odexy.app OR \"odexy.app\") -is:retweet",
+  "lockie": "((Lockie (Claude OR SEO OR skills OR PENRA OR GEO)) OR url:lockieapp.com OR \"lockieapp.com\") -is:retweet"
 }

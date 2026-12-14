@@ -1,7 +1,7 @@
 // Public verdict text. Research logs (HTTP checks, redirects, domain age, catalog notes,
 // "submitted by" / safety-check asides) stay out of what visitors read.
 
-const ABBR = /\b(e\.g|i\.e|vs|Inc|Ltd|Co|Mr|Ms|Dr|St|approx|U\.S|No|etc|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.$/;
+const ABBR = /\b(e\.g|i\.e|vs|Inc|Ltd|Pte|PTE|LLC|Co|Mr|Ms|Dr|St|approx|U\.S|No|etc|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.$/;
 
 /** First sentence, without splitting on "Inc." and similar abbreviations. */
 export function firstSentence(v: string): string {

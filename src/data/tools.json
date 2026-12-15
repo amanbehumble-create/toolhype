@@ -11360,5 +11360,237 @@
       "updatedAt": null
     },
     "logo": "/logos/lockie.png"
+  },
+  {
+    "slug": "skydive",
+    "name": "Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "paid (in ChatGPT Pro / Business Premium)",
+    "verdict": "OpenAI's new computer-use interface, announced 14 Dec 2026, that turns spoken or typed requests into actions on your Mac. It lives in the ChatGPT desktop app for macOS: tell it what you want, and it sees your screen and clicks, types and moves through your apps in real time, while you watch, correct it or take over by moving the mouse. OpenAI says it is over 10x faster than ChatGPT's existing computer use and finished OSWorld 2.1 tasks in about 2 minutes each versus 11 minutes before, at similar accuracy; those figures are OpenAI's own. It can draw on-screen annotations, for example circling where to click while teaching you a tool, and pauses briefly before actions like sending a message or permanently deleting files. At launch it is rolling out to ChatGPT Pro users outside the EEA, UK and Switzerland, and to Business Premium users globally; Windows is promised later. It draws on your existing ChatGPT and Codex limits: OpenAI estimates about 5 hours a week on Pro if you spent the whole allowance on Skydive. OpenAI says it does not save screen images, video or microphone audio, but may keep a transcript and action record when safety checks flag a concern. It is new and limited to a few plans.",
+    "useThisIf": "you pay for ChatGPT Pro or Business Premium on a Mac and want to hand off multi-step tasks across desktop apps by voice or text, while watching and steering what it does.",
+    "alternatives": [
+      "chatgpt",
+      "claude-duet",
+      "gemini-agent"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/skydive.png"
+  },
+  {
+    "slug": "deepseek-v4-1-flash-1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "url": "https://api-docs.deepseek.com/updates/",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "DeepSeek's updated V4.1 Flash model, released 14 Dec 2026 on the DeepSeek web app, mobile app and API, with open weights on Hugging Face under the MIT license (about 763B parameters, image-text input). DeepSeek says it focused on long-horizon agent work: it reports Terminal-Bench 4.1 rising to 61.1 from the October V4.1-Flash-1017 version, stronger computer use in the background through harnesses such as Codex, Claude Code and OpenCode, and more parallel tool calls to cut end-to-end task time. It has a 1M-token context. The API name stays deepseek-flash and DeepSeek says pricing is unchanged: at off-peak rates $0.15 per million input tokens and $0.60 per million output tokens, with peak rates double (peak hours are 01:00-04:00 and 06:00-10:00 UTC on weekdays). The web and app chats are free to use. Benchmark scores are DeepSeek's own. Running the full weights yourself needs serious hardware.",
+    "useThisIf": "you want a low-cost, MIT-licensed open-weight model for coding agents, terminal tasks or computer use, through DeepSeek's app or API, or you plan to host it yourself.",
+    "alternatives": [
+      "gpt-6-3-astra",
+      "claude",
+      "gemini"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/deepseek-v4-1-flash-1214.png"
+  },
+  {
+    "slug": "gemini-agent",
+    "name": "Gemini agent",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "free",
+    "verdict": "Google's new proactive personal agent inside the Gemini app, announced 14 Dec 2026. It keeps one continuous conversation in a new Agent tab for quick questions, ongoing plans and background errands, sends a morning rundown of priorities, schedule clashes and inbox updates, and nudges you about things like an unpaid invoice or a double booking. It connects to Gmail, Google Calendar and Drive, and Google says it asks for confirmation before sending messages, editing your calendar, booking or paying. The same announcement brought new agentic features to Gemini Live on mobile. It is free and rolling out first to people 18+ with personal Google accounts in the US, Canada, Australia and South Korea, on Android, iOS, web, macOS and Windows, with more countries promised early next year; it is not available in the UK or EEA for now. Calling businesses is limited to the US, Canada and Australia, and Google Pay checkout to the US. It shares Gemini's usage limits, so free accounts can hit daily or weekly caps on complex requests.",
+    "useThisIf": "you are in one of the launch countries, use Gmail and Google Calendar, and want a free assistant that keeps one running thread, briefs you each morning and handles errands after you confirm.",
+    "alternatives": [
+      "gemini",
+      "claude-duet",
+      "chatgpt"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gemini-agent.png"
+  },
+  {
+    "slug": "kling-4-5-preview",
+    "name": "Kling 4.5 Preview",
+    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "marketing"
+    ],
+    "pricing": "paid",
+    "verdict": "Kling AI's preview of its next video model, released 14 Dec 2026 to subscribers on the Kling website and through MCP, with API access for select enterprise customers and developers. It generates up to 45 seconds of video in a single pass from text or an image, with lengths from 3 to 45 seconds and aspect ratios from 21:9 to 9:16. Kling highlights better motion and camera control, more nuanced character performances, and upgraded dialogue, music and sound effects in more than 18 languages. A new Draft Mode makes a lower-cost 480p draft so you can test an idea before rendering the final 1080p video. It is a preview ahead of the full Kling 4.5 release, and it is not in the mobile app yet. Access needs a paid Kling subscription; Kling has not published separate credit pricing for the preview. Through fal, 1080p is listed at $0.197 per second and 480p drafts at $0.049 per second.",
+    "useThisIf": "you already pay for Kling and want longer single-shot videos with dialogue and music, and you are fine testing ideas cheaply in 480p drafts before rendering in 1080p.",
+    "alternatives": [
+      "kling-ai",
+      "happywan",
+      "runway"
+    ],
+    "source": "x",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/kling-4-5-preview.png"
+  },
+  {
+    "slug": "seed3d-3",
+    "name": "Seed3D 3.0",
+    "url": "https://seed.bytedance.com/en/seed3d_3_0",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "ByteDance Seed's 3D generation model, released 14 Dec 2026 and live in Jimeng (ByteDance's creative platform), with a Volcengine API promised later. It turns one to six reference images into a 3D model, with up to 4K-level geometry and 4K or 8K textures, and outputs PBR materials with base color, metalness and roughness maps. It offers five geometry detail levels, from quick low-detail previews to an Ultra level aimed at 3D printing, and can split objects into separate parts and refine selected parts, which ByteDance shows being used to build simulation-ready objects for robot training. ByteDance says 120 reviewers with 3D modelling experience preferred it to five rival models, but it did not publish the win rates. ByteDance lists limits: faces, fingers, thin structures and very small text are still weak, and it is less good at low-polygon models. No Seed3D 3.0 pricing was published with the release.",
+    "useThisIf": "you make 3D assets for games, product views, simulation or 3D printing and want detailed models from a few reference photos, with parts split out for editing.",
+    "alternatives": [
+      "hydrilla",
+      "world-labs-atlas",
+      "nano-banana-3"
+    ],
+    "source": "x",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/seed3d-3.png"
+  },
+  {
+    "slug": "ai-bridge",
+    "name": "AI Bridge",
+    "url": "https://aibridge.sh/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid",
+    "verdict": "Mac app from CyberNucleus Pty Ltd that organises the AI coding agents you already use, such as Claude Code, Codex, Grok and OpenCode, like a team. Projects hold workspaces, and each workspace keeps its own instructions, context files, repos and automations, so every agent started there knows its job. An inbox collects anything that needs you, like an agent's question or a Slack job, and agents can be bound to Slack channels, with each reply waiting for your approval before it posts under your name. It also shows your Kubernetes clusters, Postgres and MongoDB databases (queries that change data ask first), and cloud accounts, and a free browser extension lets agents work in browser windows you share. AI Bridge says your code and conversations stay on your Mac. Pricing checked 15 Dec 2026 on aibridge.sh: 31 days free with no card, then 14 more days before it turns read-only; Pro is $9.99 a month or $99.99 a year, and Team is $14.99 per seat a month or $149.99 per seat a year. You still need your own subscription for the agent CLIs. Mac only.",
+    "useThisIf": "you run several Claude Code, Codex or similar agent sessions on a Mac and want them grouped by project, with one inbox for approvals, plus Kubernetes and database views beside them.",
+    "alternatives": [
+      "manyagents",
+      "claude-code",
+      "codex"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/ai-bridge.png"
+  },
+  {
+    "slug": "notfair",
+    "name": "NotFair",
+    "url": "https://notfair.co/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Connector that lets AI assistants such as Claude, ChatGPT, Codex and Cursor manage ads and marketing data. It links Google, Meta, X, LinkedIn, Reddit and TikTok ads, plus Search Console, Google Analytics, GoHighLevel and WordPress, so you can ask why leads got more expensive, review suggested fixes and approve edits such as negative keywords, bids and budgets in one conversation. NotFair says edits are previewed before approval and that supported Google Ads changes have a change history with undo. Its connector is listed in Claude's connector directory, and its agent skills are open source under MIT. Pricing checked 15 Dec 2026 on notfair.co/pricing: the Free plan gives 7 days of unlimited access with no card, then 300 operations a month with 2 shared ad-account spots; Growth is $99 a month or $950 a year, with unlimited operations and 5 ad-account spots, and extra spots cost $10 a month each. You still pay the ad platforms for the ads themselves.",
+    "useThisIf": "you run ads on Google, Meta or other platforms and want to review performance and approve campaign edits from Claude, ChatGPT or another AI assistant instead of clicking through each ads dashboard.",
+    "alternatives": [
+      "overads",
+      "claude",
+      "chatgpt"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/notfair.png"
+  },
+  {
+    "slug": "tabi",
+    "name": "Tabi",
+    "url": "https://tabi.chat/en",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "No-code chatbot builder for Telegram, VK and website chat widgets, operated by Kristina Kornienko, an individual entrepreneur in Georgia. You describe what the bot should do in plain words, and Tabi, the built-in AI assistant, builds the scenario as a visual schema of messages, buttons, conditions and AI blocks, which you can then edit yourself or change by asking in words. Bots can answer from uploaded PDF or DOCX documents, hand tricky questions to a human operator in Telegram, save leads to tables or Google Sheets, send broadcasts and show statistics. Pricing checked 15 Dec 2026 on tabi.chat/pricing: Free is $0 with 1 bot, up to 100 subscribers and 100 AI credits a month; Starter is $14, Pro $25 and Agency $70 a month, with discounts for longer periods. Building manually or from a template is free, while AI builds and edits use credits. It is aimed at small businesses that talk to customers on Telegram or VK.",
+    "useThisIf": "you run a small business on Telegram, VK or a website and want an AI assistant to draft a chatbot scenario that you can refine in a visual editor, starting on a free plan.",
+    "alternatives": [
+      "botsdothat-bot-builder",
+      "n8n",
+      "zapier"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-15",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/tabi.png"
   }
 ]

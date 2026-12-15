@@ -14,7 +14,11 @@ const sc = (t: any) => t.buzz.status === 'live' ? `${t.buzz.score}/100` : 'pendi
 const n = tools.length;
 const toolWord = n === 1 ? 'tool' : 'tools';
 const verb = n === 1 ? 'is' : 'are';
-const answer = n ? `The best ${AI}${toolWord} for ${label} right now ${verb} ${top.map((t) => `${t.name} (${t.pricing}, X buzz ${sc(t)})`).join(', ')}, ranked by live X buzz across ${n} ${toolWord} toolhype tracks.` : 'No tools listed yet.';
+const answer = n ? `The best ${AI}${toolWord} for ${label} right now ${verb} ${top.map((t) => `${t.name} (${t.pricing}, X buzz ${sc(t)})`).join(', ')}, ranked by live X buzz across ${n === 1 ? 'the 1 tool' : `the ${n} tools`} that toolhype tracks.` : 'No tools listed yet.';
+// Meta description kept within 160 chars so it is not cut with an ellipsis in search results.
+// Try the top 3 names, then the top 2, then the leader only; the visible short answer is unchanged.
+const metaFor = (k: number) => `Best ${AI}${toolWord} for ${label} (${month}): ${top.slice(0, k).map((t) => t.name).join(', ')}. Pricing, verdicts and a comparison table, ranked by live X buzz.`;
+const metaDesc = !n ? 'No tools listed yet.' : [3, 2, 1].map((k) => metaFor(Math.min(k, top.length))).find((d) => d.length <= 160) ?? metaFor(1);
 const faq: [string, string][] = [
   [`What is the best ${AI}tool for ${label}?`, tools.length ? `${top[0].name} leads on live X buzz (${sc(top[0])}). ${top[0].verdict}${top.length > 1 ? ` Runners-up: ${top.slice(1).map((t) => t.name).join(' and ')}.` : ''}` : 'No tools listed yet.'],
   [`Are there free ${AI}tools for ${label}?`, free.length ? `Yes: ${free.slice(0, 6).map((t) => `${t.name} (${t.pricing})`).join(', ')}.` : 'All tools listed here are currently paid.'],
@@ -22,7 +26,7 @@ const faq: [string, string][] = [
   ...(pairs.length ? [[`How do the top ${label} tools compare?`, `See side-by-side comparisons: ${pairs.map((p) => `${p.a.name} vs ${p.b.name}`).join(', ')}.`] as [string, string]] : []),
 ];
 ---
-<Base title={`Best ${AI}tools for ${label} (${month})`} description={`${answer} Pricing, verdicts and a comparison table.`} ogImage={`/og/best-${c.slug}.png`} jsonld={[listLd(`Best ${AI}tools for ${label}`, tools), faqLd(faq), crumbsLd([['Home', '/'], [`Best ${AI}tools`, '/best'], [c.name, `/best/${c.slug}`]])]}>
+<Base title={`Best ${AI}tools for ${label} (${month})`} description={metaDesc} ogImage={`/og/best-${c.slug}.png`} jsonld={[listLd(`Best ${AI}tools for ${label}`, tools), faqLd(faq), crumbsLd([['Home', '/'], [`Best ${AI}tools`, '/best'], [c.name, `/best/${c.slug}`]])]}>
 <Shell active="best"><article class="card prose">
   <h1>Best {AI}tools for {label} ({month})</h1>
   <p class="answer"><b>Short answer:</b> {answer}</p>

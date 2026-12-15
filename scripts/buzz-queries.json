@@ -364,8 +364,8 @@
   "meloletter": "(MeloLetter OR url:meloletter.com) -is:retweet",
   "vocalremove": "(url:vocalremove.ai OR \"VocalRemove\") -is:retweet",
   "qwen4-35b-a3b": "(\"Qwen4-35B-A3B\" OR \"Qwen4 35B\" OR \"qwen4-35b-a3b\" OR url:huggingface.co/Qwen/Qwen4-35B-A3B) -is:retweet",
-  "minimax-m4": "(\"MiniMax M4\" OR \"MiniMax-M4\" OR \"minimax m4\" OR url:minimax.io/blog/m4) -is:retweet",
-  "molmo-3": "(\"Molmo 3\" OR \"Molmo3\" OR \"Molmo3-8B\" OR \"Molmo3-4B\" OR url:huggingface.co/blog/allenai/molmo3) -is:retweet -MolmoWeb",
+  "minimax-m4": "(minimax-m4 OR \"minimax m4\" OR #MiniMaxM4) -is:retweet",
+  "molmo-3": "(\"Molmo 3\" OR \"Molmo3\" OR \"Molmo3-8B\" OR \"Molmo3-4B\") -is:retweet -MolmoWeb",
   "medgemma-2": "(\"MedGemma 2\" OR \"MedGemma-2\" OR medgemma-2 OR \"medgemma 2\") -is:retweet",
   "notion-notetaker": "(\"Notion Notetaker\" OR (Notion (notetaker OR \"meeting notes\") (AI OR agent OR transcript))) -is:retweet",
   "soduwork": "(SoduWork OR url:soduwork.ai OR \"mdiri-ai/SoduWork\") -is:retweet",
@@ -402,5 +402,13 @@
   "cadenzova": "(Cadenzova OR url:cadenzova.com OR \"cadenzova.com\") -is:retweet",
   "trueip": "((TrueIP (patent OR patents OR trademark OR \"prior art\" OR MCP OR Claude)) OR url:gotrueip.com OR \"gotrueip.com\") -is:retweet",
   "odexy": "(Odexy OR url:odexy.app OR \"odexy.app\") -is:retweet",
-  "lockie": "((Lockie (Claude OR SEO OR skills OR PENRA OR GEO)) OR url:lockieapp.com OR \"lockieapp.com\") -is:retweet"
+  "lockie": "((Lockie (Claude OR SEO OR skills OR PENRA OR GEO)) OR url:lockieapp.com OR \"lockieapp.com\") -is:retweet",
+  "skydive": "(Skydive (OpenAI OR ChatGPT OR \"computer use\" OR macOS OR Mac OR Altman OR desktop)) -is:retweet",
+  "deepseek-v4-1-flash-1214": "(\"DeepSeek V4.1 Flash\" OR \"DeepSeek-V4.1-Flash\" OR \"V4.1-Flash-1214\" OR \"V4.1 Flash\" OR \"DeepSeek V4.1\") -is:retweet",
+  "gemini-agent": "((\"Gemini agent\" OR \"Gemini Agent\") -minis -Workspace) -is:retweet",
+  "kling-4-5-preview": "(\"Kling 4.5\" OR \"Kling 4.5 Preview\" OR \"Kling v4.5\") -is:retweet",
+  "seed3d-3": "(\"Seed3D 3.0\" OR \"Seed3D 3\" OR Seed3D OR \"Seed 3D\") -is:retweet",
+  "ai-bridge": "((\"AI Bridge\" (Mac OR agents OR \"Claude Code\" OR Codex OR aibridge)) OR url:aibridge.sh OR \"aibridge.sh\") -is:retweet",
+  "notfair": "(url:notfair.co OR \"notfair.co\" OR (NotFair (MCP OR \"Google Ads\" OR \"Meta Ads\" OR Claude OR ChatGPT OR marketing OR PPC))) -is:retweet -#notfair",
+  "tabi": "(tabi.chat OR url:tabi.chat OR @tabi_chat OR \"Tabi AI\" OR (Tabi (нейросеть OR чат-бот OR \"AI чат\" OR \"бот для\"))) -is:retweet"
 }

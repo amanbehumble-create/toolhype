@@ -11592,5 +11592,234 @@
       "updatedAt": null
     },
     "logo": "/logos/tabi.png"
+  },
+  {
+    "slug": "gemini-decision-2",
+    "name": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Google DeepMind's second decision model, released 15 Dec 2026 through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business. Unlike a chat model that writes an answer, it takes an input (text, images, audio, video or PDFs) plus fixed questions and returns a probability for each option in one step, so you can run hundreds of yes/no, multiple-choice or rubric-scoring checks on the same input in milliseconds. Google says it ties for the top spot on the Artificial Analysis Decision Index with a score of 79, improves on Gemini Decision 1 for long context (up to 256K tokens) and multimodal inputs, and answers in 120-170 ms. Typical uses are classifying or routing requests, reranking search results, grading content against a rubric and letting an agent decide whether to call a tool. Pricing checked 16 Dec 2026 on ai.google.dev/gemini-api/docs/pricing: the free tier is free of charge (content used to improve Google's products); the paid tier is $0.10 per 1M input tokens with no output-token charge, and the shared input is billed once per request however many questions you ask. It is a developer API, not a consumer app, and the benchmark scores are Google's own reporting of Artificial Analysis results.",
+    "useThisIf": "you build apps or agents that need fast, cheap classification, routing, reranking or rubric scoring of text, images, audio, video or PDFs, and probability scores are more useful to you than written answers.",
+    "alternatives": [
+      "gemini",
+      "gemini-transcribe-1",
+      "vectoree"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gemini-decision-2.png"
+  },
+  {
+    "slug": "lyria-4",
+    "name": "Lyria 4",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio"
+    ],
+    "pricing": "paid",
+    "verdict": "Google DeepMind's newest music generation model, introduced 15 Dec 2026 and rolling out in Google Flow Music, the Gemini API, Google AI Studio and, as an early preview, the Gemini app for eligible Google AI Ultra subscribers. It plans a song before generating it, laying out sections such as intro, verse, chorus and bridge with tempo, instruments and lyrics, for tracks from 45 seconds to five minutes at 48 kHz. You can start from your own recording, such as a drum loop, guitar riff or hummed melody, then rewrite one section, swap or re-orchestrate instrument stems, make a cover that keeps the vocals, or flip a track into another genre without regenerating everything. Lyric translation keeps the singer's voice and melody across languages including English, Spanish, French and Japanese. Pricing checked 16 Dec 2026 on ai.google.dev/gemini-api/docs/pricing: Lyria 4 is not on the API free tier and costs $0.10 per song on the paid tier, billed per request including each editing turn. On the Gemini API, uploads with vocals are not permitted and prompts naming certain artists or songs are blocked; vocal upload rules vary by product. Every track carries a SynthID watermark.",
+    "useThisIf": "you write or produce music and want to build songs around your own recordings, then edit single sections, stems or genres instead of starting over, through Flow Music, AI Studio or the Gemini API.",
+    "alternatives": [
+      "suno",
+      "gemini",
+      "elevenlabs"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/lyria-4.png"
+  },
+  {
+    "slug": "pixverse-v7",
+    "name": "PixVerse V7",
+    "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "marketing"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "PixVerse's flagship AI video model, launched 15 Dec 2026 on the PixVerse web and mobile apps, its API platform and some partner platforms. PixVerse says that as of launch it ranked first in text-to-video and tied for first in image-to-video on Artificial Analysis. A beta mode makes up to 60 seconds of continuous video with native audio in one pass, up to 2K, and timestamp cues down to 0.1 seconds let you place cuts, actions, dialogue and sound effects on a timeline. It accepts up to 50 image, 5 video and 5 audio references in one brief, which PixVerse pitches for making localized versions of one ad, and it aims to render packaging text and products accurately. PixVerse also says generation is about five times faster than most flagship models and about 75% cheaper than some comparable ones; those are its own internal tests. PixVerse did not publish V7 credit or price details with the launch, so check the cost in the app before planning paid work. PixVerse's wider platform also offers face-swap and head-swap mini apps, which are separate from V7.",
+    "useThisIf": "you make ads, product videos or music videos and want longer single-pass clips with timed cues, many references and accurate product text, and you are happy to check credit costs in PixVerse yourself.",
+    "alternatives": [
+      "kling-4-5-preview",
+      "happywan",
+      "runway"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/pixverse-v7.png"
+  },
+  {
+    "slug": "pdf-translate",
+    "name": "PDF Translate",
+    "url": "https://pdf-translation.com/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser-based tool that translates digital and scanned PDFs while trying to keep the original layout, fonts, tables and images, and lets you download either a translated-only PDF or a bilingual one. Files can be up to 200MB. Guests and free users translate with Google Translate or Bing, while paid plans unlock engines such as OpenAI and DeepL, and you can set rules to preserve formulas or special characters and customize fonts and terminology. It can also summarize a document or answer questions about it, and offers an API. Pricing checked 16 Dec 2026 on pdf-translation.com/price: Free is $0 with up to 10 regular pages or 2 scanned pages a day; one-time packs are Starter $9.9 for 300 regular pages, Standard $24.9 for 1,200 pages and Bulk $59.9 for 4,000 pages, with scanned pages counting for more; monthly and yearly subscriptions are also offered. Payments go through Stripe. The site names no operating company, but lists privacy and terms pages and the contact address support@pdf-translation.com.",
+    "useThisIf": "you need to read papers, contracts, manuals or books in another language and want the translated PDF to keep its original layout, starting with a small free daily allowance.",
+    "alternatives": [
+      "pdfeditor-ae",
+      "gemini",
+      "chatgpt"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/pdf-translate.png"
+  },
+  {
+    "slug": "shortsmonkey",
+    "name": "ShortsMonkey",
+    "url": "https://www.shortsmonkey.com/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "video"
+    ],
+    "pricing": "free",
+    "verdict": "Research tool for YouTube creators that finds videos whose views far exceed the channel's subscriber count, so you can study formats that broke out on small channels. It compares public view counts, subscriber counts and publish dates, and has separate charts for Shorts and long-form videos, including an opportunity chart limited to channels under 15K subscribers with a view-to-subscriber ratio above 10x, sorted into 55+ niche tracks. Results can be exported to CSV, and a remote MCP server lets Cursor search outliers, fetch trending Shorts and analyze a single video. Pricing checked 16 Dec 2026 on shortsmonkey.com: the site says rankings, video details and CSV exports are free with no subscription, each account gets 10 free searches a day, the REST API allows 10 calls a day, and MCP has no daily call limit. The site notes that a high ratio does not predict how your next video will do. It lists about, privacy, terms, acceptable-use and contact pages.",
+    "useThisIf": "you make YouTube Shorts or long videos and want to find breakout videos from small channels to study, either on the website or from Cursor through its MCP server, without paying.",
+    "alternatives": [
+      "viraljury",
+      "overads",
+      "opusclip"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/shortsmonkey.png"
+  },
+  {
+    "slug": "kunavo",
+    "name": "Kunavo",
+    "url": "https://kunavo.com/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (usage-based)",
+    "verdict": "Independent, OpenAI-compatible AI API gateway run by DaoWorks Limited in Hong Kong. One API key and one prepaid balance reach Claude, GPT and image, video and audio models without separate accounts for each provider, and existing OpenAI SDK code works after changing the base URL and key. Kunavo lists 47 live models, advertises up to 70% off official rates, automatic failover across providers, and setup pages for tools such as Claude Code, Cline, n8n and Open WebUI. Per-model token and media prices are published on its pricing page and in a public feed. Pricing checked 16 Dec 2026 on kunavo.com: pay as you go from a $10 minimum top-up with no subscription, failed calls are not billed, and limited-time top-up bonuses of 10-25% are advertised. For example, it lists Claude Opus 5.5 at $2.80 per 1M input tokens and $14.00 per 1M output tokens. As with any reseller gateway, your prompts pass through a third party, so check its privacy and security pages before sending sensitive data.",
+    "useThisIf": "you are a developer who wants one prepaid key for several model providers at below-list prices, and you accept routing requests through a third-party gateway.",
+    "alternatives": [
+      "vectoree",
+      "api-market",
+      "cloudgpu"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/kunavo.png"
+  },
+  {
+    "slug": "telo-health",
+    "name": "Telo Health",
+    "url": "https://telo.blynkai.app/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "iPhone health app from BlynkAI, developed by Beijing Huishuo Mobile Technology Co., Ltd., that reads sleep, heart rate variability, resting heart rate, workouts and activity from Apple Health and turns them into a daily readiness, recovery and load score against your own baseline. You can log meals, caffeine, mood, travel and other events by voice, photo or text. An Apple Health MCP connection lets ChatGPT or Claude Desktop answer questions about the records Telo has already synced, such as how long you slept on a date or when a workout started, using read-only authorization that you approve with a pairing code. Asking a question does not trigger a new iPhone sync, and missing records are reported as missing. Pricing checked 16 Dec 2026 on the US App Store: free to download with in-app purchases; Telo's terms say some advanced features need a subscription billed by Apple, but no prices are listed on the web pages. It is a wellness app, not a medical device.",
+    "useThisIf": "you use an Apple Watch or iPhone and want a daily recovery and sleep summary, plus the option to ask ChatGPT or Claude Desktop about your synced Apple Health data.",
+    "alternatives": [
+      "gemini",
+      "chatgpt",
+      "claude"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/telo-health.png"
+  },
+  {
+    "slug": "utobo-email",
+    "name": "utobo Email",
+    "url": "https://utobo.com/email",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "productivity"
+    ],
+    "pricing": "paid ($9/mo)",
+    "verdict": "Email platform from utobo, Inc., founded in 2021 in Mountain View, that puts transactional email, marketing campaigns and cold outreach in one place. Developers can send receipts, password resets and order confirmations through a REST API or SMTP relay, with SDKs for Node.js, Python, Go and Ruby and 90 days of logs. Marketers get an AI email editor, templates, a visual or HTML editor, a spam-risk score before sending, automations that AI can build from a described goal, email warm-up and inbound email. An AI/MCP connector for Claude and ChatGPT is included in the plans. Pricing checked 16 Dec 2026 on utobo.com/email/pricing: there is no free trial; Starter is $9 a month ($7 a month billed annually) for 10,000 emails a month, Pro is $20 a month from 50,000 emails, and cold outreach starts at $29 a month. Transactional and marketing plans are sold separately from $9 a month each.",
+    "useThisIf": "you run a small business or app and want transactional email, newsletters and outreach from one paid platform, with AI help writing campaigns and an MCP connector for Claude or ChatGPT.",
+    "alternatives": [
+      "emailwish",
+      "inbox-zero",
+      "scape"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-16",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/utobo-email.png"
   }
 ]

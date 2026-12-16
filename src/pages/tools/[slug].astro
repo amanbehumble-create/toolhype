@@ -16,7 +16,9 @@ const alts = t.alternatives.map(getTool).filter(Boolean) as Tool[];
 const vs = pairsFor(t.slug);
 const cat = getCommunity(t.useCases[0]) ?? getCommunity(t.category);
 const related = [...new Set(t.useCases.flatMap(toolsIn))].filter((x) => x.slug !== t.slug && !t.alternatives.includes(x.slug)).sort(byBuzz).slice(0, 6);
-const altNames = [...alts, ...related].slice(0, 4).map((x) => x.name);
+// The "What are alternatives to X?" FAQ (and its FAQPage JSON-LD) lists only the tool's curated alternatives,
+// not the buzz-ranked "Similar AI tools" (which could name unrelated top tools such as a video model as an alternative to an email app).
+const altNames = alts.slice(0, 4).map((x) => x.name);
 // Plain-language answer to "Is X free?" (feeds the FAQ block and FAQPage JSON-LD); the verdict carries exact prices.
 const freeAnswer = (t: Tool) => {
   const p = t.pricing;
@@ -52,7 +54,7 @@ const sentenceEnds = (v: string): number[] => { const out: number[] = [];
   for (const m of v.matchAll(/[.!?]["')]?(?=\s|$)/g)) if (!META_ABBR.test(v.slice(0, (m.index ?? 0) + 1))) out.push((m.index ?? 0) + m[0].length);
   return out; };
 const parenDepth = (s: string, i: number) => { let d = 0; for (const c of s.slice(0, i)) { if (c === '(' || c === '[') d++; else if (c === ')' || c === ']') d--; } return d; };
-const metaDescription = (name: string, verdict: string): string => {
+const metaDescription = (name: string, verdict: string, tool?: Tool): string => {
   const v = verdict.trim();
   const base = `${name}: ${v}`;
   const full = base + (v.length < 110 ? ' Use cases, pricing, alternatives and live X buzz.' : '');
@@ -60,6 +62,13 @@ const metaDescription = (name: string, verdict: string): string => {
   let best = '';
   for (const e of sentenceEnds(v)) { const cand = `${name}: ${v.slice(0, e)}`.trim(); if (cand.length <= 160) best = cand; else break; }
   if (best.length >= 60) return best;
+  // A shorter complete first sentence (40-59 chars) beats a mid-sentence cut ending in "…", but only when the whole
+  // description would otherwise end in an ellipsis and padding it with complete pricing / use-case / buzz facts
+  // brings it to a useful length. Pages that already end cleanly are left unchanged.
+  if (best.length >= 40 && tool && legacyMetaDescription(name, verdict).endsWith('…')) {
+    const padded = padWholeFacts(best, tool);
+    if (padded.length >= 85) return best;
+  }
   const lim = Math.min(v.length, 160 - (name.length + 2));
   const clauses = [...v.slice(0, lim).matchAll(/[;:—] /g)].map((m) => m.index ?? 0).filter((c) => parenDepth(v, c) === 0);
   for (const c of clauses.reverse()) { const cand = `${name}: ${v.slice(0, c)}`.replace(/[\s,;:—]+$/, ''); if (cand.length >= 70) return cand + '.'; }
@@ -78,10 +87,87 @@ const metaDescription = (name: string, verdict: string): string => {
     const cand = `${name}: ${head}`;
     if (cand.length >= 90) return cand + '.';
   }
+  // Long first sentence with no clean boundary: end before a relative clause, prepositional phrase or list
+  // continuation instead of an ellipsis, if that leaves a complete phrase of 45-120 chars. Only used (by metaWithFacts)
+  // when the old result ended in "…"; the phrase is then padded with whole pricing / use-case / buzz facts.
+  if (tool && legacyMetaDescription(name, verdict).endsWith('…')) {
+    const stops = [...v.slice(0, lim).matchAll(/\s+(?=\(|that |which |who |whose |so |instead of |rather than |under |through |across |via |from |with |for |into |by |to |on |in |including |such as |like |and |or |using )|:\s/g)]
+      .map((m) => m.index ?? 0).filter((c) => parenDepth(v, c) === 0).sort((a, b) => a - b);
+    const HANG = /\s(and|or|but|with|for|to|of|in|on|as|the|a|an|plus|that|so|from|by|at|into|instead|under|than|rather|your|its|their|is|are|be|been|built|hands|access|humans|signed|share|shares|shared|gives|give|uses|use|make|makes|made|let|lets|gets|get|take|takes|keep|keeps|turn|turns|has|have|can|will|would|whose|via|through|across|become|becomes|single|per|connects|connect|hard|outbound)$/i;
+    let pick = '';
+    for (const c of stops) {
+      const head = v.slice(0, c).replace(/[\s,;:—–-]+$/, '');
+      if (HANG.test(head)) continue;
+      // Don't stop before "and"/"or" when that would cut a list short ("writes, designs and schedules…").
+      if (/^(and|or)\b/i.test(v.slice(c).trimStart()) && /,/.test(head.slice(head.lastIndexOf('.') + 1))) continue;
+      const cand = `${name}: ${head}`;
+      if (cand.length >= 45 && cand.length <= 120) pick = cand;
+    }
+    if (pick) return /[.!?]$/.test(pick) ? pick : pick + '.';
+  }
   return base.slice(0, 157).replace(/\s+\S*$/, '') + '…';
 };
+// The previous meta description logic, kept only to detect which pages would end in an ellipsis.
+const legacyMetaDescription = (name: string, verdict: string): string => {
+  const v = verdict.trim();
+  const base = `${name}: ${v}`;
+  const full = base + (v.length < 110 ? ' Use cases, pricing, alternatives and live X buzz.' : '');
+  if (full.length <= 160) return full;
+  let best = '';
+  for (const e of sentenceEnds(v)) { const cand = `${name}: ${v.slice(0, e)}`.trim(); if (cand.length <= 160) best = cand; else break; }
+  if (best.length >= 60) return best;
+  const lim = Math.min(v.length, 160 - (name.length + 2));
+  const clauses = [...v.slice(0, lim).matchAll(/[;:—] /g)].map((m) => m.index ?? 0).filter((c) => parenDepth(v, c) === 0);
+  for (const c of clauses.reverse()) { const cand = `${name}: ${v.slice(0, c)}`.replace(/[\s,;:—]+$/, ''); if (cand.length >= 70) return cand + '.'; }
+  const commas = [...v.slice(0, lim).matchAll(/[,:]\s/g)].map((m) => m.index ?? 0).filter((c) => parenDepth(v, c) === 0);
+  for (const c of commas.reverse()) {
+    const after = v.slice(c + 1).trimStart();
+    if (/\d$/.test(v.slice(0, c)) && /^\d/.test(after)) continue;
+    if (/^(and|or)\b/i.test(after)) continue;
+    let head = v.slice(0, c).replace(/[\s,:]+$/, '');
+    head = head.replace(/\s+(and|or|but|with|for|to|of|in|on|as|the|plus)$/, '').replace(/\s+(a|an)$/, '');
+    if (/[ai]ble$/i.test(head)) continue;
+    const cand = `${name}: ${head}`;
+    if (cand.length >= 90) return cand + '.';
+  }
+  return base.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+};
+// Like metaWithFacts, but only adds facts that fit whole, so a padded description never ends mid-phrase.
+const legacyWithFacts = (t: Tool): string => {
+  let d = legacyMetaDescription(t.name, t.verdict);
+  if (d.length >= 120) return d;
+  const bits: string[] = [];
+  if (t.pricing && !d.toLowerCase().includes(t.pricing.toLowerCase())) bits.push(`Pricing: ${t.pricing}.`);
+  if (t.useThisIf && !d.includes(t.useThisIf.slice(0, 24))) bits.push(`Use it if ${t.useThisIf.replace(/\.$/, '')}.`);
+  if (t.buzz.status === 'live' && t.buzz.score != null && !d.includes('Buzz Score')) bits.push(`X Buzz Score ${t.buzz.score}/100.`);
+  for (const b of bits) {
+    if (d.length >= 120) break;
+    const next = `${d} ${b}`.replace(/\s+/g, ' ').trim();
+    if (next.length <= 160) { d = next; continue; }
+    const room = 160 - d.length - 1;
+    if (room >= 40) d = `${d} ${b.slice(0, room).replace(/[\s,;:]+$/g, '').replace(/\s+\S*$/, '')}.`;
+    break;
+  }
+  return d;
+};
+const padWholeFacts = (start: string, t: Tool): string => {
+  let d = start;
+  const bits: string[] = [];
+  if (t.pricing && t.pricing !== 'pricing not published' && !d.toLowerCase().includes(t.pricing.toLowerCase())) bits.push(`Pricing: ${t.pricing}.`);
+  if (t.useThisIf && !d.includes(t.useThisIf.slice(0, 24))) bits.push(`Use it if ${t.useThisIf.replace(/\.$/, '')}.`);
+  if (t.buzz.status === 'live' && t.buzz.score != null && !d.includes('Buzz Score')) bits.push(`X Buzz Score ${t.buzz.score}/100.`);
+  for (const b of bits) { if (d.length >= 120) break; const next = `${d} ${b}`.replace(/\s+/g, ' ').trim(); if (next.length <= 160) d = next; }
+  return d;
+};
 const metaWithFacts = (t: Tool): string => {
-  let d = metaDescription(t.name, t.verdict);
+  const md = metaDescription(t.name, t.verdict, t);
+  // Short complete first sentence chosen above: pad with whole facts only.
+  if (md !== legacyMetaDescription(t.name, t.verdict) && legacyMetaDescription(t.name, t.verdict).endsWith('…')) {
+    const padded = padWholeFacts(md, t);
+    // If whole facts can't pad a short phrase enough, keep the old description rather than ship a stub.
+    return padded.length >= 85 ? padded : legacyWithFacts(t);
+  }
+  let d = md;
   if (d.length >= 120) return d;
   const bits: string[] = [];
   if (t.pricing && !d.toLowerCase().includes(t.pricing.toLowerCase())) bits.push(`Pricing: ${t.pricing}.`);
@@ -120,7 +206,7 @@ const faq: [string, string][] = [
       <div class="stat"><b>{fmt(b.mentions24h!)}</b><span>posts, last 24h</span></div>
       <div class="stat"><b>{fmt(b.mentions7d!)}</b><span>posts, last 7 days</span></div>
       <div class="stat"><b>{velText(b)}</b><span>24h vs prior daily avg ({b.priorDailyAvg! < 1 ? 'under 1' : fmt(Math.round(b.priorDailyAvg!))})</span></div>
-      {b.sample!.posts > 0 ? <div class="stat"><b>{fmt(b.sample!.likes)}</b><span>likes in top {b.sample!.posts} sampled posts</span></div> : <div class="stat"><b>—</b><span>no engagement sample yet</span></div>}
+      {b.sample!.posts > 0 ? <div class="stat"><b>{fmt(b.sample!.likes)}</b><span>likes in top {b.sample!.posts} sampled {b.sample!.posts === 1 ? 'post' : 'posts'}</span></div> : <div class="stat"><b>—</b><span>no engagement sample yet</span></div>}
     </div>
     <svg class="spark" viewBox="0 0 300 80" preserveAspectRatio="none" role="img" aria-label={`Daily X mentions over 7 days: ${d.join(', ')}`}><path class="a" d={`${line} L300,80 L0,80 Z`}/><path class="l" d={line}/></svg>
     <p class="muted" style="font-size:.75rem;margin-top:0">Daily X posts, last 7 days (oldest → today): {d.join(' · ')}. Score parts: volume {b.parts!.volume}/50, spike {b.parts!.velocity}/25, engagement {b.parts!.engagement}/25. <a href="/buzz" style="color:var(--accent-ink)">Method</a></p>

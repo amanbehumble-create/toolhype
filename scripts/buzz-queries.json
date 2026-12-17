@@ -418,5 +418,13 @@
   "shortsmonkey": "(ShortsMonkey OR url:shortsmonkey.com OR \"shortsmonkey.com\") -is:retweet",
   "kunavo": "(Kunavo OR url:kunavo.com OR \"kunavo.com\") -is:retweet",
   "telo-health": "((Telo (BlynkAI OR \"Telo Health\" OR \"Apple Health\" OR HRV OR MCP)) OR url:telo.blynkai.app OR blynkai OR \"Telo Health\") -is:retweet",
-  "utobo-email": "(url:utobo.com OR \"utobo.com\" OR (utobo (email OR SMTP OR newsletter OR MCP OR inbox OR outreach))) -is:retweet"
+  "utobo-email": "(url:utobo.com OR \"utobo.com\" OR (utobo (email OR SMTP OR newsletter OR MCP OR inbox OR outreach))) -is:retweet",
+  "gemini-live-duplex-1": "(\"Gemini Live Duplex 1\" OR \"Gemini Live Duplex\" OR \"gemini-live-duplex-1\" OR \"Gemini Live 1\") -is:retweet",
+  "muse-video-2": "(\"Muse Video 2\" OR \"Muse Image 2\" OR \"Muse Video2\" OR \"Muse Image2\") -is:retweet",
+  "nemotron-3-5-decision": "(\"Nemotron 3.5 Decision\" OR \"Nemotron-3.5-Decision\" OR \"Nemotron 3.5 Decision 8B\") -is:retweet",
+  "xcrop-mcp": "(XCROP OR url:xcrop.io OR \"xcrop.io\" OR @xcropio) -is:retweet",
+  "nubase": "(Nubase OR url:nubase.ai OR \"nubase.ai\") -is:retweet",
+  "flossplot": "(FlossPlot OR url:flossplot.com OR \"flossplot.com\") -is:retweet",
+  "salesgym": "((SalesGym (sales OR objection OR objections OR Dana OR \"AI buyer\" OR \"AI coach\")) OR url:getsalesgym.com OR \"getsalesgym.com\") -is:retweet",
+  "cadenzova-spotlight": "((Cadenzova Spotlight) OR (Spotlight Cadenzova) OR url:spotlight.cadenzova.com OR \"spotlight.cadenzova.com\") -is:retweet"
 }

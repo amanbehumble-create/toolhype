@@ -7,7 +7,11 @@ const pending = getTools().filter((t) => t.buzz.status !== 'live');
 const answer = live.length
   ? `As of ${hkt(BUZZ_AT)}, the highest Live X Buzz Scores are ${live.slice(0, 5).map((t) => `${t.name} (${t.buzz.score}/100, ${LABEL[t.buzz.label!] || t.buzz.label})`).join('; ')}.`
   : `No live buzz scores yet. Check back after the next X scan.`;
-const description = `How toolhype's 0-100 X Buzz Score is calculated from real X post counts, velocity and engagement${live[0] ? `, led by ${live[0].name} (${live[0].buzz.score}/100)` : ''}. Full leaderboard of ${live.length} tools, updated ${hkt(BUZZ_AT)}.`;
+// Keep the meta description within 160 characters so search snippets are not cut off with an ellipsis: drop the
+// "updated …" time (shown on the page) and, if still too long, the leader's score before falling back to the layout cut.
+const descLead = `How toolhype's 0-100 X Buzz Score is calculated from real X post counts, velocity and engagement${live[0] ? `, led by ${live[0].name} (${live[0].buzz.score}/100)` : ''}`;
+const descFull = `${descLead}. Full leaderboard of ${live.length} tools`;
+const description = [ `${descFull}, updated ${hkt(BUZZ_AT)}.`, `${descFull}.`, `${descLead}. Leaderboard of ${live.length} tools.`, `How toolhype's 0-100 X Buzz Score is calculated from real X post counts, velocity and engagement. Full leaderboard of ${live.length} tools.` ].find((d) => d.length <= 160) ?? descFull;
 const faq = faqLd([
   ['What are the top buzz scores right now?', answer],
   ['What is the Live X Buzz Score?', 'A 0–100 score for each tool on toolhype, built from public X data: post volume over 7 days, velocity (last 24h vs the prior 6-day average), and engagement from a sample of top posts. Paid placements never change it.'],

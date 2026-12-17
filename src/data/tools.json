@@ -11821,5 +11821,230 @@
       "updatedAt": null
     },
     "logo": "/logos/utobo-email.png"
+  },
+  {
+    "slug": "gemini-live-duplex-1",
+    "name": "Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "chat"
+    ],
+    "pricing": "freemium",
+    "verdict": "Google DeepMind's first full-duplex voice model, announced 16 Dec 2026 together with Gemini Live 1, the upgrade to its production real-time dialogue model. Duplex 1 can listen, speak and watch your camera or screen at the same time, so you can think out loud, drop in a quick \"mm-hmm\" or interrupt without the rigid turn-taking of earlier voice AI, and it can chime in itself to flag a mistake or push back in a debate. It is mainly optimized for English and supports 2,000+ voices. Google says it debuts at #1 on the Artificial Analysis Speech-to-Speech Index; Gemini Live 1 is #3 and powers the updated Gemini Live in the Gemini app on mobile, across 70+ languages. Both can be tried in Google AI Studio and used through the Live Interactions API. Pricing checked 17 Dec 2026 on ai.google.dev/gemini-api/docs/pricing: both are on the free tier (free of charge, content used to improve Google's products). On the paid tier Duplex 1 is billed by session time, $0.09 per minute of audio or $0.105 per minute with video at 1 FPS, plus thinking tokens; Gemini Live 1 is billed per token ($3.00 per 1M audio input tokens or $0.005/min, $12.00 per 1M audio output tokens or $0.018/min). Every audio stream carries a SynthID watermark.",
+    "useThisIf": "you want a voice AI that can listen and talk at the same time, for live brainstorming, practice debates or feedback on what your camera or screen shows, or you build voice agents and want Google's newest real-time models.",
+    "alternatives": [
+      "gemini-4-live",
+      "gemini",
+      "chatgpt"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gemini-live-duplex-1.png"
+  },
+  {
+    "slug": "muse-video-2",
+    "name": "Muse Video 2",
+    "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "design"
+    ],
+    "pricing": "paid",
+    "verdict": "Meta's newest video generation model, introduced 16 Dec 2026 alongside Muse Image 2, its newest image model. Muse Video 2 makes clips up to 30 seconds long with audio synchronized to the action, and can use images, video or audio as references. In Muse it can extend a clip while carrying forward the motion, lighting and sound, keep characters and style consistent from a reference when you ask for a new scene, and let you pick a keyframe and say what to change at that timestamp; for longer stories Muse can make clips for several scenes and join them. Muse Image 2 improves realism and text in generated and edited images. The models power creation in Muse and Meta AI, new effects on Instagram and in Edits, and image creation in Meta AI on WhatsApp and Messenger, and developers can use them through the Meta Model API and Muse Code. Pricing checked 17 Dec 2026 on research.meta.ai/blog/muse-video2-and-image2: Muse Video 2 is $0.08 per second of input and output video, and Muse Image 2 is $0.01 per image. Consumer pricing inside Meta's apps is not listed there.",
+    "useThisIf": "you make short videos or images with sound and want to extend clips, keep characters consistent across scenes and edit at specific timestamps, in Muse or through Meta's API.",
+    "alternatives": [
+      "runway",
+      "pika",
+      "pixverse-v7"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/muse-video-2.png"
+  },
+  {
+    "slug": "nemotron-3-5-decision",
+    "name": "Nemotron 3.5 Decision",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "open-weight",
+    "verdict": "NVIDIA's first decision model, an open 8B model released 15 Dec 2026 for the small judgment calls agents make at every step. You give it the evidence (text or JSON), a question and the options: a choice from a list, yes or no, or a score on an ordered rubric. It returns a probability for each option in one pass and writes no text, so low-confidence calls can go to a larger model or a person. NVIDIA suggests three uses: security checks such as spotting prompt injection before an agent acts, routing a request to a model, tool or data source, and triage of messages or documents. In fast mode it reads the evidence once for all questions; accurate mode (the default) reads it again for each question. Weights are on Hugging Face in NVFP4 and BF16 under the OpenMDW 1.1 license, which allows commercial use, and it runs on vLLM, SGLang, llama.cpp and NVIDIA NIM. MarkTechPost (16 Dec 2026) reports 8.49B parameters, up to 131K input tokens, a score of 66 on the Artificial Analysis Decision Index (tied for #1 among open-weight decision models under 10B) and hosting on DeepInfra at $0.042 per 1M input tokens; it also notes the model trails Jev 1.14 on the Hugging Face Decision Index. NVIDIA lists a free endpoint on its API catalog.",
+    "useThisIf": "you build agents and want a small open model you can self-host or fine-tune to make fast yes/no, routing, triage or safety decisions with a confidence score instead of generated text.",
+    "alternatives": [
+      "gemini-decision-2",
+      "nemotron"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/nemotron-3-5-decision.png"
+  },
+  {
+    "slug": "xcrop-mcp",
+    "name": "XCROP MCP",
+    "url": "https://xcrop.io/mcp",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "freemium",
+    "verdict": "Remote MCP server from XCROP, a developer API for public X (Twitter) data, that lets Claude, ChatGPT, Cursor, VS Code or another MCP client look up posts and profiles, read replies, see trending topics, and check whether an account follows or reposted another. XCROP says every MCP tool is read-only: nothing can post, like, follow or DM. It connects over HTTP with an API key in the Authorization header, or by signing in when you add it to Claude on the web. Lists return 10 posts or 100 accounts by default and are capped per call. Pricing checked 17 Dec 2026 on xcrop.io/pricing: the free Starter plan has 10,000 credits a month and 60 requests a minute, Basic is $4.90 a month, Pro is $9.90 a month, and pay-as-you-go credit packs start at $2.90; MCP calls use the same credits as the REST API. XCROP says it is not affiliated with X Corp. Its site also markets interaction checks for campaigns and airdrops.",
+    "useThisIf": "you want your AI assistant to read public X posts, profiles, replies or trends, or verify follows and reposts, through a read-only MCP server with a free monthly credit allowance.",
+    "alternatives": [
+      "treg",
+      "api-market",
+      "claude"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/xcrop-mcp.png"
+  },
+  {
+    "slug": "nubase",
+    "name": "Nubase",
+    "url": "https://nubase.ai/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "verdict": "Open-source (Apache-2.0), self-hostable backend platform from OtterMind, the team behind Chat2DB, built so a coding agent can take AI-written code to a running app. Through MCP, agents such as Claude Code, Codex, Cursor or Gemini CLI can create a PostgreSQL database with row-level policies, add sign-in, set up file storage buckets, deploy backend functions and scheduled jobs, and publish the front end, all in one project managed in Nubase Studio. It also offers model routing and long-term memory, and the full stack can run on your own servers with a single Docker image. The GitHub repo OtterMind/Nubase was created on 8 Jun 2026 and had 582 stars on 17 Dec 2026. The site lists no public pricing for a hosted service and points to a contact-sales form, so check costs before relying on a hosted plan.",
+    "useThisIf": "you build apps with a coding agent and want one open-source backend for database, sign-in, storage, functions and front-end deployment that the agent can set up and that you can self-host.",
+    "alternatives": [
+      "lovable",
+      "cloudgpu"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/nubase.png"
+  },
+  {
+    "slug": "flossplot",
+    "name": "FlossPlot",
+    "url": "https://flossplot.com/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "fun"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser tool that turns a photo into a counted cross stitch chart matched to real DMC floss colors, with printable PDF patterns. Charting runs in your browser: you pick the width in stitches, fabric count and number of colors, tidy stray single stitches, leave plain backgrounds unstitched, add stitched words, and place the picture in templates such as a Christmas wreath or birthday frame. The PDF includes a floss key and can use black-and-white symbols, and the site says exports work with Pattern Keeper. Optional AI tools cut out a pet or person, split a photo into layers, restyle a picture or paint a new background; those upload the image, which the site says is deleted within 24 hours. Pricing checked 17 Dec 2026 on flossplot.com/pricing: charts, templates, words and PDF downloads are free with no sign-up; AI tools need a Google or email sign-in, new accounts get 10 free credits, and one-time credit packs cost $4.99 to $29.99 with no subscription. The domain was registered on 15 Dec 2026, so it is a very new site.",
+    "useThisIf": "you cross stitch and want a free, no-signup way to turn a pet, family or travel photo into a printable DMC chart, with optional paid AI help for cut-outs and backgrounds.",
+    "alternatives": [
+      "canva"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/flossplot.png"
+  },
+  {
+    "slug": "salesgym",
+    "name": "SalesGym",
+    "url": "https://www.getsalesgym.com/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Voice practice tool for sales objections, operated by Leks Enterprise LLC. You talk out loud to Dana, an AI buyer who raises objections like \"I need to think about it\" or \"it's too expensive\", then Ashley, an AI coach, gives you one tip and you try again to hear how Dana reacts. Each call lasts up to 80 seconds, there are lessons you can try without a microphone, and Fix a Call lets you paste a transcript you are allowed to share and redo one exchange. Pricing checked 17 Dec 2026 on getsalesgym.com: two free calls with no signup or card; Objection Mastery is $19 once for four coached calls plus a final test, and Personal Coach is $39 a month for 12 calls a month. Your speech is processed by voice providers for the call and transcript.",
+    "useThisIf": "you sell and want short, spoken practice handling buyer objections, with one coaching tip per round, before paying for a bigger sales training program.",
+    "alternatives": [
+      "mock-interview-practice"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/salesgym.png"
+  },
+  {
+    "slug": "cadenzova-spotlight",
+    "name": "Cadenzova Spotlight",
+    "url": "https://spotlight.cadenzova.com/",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser AI video studio from Cadenzova, the social media scheduling company, for SaaS founders who need launch, demo and promo videos. You add your website, screenshots or screen recordings, and an AI director cuts a first video from your real product rather than stock footage or avatars, with AI voiceover in 25 languages, music and word-timed captions. You can then edit any scene by hand or in plain English and export 16:9, 9:16, 1:1 and 4:5 from one project, plus GIF loops. ChatGPT, Claude, Grok and Cursor can make and edit videos through its MCP connection. Pricing checked 17 Dec 2026 on spotlight.cadenzova.com/pricing: Free makes one launch video with a watermarked 540p preview export (a clean 720p export is €9.99 one-off); a Launch Pass is €39 one-off for one 1080p video without watermark; Creator is €29 a month and Studio €59 a month.",
+    "useThisIf": "you are launching a SaaS or app and want a first cut of a launch or demo video made from your own site and screenshots, then edited scene by scene, without hiring an agency.",
+    "alternatives": [
+      "cadenzova",
+      "heygen",
+      "capcut"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-17",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/cadenzova-spotlight.png"
   }
 ]

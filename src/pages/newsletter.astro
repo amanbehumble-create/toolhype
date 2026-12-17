@@ -3,7 +3,7 @@ import { crumbsLd } from '../lib/ld';
 import { getIssues } from '../lib/prompts';
 import Base from '../layouts/Base.astro'; import Shell from '../components/Shell.astro'; import Subscribe from '../components/Subscribe.astro';
 const issues = getIssues();
-const DESC = 'A free weekly email with the new AI tools worth trying (from Product Hunt, GitHub and X) plus copy-paste AI prompts X loved. Read every past Prompt Drop issue free.';
+const DESC = 'A free weekly email with the new AI tools worth trying (from Product Hunt, GitHub and X) plus copy-paste AI prompts X loved. Read every past Prompt Drop issue.';
 ---
 <Base title="Prompt Drop" description={DESC} jsonld={[crumbsLd([['Home', '/'], ['Prompt Drop', '/newsletter']]), {'@context': 'https://schema.org', '@type': 'WebPage', name: 'Prompt Drop', description: DESC, url: `https://toolhype.dev/newsletter`, isPartOf: {'@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev'}, hasPart: issues.map((i) => ({ '@type': 'CreativeWork', name: i.title, url: `https://toolhype.dev/prompts/${i.slug}`, datePublished: i.date }))}]}>
 <Shell><div class="prose"><h1>Prompt Drop</h1><p>Every week: the new AI tools and software worth your time, what people on X are saying about them, and one useful stack tip. Free, takes 3 minutes to read. It goes out on <a href="https://substack.com/@amanbehumble">Substack</a>.</p>

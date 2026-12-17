@@ -15,7 +15,13 @@ const fmt = (n: number) => n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e4 ? Ma
 const alts = t.alternatives.map(getTool).filter(Boolean) as Tool[];
 const vs = pairsFor(t.slug);
 const cat = getCommunity(t.useCases[0]) ?? getCommunity(t.category);
-const related = [...new Set(t.useCases.flatMap(toolsIn))].filter((x) => x.slug !== t.slug && !t.alternatives.includes(x.slug)).sort(byBuzz).slice(0, 6);
+// "Similar AI tools": tools that share a use case, but tools with the same primary use case (useCases[0]) come first,
+// then tools that list this tool's primary use case anywhere, then the rest; buzz breaks ties within each group.
+// Before, the list was sorted by buzz alone, so the most-hyped tools that merely shared a secondary tag filled it
+// (for example video models tagged "marketing" as similar to an email platform) on most tool pages.
+const primaryUse = t.useCases[0];
+const simRank = (x: Tool) => (x.useCases[0] === primaryUse ? 0 : x.useCases.includes(primaryUse) ? 1 : 2);
+const related = [...new Set(t.useCases.flatMap(toolsIn))].filter((x) => x.slug !== t.slug && !t.alternatives.includes(x.slug)).sort((a, b) => simRank(a) - simRank(b) || byBuzz(a, b)).slice(0, 6);
 // The "What are alternatives to X?" FAQ (and its FAQPage JSON-LD) lists only the tool's curated alternatives,
 // not the buzz-ranked "Similar AI tools" (which could name unrelated top tools such as a video model as an alternative to an email app).
 const altNames = alts.slice(0, 4).map((x) => x.name);

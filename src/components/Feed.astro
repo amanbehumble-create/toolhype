@@ -4,13 +4,17 @@ import ToolCard from './ToolCard.astro';
 import SubStrip from './SubStrip.astro';
 import LiveStats from './LiveStats.astro';
 import { getIssues } from '../lib/prompts';
-const { tools, live = false } = Astro.props as { tools: Tool[]; live?: boolean };
+// defaultSort: which tab is active on load when the URL has no ?sort=. The list is rendered in the order passed in,
+// so /new (rendered newest first) passes 'new'; otherwise its 'Hot' tab looked active over a newest-first list.
+const { tools, live = false, defaultSort = 'hot' } = Astro.props as { tools: Tool[]; live?: boolean; defaultSort?: string };
+const SORTS = ['hot','buzz','new','top','rising'];
+const initial = SORTS.includes(defaultSort) ? defaultSort : 'hot';
 const weekAgo = Date.now() - 7 * 864e5;
 const latestDrop = getIssues()[0];
 const dropN = latestDrop?.prompts.length ?? 10;
 ---
 <div class="tabs" role="tablist">
-  {[['hot','Hot'],['buzz','🔥 Hype on X'],['new','New'],['top','Top'],['rising','Rising']].map(([s, l], i) => <button class:list={['tab', { on: i === 0 }]} role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-sort={s} data-track={`tab:${s}`}>{l}</button>)}
+  {[['hot','Hot'],['buzz','🔥 Hype on X'],['new','New'],['top','Top'],['rising','Rising']].map(([s, l]) => <button class:list={['tab', { on: s === initial }]} role="tab" aria-selected={s === initial ? 'true' : 'false'} data-sort={s} data-track={`tab:${s}`}>{l}</button>)}
 </div>
 <div class="feed" id="feed">{tools.map((t, i) => <>{live && i === 5 && <div class="feed-live" id="feed-live"><LiveStats/></div>}{i === 6 && <div class="feed-promo" id="feed-promo"><SubStrip place="feed" title="Like this list? Get it weekly" sub={`The hottest AI tools + ${dropN} legit prompts, every week. Free.`}/></div>}<ToolCard tool={t} isNew={new Date(t.addedAt).getTime() > weekAgo} /></>)}</div>
 <script>

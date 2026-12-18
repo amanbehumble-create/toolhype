@@ -426,5 +426,14 @@
   "nubase": "(Nubase OR url:nubase.ai OR \"nubase.ai\") -is:retweet",
   "flossplot": "(FlossPlot OR url:flossplot.com OR \"flossplot.com\") -is:retweet",
   "salesgym": "((SalesGym (sales OR objection OR objections OR Dana OR \"AI buyer\" OR \"AI coach\")) OR url:getsalesgym.com OR \"getsalesgym.com\") -is:retweet",
-  "cadenzova-spotlight": "((Cadenzova Spotlight) OR (Spotlight Cadenzova) OR url:spotlight.cadenzova.com OR \"spotlight.cadenzova.com\") -is:retweet"
+  "cadenzova-spotlight": "((Cadenzova Spotlight) OR (Spotlight Cadenzova) OR url:spotlight.cadenzova.com OR \"spotlight.cadenzova.com\") -is:retweet",
+  "mistral-5": "(\"Mistral 5\" OR \"mistral-5\" OR NemoChonks OR NemoChonk) -is:retweet",
+  "muse-realtime-voice": "(\"Muse Realtime Voice\" OR \"muse-realtime-voice\" OR \"Muse Realtime\") -is:retweet",
+  "inkling-interaction": "(\"Inkling Interaction\" OR \"Inkling Interactions\") -is:retweet",
+  "perplexity-for-engineering": "(\"Perplexity for Engineering\" OR \"Perplexity for Engineers\") -is:retweet",
+  "sum": "(sumtranscribe OR url:sumtranscribe.com OR \"sumtranscribe.com\") -is:retweet",
+  "vidmoat": "(Vidmoat OR url:vidmoat.com OR \"vidmoat.com\") -is:retweet",
+  "objectremover": "(url:objectremover.pro OR \"objectremover.pro\") -is:retweet",
+  "magicspeak": "(MagicSpeak OR url:magicspeak.app OR \"magicspeak.app\") -is:retweet",
+  "vamithreat": "(VamiThreat OR url:vamithreat.com OR \"vamithreat.com\") -is:retweet"
 }

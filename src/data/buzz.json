@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-12-17T01:21:40.611Z",
+ "computedAt": "2026-12-18T01:30:56.548Z",
  "method": "v1",
  "tools": {
   "inbox-zero": {
@@ -509,21 +509,21 @@
   "hyperframes": {
    "status": "live",
    "query": "(hyperframes OR url:hyperframes.dev OR \"heygen-com/hyperframes\") -is:retweet",
-   "mentions24h": 407,
-   "mentions7d": 2030,
-   "priorDailyAvg": 272.8,
-   "velocity": 1.49,
+   "mentions24h": 318,
+   "mentions7d": 2175,
+   "priorDailyAvg": 312.5,
+   "velocity": 1.02,
    "daily": [
-    168,
-    181,
+    178,
     180,
     303,
     351,
     440,
-    407
+    405,
+    318
    ],
    "peakDay": 440,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 25,
     "likes": 384,
@@ -531,16 +531,16 @@
     "replies": 46
    },
    "parts": {
-    "volume": 33.1,
-    "velocity": 7.2,
+    "volume": 33.4,
+    "velocity": 0.4,
     "engagement": 13.5
    },
-   "score": 54,
-   "label": "rising",
+   "score": 47,
+   "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-06T01:20:03.932Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "context-mode": {
    "status": "live",
@@ -1157,21 +1157,21 @@
   "chatgpt": {
    "status": "live",
    "query": "(chatgpt OR url:chatgpt.com) -is:retweet",
-   "mentions24h": 45959,
-   "mentions7d": 282743,
-   "priorDailyAvg": 39804.5,
-   "velocity": 1.15,
+   "mentions24h": 43622,
+   "mentions7d": 286743,
+   "priorDailyAvg": 40915.1,
+   "velocity": 1.07,
    "daily": [
-    37484,
-    36648,
+    34895,
     35925,
     34934,
     43068,
-    48725,
-    45959
+    48709,
+    45590,
+    43622
    ],
-   "peakDay": 48725,
-   "peakDaysAgo": 1,
+   "peakDay": 48709,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 23,
     "likes": 335,
@@ -1180,34 +1180,34 @@
    },
    "parts": {
     "volume": 50,
-    "velocity": 2.5,
+    "velocity": 1.2,
     "engagement": 13.1
    },
-   "score": 66,
+   "score": 64,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "claude": {
    "status": "live",
    "query": "(\"claude ai\" OR \"claude.ai\" OR @claudeai OR (claude anthropic)) -is:retweet",
-   "mentions24h": 9455,
-   "mentions7d": 61166,
-   "priorDailyAvg": 8692.9,
-   "velocity": 1.09,
+   "mentions24h": 10742,
+   "mentions7d": 59636,
+   "priorDailyAvg": 8228.4,
+   "velocity": 1.31,
    "daily": [
-    11470,
-    10783,
+    10039,
     6519,
     5970,
     8604,
     8365,
-    9455
+    9397,
+    10742
    ],
-   "peakDay": 11470,
-   "peakDaysAgo": 6,
+   "peakDay": 10742,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 25,
     "likes": 234,
@@ -1215,35 +1215,35 @@
     "replies": 9
    },
    "parts": {
-    "volume": 47.9,
-    "velocity": 1.6,
+    "volume": 47.8,
+    "velocity": 4.9,
     "engagement": 12.8
    },
-   "score": 62,
-   "label": "steady",
+   "score": 65,
+   "label": "rising",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gemini": {
    "status": "live",
    "query": "(\"google gemini\" OR \"gemini app\" OR @GeminiApp OR url:gemini.google.com) -is:retweet",
-   "mentions24h": 4386,
-   "mentions7d": 39692,
-   "priorDailyAvg": 5935.1,
-   "velocity": 0.74,
+   "mentions24h": 4190,
+   "mentions7d": 40298,
+   "priorDailyAvg": 6076.7,
+   "velocity": 0.69,
    "daily": [
-    3402,
-    3619,
+    3462,
     2974,
     14964,
     6662,
     3685,
-    4386
+    4361,
+    4190
    ],
    "peakDay": 14964,
-   "peakDaysAgo": 3,
+   "peakDaysAgo": 4,
    "sample": {
     "posts": 24,
     "likes": 15,
@@ -1251,7 +1251,7 @@
     "replies": 7
    },
    "parts": {
-    "volume": 46,
+    "volume": 46.1,
     "velocity": 0,
     "engagement": 7.6
    },
@@ -1260,26 +1260,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "grok": {
    "status": "live",
    "query": "(grok OR url:grok.com) -is:retweet -\"@grok is this true\" -is:reply",
-   "mentions24h": 41099,
-   "mentions7d": 356481,
-   "priorDailyAvg": 53017.1,
-   "velocity": 0.78,
+   "mentions24h": 45640,
+   "mentions7d": 350603,
+   "priorDailyAvg": 51322.6,
+   "velocity": 0.89,
    "daily": [
-    48617,
-    88200,
+    85841,
     51783,
     41954,
     43693,
-    41135,
-    41099
+    41132,
+    40560,
+    45640
    ],
-   "peakDay": 88200,
-   "peakDaysAgo": 5,
+   "peakDay": 85841,
+   "peakDaysAgo": 6,
    "sample": {
     "posts": 25,
     "likes": 30,
@@ -1296,26 +1296,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "perplexity": {
    "status": "live",
    "query": "(perplexity OR @perplexity_ai OR url:perplexity.ai) -is:retweet",
-   "mentions24h": 1841,
-   "mentions7d": 10630,
-   "priorDailyAvg": 1477.5,
-   "velocity": 1.25,
+   "mentions24h": 2434,
+   "mentions7d": 11824,
+   "priorDailyAvg": 1580.3,
+   "velocity": 1.54,
    "daily": [
-    1200,
-    1178,
+    1146,
     1166,
     1261,
     1785,
     2199,
-    1841
+    1833,
+    2434
    ],
-   "peakDay": 2199,
-   "peakDaysAgo": 1,
+   "peakDay": 2434,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 24,
     "likes": 97,
@@ -1323,16 +1323,16 @@
     "replies": 32
    },
    "parts": {
-    "volume": 40.3,
-    "velocity": 4,
+    "volume": 40.7,
+    "velocity": 7.8,
     "engagement": 12.5
    },
-   "score": 57,
-   "label": "steady",
+   "score": 61,
+   "label": "rising",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-11T01:25:06.913Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "cursor": {
    "status": "live",
@@ -1445,21 +1445,21 @@
   "claude-code": {
    "status": "live",
    "query": "(\"claude code\" OR claudecode) -is:retweet",
-   "mentions24h": 11232,
-   "mentions7d": 76937,
-   "priorDailyAvg": 11045.3,
-   "velocity": 1.02,
+   "mentions24h": 11337,
+   "mentions7d": 75453,
+   "priorDailyAvg": 10790.2,
+   "velocity": 1.05,
    "daily": [
-    12049,
-    11808,
+    11096,
     9084,
     9515,
     11551,
-    11698,
-    11232
+    11695,
+    11175,
+    11337
    ],
-   "peakDay": 12049,
-   "peakDaysAgo": 6,
+   "peakDay": 11695,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 25,
     "likes": 98,
@@ -1467,8 +1467,8 @@
     "replies": 17
    },
    "parts": {
-    "volume": 48.9,
-    "velocity": 0.4,
+    "volume": 48.8,
+    "velocity": 0.9,
     "engagement": 10.6
    },
    "score": 60,
@@ -1476,7 +1476,7 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "aider": {
    "status": "live",
@@ -1661,21 +1661,21 @@
   "n8n": {
    "status": "live",
    "query": "(n8n OR url:n8n.io) -is:retweet",
-   "mentions24h": 983,
-   "mentions7d": 5400,
-   "priorDailyAvg": 742.6,
-   "velocity": 1.32,
+   "mentions24h": 678,
+   "mentions7d": 5074,
+   "priorDailyAvg": 739.8,
+   "velocity": 0.92,
    "daily": [
+    769,
+    611,
+    674,
     754,
-    614,
-    572,
-    776,
-    864,
-    837,
-    983
+    836,
+    752,
+    678
    ],
-   "peakDay": 983,
-   "peakDaysAgo": 0,
+   "peakDay": 836,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 25,
     "likes": 9,
@@ -1683,16 +1683,16 @@
     "replies": 11
    },
    "parts": {
-    "volume": 37.3,
-    "velocity": 5,
+    "volume": 37.1,
+    "velocity": 0,
     "engagement": 7.9
    },
-   "score": 50,
-   "label": "rising",
+   "score": 45,
+   "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-06T01:20:03.932Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "zapier": {
    "status": "live",
@@ -1841,20 +1841,20 @@
   "midjourney": {
    "status": "live",
    "query": "(midjourney OR url:midjourney.com) -is:retweet",
-   "mentions24h": 1389,
-   "mentions7d": 14926,
-   "priorDailyAvg": 2275.6,
-   "velocity": 0.61,
+   "mentions24h": 1551,
+   "mentions7d": 12500,
+   "priorDailyAvg": 1842.6,
+   "velocity": 0.84,
    "daily": [
-    3821,
-    2732,
+    2581,
     1938,
     1612,
     1703,
     1731,
-    1389
+    1384,
+    1551
    ],
-   "peakDay": 3821,
+   "peakDay": 2581,
    "peakDaysAgo": 6,
    "sample": {
     "posts": 25,
@@ -1863,16 +1863,16 @@
     "replies": 19
    },
    "parts": {
-    "volume": 41.7,
+    "volume": 41,
     "velocity": 0,
     "engagement": 12.8
    },
-   "score": 55,
+   "score": 54,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "ideogram": {
    "status": "live",
@@ -1913,21 +1913,21 @@
   "canva": {
    "status": "live",
    "query": "(canva OR url:canva.com) -is:retweet",
-   "mentions24h": 5212,
-   "mentions7d": 35481,
-   "priorDailyAvg": 5088.4,
-   "velocity": 1.02,
+   "mentions24h": 4749,
+   "mentions7d": 34326,
+   "priorDailyAvg": 4977.5,
+   "velocity": 0.95,
    "daily": [
-    5447,
-    5497,
+    5216,
     4567,
     4442,
     5083,
-    5233,
-    5212
+    5220,
+    5049,
+    4749
    ],
-   "peakDay": 5497,
-   "peakDaysAgo": 5,
+   "peakDay": 5220,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 25,
     "likes": 243,
@@ -1935,8 +1935,8 @@
     "replies": 62
    },
    "parts": {
-    "volume": 45.5,
-    "velocity": 0.4,
+    "volume": 45.4,
+    "velocity": 0,
     "engagement": 14.5
    },
    "score": 60,
@@ -1944,26 +1944,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "figma": {
    "status": "live",
    "query": "(figma OR url:figma.com) -is:retweet -フィギュア -figure -figures -ねんどろいど -予約 -fate",
-   "mentions24h": 1797,
-   "mentions7d": 11362,
-   "priorDailyAvg": 1607.9,
-   "velocity": 1.12,
+   "mentions24h": 1718,
+   "mentions7d": 11116,
+   "priorDailyAvg": 1581.6,
+   "velocity": 1.09,
    "daily": [
-    1865,
-    1739,
+    1649,
     1390,
     1066,
     1612,
     1893,
-    1797
+    1788,
+    1718
    ],
    "peakDay": 1893,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 25,
     "likes": 150,
@@ -1971,16 +1971,16 @@
     "replies": 44
    },
    "parts": {
-    "volume": 40.6,
-    "velocity": 2,
+    "volume": 40.5,
+    "velocity": 1.6,
     "engagement": 12.1
    },
-   "score": 55,
+   "score": 54,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-11T01:25:06.913Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "runway": {
    "status": "live",
@@ -2057,21 +2057,21 @@
   "heygen": {
    "status": "live",
    "query": "(heygen OR url:heygen.com) -is:retweet",
-   "mentions24h": 1249,
-   "mentions7d": 7118,
-   "priorDailyAvg": 986.6,
-   "velocity": 1.27,
+   "mentions24h": 1654,
+   "mentions7d": 7718,
+   "priorDailyAvg": 1020.5,
+   "velocity": 1.62,
    "daily": [
-    1017,
-    1180,
+    1145,
     846,
     391,
     1003,
     1432,
-    1249
+    1247,
+    1654
    ],
-   "peakDay": 1432,
-   "peakDaysAgo": 1,
+   "peakDay": 1654,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 25,
     "likes": 2441,
@@ -2079,16 +2079,16 @@
     "replies": 1016
    },
    "parts": {
-    "volume": 38.5,
-    "velocity": 4.3,
+    "volume": 38.9,
+    "velocity": 8.7,
     "engagement": 19.2
    },
-   "score": 62,
-   "label": "steady",
+   "score": 67,
+   "label": "rising",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "synthesia": {
    "status": "live",
@@ -2165,21 +2165,21 @@
   "capcut": {
    "status": "live",
    "query": "(capcut OR url:capcut.com) -is:retweet",
-   "mentions24h": 6089,
-   "mentions7d": 38990,
-   "priorDailyAvg": 5530.8,
-   "velocity": 1.1,
+   "mentions24h": 4872,
+   "mentions7d": 37199,
+   "priorDailyAvg": 5440.3,
+   "velocity": 0.9,
    "daily": [
-    6163,
-    5517,
+    5202,
     5310,
     5918,
     4657,
-    5336,
-    6089
+    5323,
+    5917,
+    4872
    ],
-   "peakDay": 6163,
-   "peakDaysAgo": 6,
+   "peakDay": 5918,
+   "peakDaysAgo": 4,
    "sample": {
     "posts": 24,
     "likes": 217,
@@ -2187,35 +2187,35 @@
     "replies": 30
    },
    "parts": {
-    "volume": 45.9,
-    "velocity": 1.7,
+    "volume": 45.7,
+    "velocity": 0,
     "engagement": 13.6
    },
-   "score": 61,
+   "score": 59,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "elevenlabs": {
    "status": "live",
    "query": "(elevenlabs OR \"eleven labs\" OR url:elevenlabs.io) -is:retweet",
-   "mentions24h": 2261,
-   "mentions7d": 15178,
-   "priorDailyAvg": 2175.5,
-   "velocity": 1.04,
+   "mentions24h": 2182,
+   "mentions7d": 15005,
+   "priorDailyAvg": 2158,
+   "velocity": 1.01,
    "daily": [
-    2140,
-    2085,
-    2748,
-    2205,
+    2126,
     2013,
-    1726,
-    2261
+    1725,
+    2256,
+    2161,
+    2542,
+    2182
    ],
-   "peakDay": 2748,
-   "peakDaysAgo": 4,
+   "peakDay": 2542,
+   "peakDaysAgo": 1,
    "sample": {
     "posts": 25,
     "likes": 14,
@@ -2224,7 +2224,7 @@
    },
    "parts": {
     "volume": 41.8,
-    "velocity": 0.7,
+    "velocity": 0.2,
     "engagement": 7.7
    },
    "score": 50,
@@ -2232,25 +2232,25 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-11T01:25:06.913Z",
-   "computedAt": "2026-12-15T01:28:16.853Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "suno": {
    "status": "live",
    "query": "(\"suno ai\" OR @suno OR url:suno.com OR (suno song)) -is:retweet",
-   "mentions24h": 3270,
-   "mentions7d": 21640,
-   "priorDailyAvg": 3088.1,
-   "velocity": 1.06,
+   "mentions24h": 3464,
+   "mentions7d": 21911,
+   "priorDailyAvg": 3104.5,
+   "velocity": 1.12,
    "daily": [
-    2912,
-    3039,
+    2780,
     3133,
     3164,
     2984,
-    3138,
-    3270
+    3137,
+    3249,
+    3464
    ],
-   "peakDay": 3270,
+   "peakDay": 3464,
    "peakDaysAgo": 0,
    "sample": {
     "posts": 30,
@@ -2260,34 +2260,34 @@
    },
    "parts": {
     "volume": 43.4,
-    "velocity": 1.1,
+    "velocity": 2,
     "engagement": 21.1
    },
-   "score": 65,
+   "score": 67,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-25T13:55:41.319Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "notion": {
    "status": "live",
    "query": "((notion (ai OR app OR page OR pages OR template OR templates OR workspace OR agent OR agents OR database OR calendar OR mail OR mcp)) OR \"notion ai\" OR @NotionHQ OR url:notion.so OR url:notion.com) -is:retweet",
-   "mentions24h": 1460,
-   "mentions7d": 11356,
-   "priorDailyAvg": 1663.8,
-   "velocity": 0.88,
+   "mentions24h": 1143,
+   "mentions7d": 7274,
+   "priorDailyAvg": 1031.8,
+   "velocity": 1.11,
    "daily": [
-    1127,
-    918,
-    804,
-    1736,
-    3321,
-    1990,
-    1460
+    1104,
+    845,
+    751,
+    1057,
+    1023,
+    1351,
+    1143
    ],
-   "peakDay": 3321,
-   "peakDaysAgo": 2,
+   "peakDay": 1351,
+   "peakDaysAgo": 1,
    "sample": {
     "posts": 24,
     "likes": 50,
@@ -2295,8 +2295,8 @@
     "replies": 14
    },
    "parts": {
-    "volume": 40.6,
-    "velocity": 0,
+    "volume": 38.6,
+    "velocity": 1.9,
     "engagement": 10
    },
    "score": 51,
@@ -2304,7 +2304,7 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-10T01:19:20.771Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "granola": {
    "status": "live",
@@ -2489,21 +2489,21 @@
   "codex": {
    "status": "live",
    "query": "(\"openai codex\" OR \"codex cli\" OR \"codex app\" OR @OpenAIDevs codex OR url:chatgpt.com/codex) -is:retweet",
-   "mentions24h": 735,
-   "mentions7d": 4630,
-   "priorDailyAvg": 654.8,
-   "velocity": 1.12,
+   "mentions24h": 706,
+   "mentions7d": 4823,
+   "priorDailyAvg": 692.9,
+   "velocity": 1.02,
    "daily": [
-    481,
-    575,
+    548,
     777,
     620,
     765,
     677,
-    735
+    730,
+    706
    ],
    "peakDay": 777,
-   "peakDaysAgo": 4,
+   "peakDaysAgo": 5,
    "sample": {
     "posts": 27,
     "likes": 5140,
@@ -2511,16 +2511,16 @@
     "replies": 192
    },
    "parts": {
-    "volume": 36.7,
-    "velocity": 2,
+    "volume": 36.8,
+    "velocity": 0.4,
     "engagement": 19.3
    },
-   "score": 58,
+   "score": 57,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-25T13:55:41.319Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "mirror-mirror-ai": {
    "status": "live",
@@ -2885,21 +2885,21 @@
   "higgsfield": {
    "status": "live",
    "query": "(higgsfield OR @higgsfield_ai OR url:higgsfield.ai) -is:retweet",
-   "mentions24h": 7497,
-   "mentions7d": 52679,
-   "priorDailyAvg": 7595.3,
-   "velocity": 0.99,
+   "mentions24h": 9184,
+   "mentions7d": 54200,
+   "priorDailyAvg": 7575.8,
+   "velocity": 1.21,
    "daily": [
-    7439,
-    6447,
+    6247,
     7656,
     9075,
     6901,
     7664,
-    7497
+    7473,
+    9184
    ],
-   "peakDay": 9075,
-   "peakDaysAgo": 3,
+   "peakDay": 9184,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 23,
     "likes": 14,
@@ -2907,16 +2907,16 @@
     "replies": 3
    },
    "parts": {
-    "volume": 47.2,
-    "velocity": 0,
+    "volume": 47.3,
+    "velocity": 3.4,
     "engagement": 7.8
    },
-   "score": 55,
+   "score": 59,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "base44": {
    "status": "live",
@@ -4325,21 +4325,21 @@
   "claude-duet": {
    "status": "live",
    "query": "(\"Claude Duet\" OR ClaudeDuet OR url:claude.com/product/claude-duet) -is:retweet",
-   "mentions24h": 23,
-   "mentions7d": 53,
-   "priorDailyAvg": 5,
-   "velocity": 4.56,
+   "mentions24h": 19,
+   "mentions7d": 246,
+   "priorDailyAvg": 38.2,
+   "velocity": 0.5,
    "daily": [
-    3,
-    5,
-    2,
-    4,
-    7,
-    9,
-    23
+    86,
+    44,
+    25,
+    34,
+    20,
+    18,
+    19
    ],
-   "peakDay": 23,
-   "peakDaysAgo": 0,
+   "peakDay": 86,
+   "peakDaysAgo": 6,
    "sample": {
     "posts": 26,
     "likes": 1147,
@@ -4347,16 +4347,16 @@
     "replies": 73
    },
    "parts": {
-    "volume": 17.3,
-    "velocity": 17.3,
+    "volume": 23.9,
+    "velocity": 0,
     "engagement": 15.9
    },
-   "score": 50,
-   "label": "hype",
+   "score": 40,
+   "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-25T13:55:41.319Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "heal": {
    "status": "live",
@@ -4937,20 +4937,20 @@
   "kimi": {
    "status": "live",
    "query": "(\"Kimi K3.1\" OR \"Kimi K3\" OR url:kimi.com OR @Kimi_Moonshot) -is:retweet",
-   "mentions24h": 523,
-   "mentions7d": 4469,
-   "priorDailyAvg": 664.2,
-   "velocity": 0.79,
+   "mentions24h": 624,
+   "mentions7d": 4329,
+   "priorDailyAvg": 623.5,
+   "velocity": 1,
    "daily": [
-    623,
-    524,
-    833,
-    896,
-    575,
+    531,
     495,
-    523
+    521,
+    788,
+    642,
+    728,
+    624
    ],
-   "peakDay": 896,
+   "peakDay": 788,
    "peakDaysAgo": 3,
    "sample": {
     "posts": 25,
@@ -4959,16 +4959,16 @@
     "replies": 46
    },
    "parts": {
-    "volume": 36.5,
+    "volume": 36.4,
     "velocity": 0,
     "engagement": 14.1
    },
-   "score": 51,
+   "score": 50,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-11T01:25:06.913Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gemini-api-cli": {
    "status": "live",
@@ -8285,21 +8285,21 @@
   "claude-fable-5-2": {
    "status": "live",
    "query": "(\"fable 5.2\" OR \"claude-fable-5-2\" OR \"claude fable\") -is:retweet",
-   "mentions24h": 2096,
-   "mentions7d": 19161,
-   "priorDailyAvg": 2868.7,
-   "velocity": 0.73,
+   "mentions24h": 1873,
+   "mentions7d": 19225,
+   "priorDailyAvg": 2920.2,
+   "velocity": 0.64,
    "daily": [
-    1682,
-    3493,
+    3380,
     4928,
     2734,
     2323,
     1905,
-    2096
+    2082,
+    1873
    ],
    "peakDay": 4928,
-   "peakDaysAgo": 4,
+   "peakDaysAgo": 5,
    "sample": {
     "posts": 24,
     "likes": 193,
@@ -8316,26 +8316,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gemini-4-carbon": {
    "status": "live",
    "query": "(\"gemini 4 carbon\" OR \"gemini-4-carbon\" OR \"gemini carbon\") -is:retweet",
-   "mentions24h": 399,
-   "mentions7d": 2542,
-   "priorDailyAvg": 360.9,
-   "velocity": 1.11,
+   "mentions24h": 356,
+   "mentions7d": 2330,
+   "priorDailyAvg": 332.2,
+   "velocity": 1.07,
    "daily": [
-    400,
-    394,
-    478,
-    302,
+    285,
     290,
     279,
-    399
+    395,
+    366,
+    359,
+    356
    ],
-   "peakDay": 478,
-   "peakDaysAgo": 4,
+   "peakDay": 395,
+   "peakDaysAgo": 3,
    "sample": {
     "posts": 25,
     "likes": 401,
@@ -8343,34 +8343,34 @@
     "replies": 81
    },
    "parts": {
-    "volume": 34.1,
-    "velocity": 1.9,
+    "volume": 33.7,
+    "velocity": 1.2,
     "engagement": 14.1
    },
-   "score": 50,
+   "score": 49,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-12T01:17:09.804Z",
-   "computedAt": "2026-12-15T01:28:16.853Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "muse-ember": {
    "status": "live",
    "query": "(\"muse ember\" OR \"muse-ember\") -is:retweet",
-   "mentions24h": 330,
-   "mentions7d": 3107,
-   "priorDailyAvg": 466.8,
-   "velocity": 0.71,
+   "mentions24h": 249,
+   "mentions7d": 2446,
+   "priorDailyAvg": 369.7,
+   "velocity": 0.67,
    "daily": [
-    871,
-    553,
+    516,
     302,
     290,
     419,
     342,
-    330
+    328,
+    249
    ],
-   "peakDay": 871,
+   "peakDay": 516,
    "peakDaysAgo": 6,
    "sample": {
     "posts": 25,
@@ -8379,16 +8379,16 @@
     "replies": 189
    },
    "parts": {
-    "volume": 34.9,
+    "volume": 33.9,
     "velocity": 0,
     "engagement": 18
    },
-   "score": 53,
+   "score": 52,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-12T01:17:09.804Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "muxflow": {
    "status": "live",
@@ -9558,21 +9558,21 @@
   "gpt-6-2-astra": {
    "status": "live",
    "query": "(\"gpt-6.2 astra\" OR \"gpt-6.2-astra\" OR \"gpt 6.2 astra\" OR \"6.2 astra\") -is:retweet",
-   "mentions24h": 560,
-   "mentions7d": 11441,
-   "priorDailyAvg": 1829.1,
-   "velocity": 0.31,
+   "mentions24h": 585,
+   "mentions7d": 10276,
+   "priorDailyAvg": 1630.9,
+   "velocity": 0.36,
    "daily": [
-    1618,
-    3127,
+    2998,
     3211,
     1323,
     1001,
     601,
-    560
+    557,
+    585
    ],
    "peakDay": 3211,
-   "peakDaysAgo": 4,
+   "peakDaysAgo": 5,
    "sample": {
     "posts": 50,
     "likes": 58447,
@@ -9580,35 +9580,35 @@
     "replies": 2473
    },
    "parts": {
-    "volume": 40.6,
+    "volume": 40.1,
     "velocity": 0,
     "engagement": 24.3
    },
-   "score": 65,
+   "score": 64,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-25T13:55:41.319Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gpt-6-2-sol": {
    "status": "live",
    "query": "(\"gpt-6.2 sol\" OR \"gpt-6.2-sol\" OR \"gpt 6.2 sol\" OR \"6.2 sol\") -is:retweet",
-   "mentions24h": 682,
-   "mentions7d": 5303,
-   "priorDailyAvg": 776.8,
-   "velocity": 0.88,
+   "mentions24h": 664,
+   "mentions7d": 5438,
+   "priorDailyAvg": 803.4,
+   "velocity": 0.83,
    "daily": [
-    495,
-    676,
+    648,
     735,
     447,
     1383,
     885,
-    682
+    676,
+    664
    ],
    "peakDay": 1383,
-   "peakDaysAgo": 2,
+   "peakDaysAgo": 3,
    "sample": {
     "posts": 34,
     "likes": 33528,
@@ -9616,7 +9616,7 @@
     "replies": 5829
    },
    "parts": {
-    "volume": 37.2,
+    "volume": 37.4,
     "velocity": 0,
     "engagement": 23.6
    },
@@ -9625,7 +9625,7 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-25T13:55:41.319Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "kling-image-4": {
    "status": "live",
@@ -9954,21 +9954,21 @@
   "gemini-4-neon": {
    "status": "live",
    "query": "(\"gemini 4 neon\" OR \"gemini-4-neon\" OR \"gemini neon\") -is:retweet",
-   "mentions24h": 2079,
-   "mentions7d": 17833,
-   "priorDailyAvg": 2648.3,
-   "velocity": 0.79,
+   "mentions24h": 1921,
+   "mentions7d": 16846,
+   "priorDailyAvg": 2511.7,
+   "velocity": 0.76,
    "daily": [
-    2779,
-    2820,
+    2705,
     3137,
     2508,
     2489,
     2021,
-    2079
+    2065,
+    1921
    ],
    "peakDay": 3137,
-   "peakDaysAgo": 4,
+   "peakDaysAgo": 5,
    "sample": {
     "posts": 25,
     "likes": 654,
@@ -9976,16 +9976,16 @@
     "replies": 102
    },
    "parts": {
-    "volume": 42.5,
+    "volume": 42.3,
     "velocity": 0,
     "engagement": 15.1
    },
-   "score": 58,
+   "score": 57,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "genie-4": {
    "status": "live",
@@ -10710,21 +10710,21 @@
   "antigravity": {
    "status": "live",
    "query": "(@antigravity OR url:antigravity.google OR \"google antigravity\" OR (antigravity (agy OR gemini OR cli OR ide OR mcp OR quota OR windsurf))) -is:retweet",
-   "mentions24h": 2262,
-   "mentions7d": 19677,
-   "priorDailyAvg": 2932.4,
-   "velocity": 0.77,
+   "mentions24h": 2619,
+   "mentions7d": 16626,
+   "priorDailyAvg": 2357.3,
+   "velocity": 1.11,
    "daily": [
-    3767,
-    4562,
-    3271,
+    3056,
     1944,
     1857,
     2014,
-    2262
+    2248,
+    2888,
+    2619
    ],
-   "peakDay": 4562,
-   "peakDaysAgo": 5,
+   "peakDay": 3056,
+   "peakDaysAgo": 6,
    "sample": {
     "posts": 24,
     "likes": 21,
@@ -10732,16 +10732,16 @@
     "replies": 23
    },
    "parts": {
-    "volume": 42.9,
-    "velocity": 0,
+    "volume": 42.2,
+    "velocity": 1.9,
     "engagement": 9.3
    },
-   "score": 52,
+   "score": 53,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-11-26T01:24:04.026Z",
-   "computedAt": "2026-12-16T01:29:57.923Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "macswarm": {
    "status": "pending",
@@ -12478,21 +12478,21 @@
   "gemini-4-live": {
    "status": "live",
    "query": "(\"Gemini 4 Live\" OR \"Gemini 4 Live Translate\" OR \"gemini-4-live\") -is:retweet",
-   "mentions24h": 59,
-   "mentions7d": 1079,
-   "priorDailyAvg": 171.7,
-   "velocity": 0.34,
+   "mentions24h": 215,
+   "mentions7d": 962,
+   "priorDailyAvg": 125.7,
+   "velocity": 1.71,
    "daily": [
-    258,
-    198,
-    161,
-    180,
-    147,
+    136,
     76,
-    59
+    59,
+    124,
+    176,
+    176,
+    215
    ],
-   "peakDay": 258,
-   "peakDaysAgo": 6,
+   "peakDay": 215,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 25,
     "likes": 11700,
@@ -12500,16 +12500,16 @@
     "replies": 607
    },
    "parts": {
-    "volume": 30.3,
-    "velocity": 0,
+    "volume": 29.8,
+    "velocity": 9.7,
     "engagement": 21
    },
-   "score": 51,
-   "label": "steady",
+   "score": 60,
+   "label": "rising",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-04T01:35:19.287Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "hicreator": {
    "status": "live",
@@ -12851,21 +12851,21 @@
   "minimax-m4": {
    "status": "live",
    "query": "(minimax-m4 OR \"minimax m4\" OR #MiniMaxM4) -is:retweet",
-   "mentions24h": 887,
-   "mentions7d": 5597,
-   "priorDailyAvg": 793.3,
-   "velocity": 1.12,
+   "mentions24h": 312,
+   "mentions7d": 3784,
+   "priorDailyAvg": 584.3,
+   "velocity": 0.53,
    "daily": [
-    1176,
-    909,
-    852,
-    737,
+    705,
     512,
     524,
-    887
+    884,
+    576,
+    271,
+    312
    ],
-   "peakDay": 1176,
-   "peakDaysAgo": 6,
+   "peakDay": 884,
+   "peakDaysAgo": 3,
    "sample": {
     "posts": 25,
     "likes": 310,
@@ -12873,29 +12873,16 @@
     "replies": 36
    },
    "parts": {
-    "volume": 37.5,
-    "velocity": 2,
+    "volume": 35.8,
+    "velocity": 0,
     "engagement": 13.7
    },
-   "score": 53,
+   "score": 50,
    "label": "steady",
    "viral": false,
-   "topPosts": [
-    {
-     "id": "2130430652394946910",
-     "url": "https://x.com/CelestiaAiLab/status/2130430652394946910",
-     "author": "CelestiaAiLab",
-     "text": "MiniMax M4 is now live on @YouArtStudio.\n\n• 2.74 trillion parameters\n• 66B active parameters per token\n• Native multimodal capabilities\n• Text, image, and video in one model\n\nFrom cinematic storytelling to immersive…",
-     "created_at": "2026-12-08T22:33:43.000Z",
-     "likes": 236,
-     "reposts": 54,
-     "replies": 10,
-     "views": 2226,
-     "quotes": 0
-    }
-   ],
+   "topPosts": [],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-15T01:28:16.853Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "molmo-3": {
    "status": "live",
@@ -13310,20 +13297,20 @@
   "nano-banana-3": {
    "status": "live",
    "query": "(\"Nano Banana 3\" OR \"Nano Banana Pro 3\" OR \"nano-banana-3\") -is:retweet",
-   "mentions24h": 1087,
-   "mentions7d": 22051,
-   "priorDailyAvg": 3524.1,
-   "velocity": 0.31,
+   "mentions24h": 981,
+   "mentions7d": 15379,
+   "priorDailyAvg": 2423.1,
+   "velocity": 0.4,
    "daily": [
-    7352,
-    5368,
+    5069,
     2689,
     2426,
     1673,
     1456,
-    1087
+    1085,
+    981
    ],
-   "peakDay": 7352,
+   "peakDay": 5069,
    "peakDaysAgo": 6,
    "sample": {
     "posts": 24,
@@ -13332,16 +13319,16 @@
     "replies": 8
    },
    "parts": {
-    "volume": 43.4,
+    "volume": 41.9,
     "velocity": 0,
     "engagement": 9.6
    },
-   "score": 53,
+   "score": 52,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-09T01:23:43.234Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "cohere-transcribe-2": {
    "status": "live",
@@ -13407,20 +13394,20 @@
   "happywan": {
    "status": "live",
    "query": "(HappyWan OR \"Happy Wan\") -is:retweet",
-   "mentions24h": 2161,
-   "mentions7d": 22300,
-   "priorDailyAvg": 3385.5,
-   "velocity": 0.64,
+   "mentions24h": 2009,
+   "mentions7d": 18461,
+   "priorDailyAvg": 2768.7,
+   "velocity": 0.73,
    "daily": [
-    5677,
-    4324,
+    4162,
     2847,
     2624,
     2457,
     2210,
-    2161
+    2152,
+    2009
    ],
-   "peakDay": 5677,
+   "peakDay": 4162,
    "peakDaysAgo": 6,
    "sample": {
     "posts": 25,
@@ -13429,16 +13416,16 @@
     "replies": 88
    },
    "parts": {
-    "volume": 43.5,
+    "volume": 42.7,
     "velocity": 0,
     "engagement": 15.3
    },
-   "score": 59,
+   "score": 58,
    "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-09T01:23:43.234Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "web2labs-studio": {
    "status": "live",
@@ -13767,21 +13754,21 @@
   "gemini-transcribe-1": {
    "status": "live",
    "query": "(\"Gemini Transcribe 1\" OR \"Gemini Transcribe Live 1\" OR \"gemini-transcribe-1\" OR \"gemini-transcribe-live-1\") -is:retweet",
-   "mentions24h": 37,
-   "mentions7d": 2744,
-   "priorDailyAvg": 455.1,
-   "velocity": 0.08,
+   "mentions24h": 30,
+   "mentions7d": 2048,
+   "priorDailyAvg": 339.6,
+   "velocity": 0.09,
    "daily": [
-    607,
-    1246,
+    1127,
     411,
     222,
     157,
     64,
-    37
+    37,
+    30
    ],
-   "peakDay": 1246,
-   "peakDaysAgo": 5,
+   "peakDay": 1127,
+   "peakDaysAgo": 6,
    "sample": {
     "posts": 25,
     "likes": 6166,
@@ -13789,72 +13776,35 @@
     "replies": 380
    },
    "parts": {
-    "volume": 34.4,
+    "volume": 33.1,
     "velocity": 0,
-    "engagement": 19.6
+    "engagement": 19.5
    },
-   "score": 54,
-   "label": "hype",
-   "viral": true,
-   "topPosts": [
-    {
-     "id": "2131077945620086944",
-     "url": "https://x.com/sundarpichai/status/2131077945620086944",
-     "author": "sundarpichai",
-     "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying…",
-     "created_at": "2026-12-10T17:25:50.000Z",
-     "likes": 5398,
-     "reposts": 327,
-     "replies": 301,
-     "views": 337435,
-     "quotes": 143
-    },
-    {
-     "id": "2131086992570011924",
-     "url": "https://x.com/GoogleAIStudio/status/2131086992570011924",
-     "author": "GoogleAIStudio",
-     "text": "Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. https://t.co/0aBGQSRvD6",
-     "created_at": "2026-12-10T18:01:47.000Z",
-     "likes": 292,
-     "reposts": 27,
-     "replies": 26,
-     "views": 31881,
-     "quotes": 6
-    },
-    {
-     "id": "2131096601599033634",
-     "url": "https://x.com/ArtificialAnlys/status/2131096601599033634",
-     "author": "ArtificialAnlys",
-     "text": "Google’s new Gemini Transcribe Live 1 ranks #3 on our Streaming Speech to Text leaderboard, and Gemini Transcribe 1 ranks #9 on Speech to Text\n\n@GoogleAI has released two new Speech to Text models under a new naming…",
-     "created_at": "2026-12-10T18:39:58.000Z",
-     "likes": 146,
-     "reposts": 8,
-     "replies": 17,
-     "views": 16386,
-     "quotes": 6
-    }
-   ],
+   "score": 53,
+   "label": "steady",
+   "viral": false,
+   "topPosts": [],
    "sampleAsOf": "2026-12-11T01:17:47.799Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gemini-minis": {
    "status": "live",
    "query": "(\"Gemini minis\" OR \"Gemini mini\" OR \"team minis\" OR \"team mini\" Gemini OR \"personal minis\") -is:retweet",
-   "mentions24h": 63,
-   "mentions7d": 1338,
-   "priorDailyAvg": 214.6,
-   "velocity": 0.29,
+   "mentions24h": 9,
+   "mentions7d": 484,
+   "priorDailyAvg": 79.9,
+   "velocity": 0.11,
    "daily": [
-    0,
-    1,
-    400,
-    578,
-    207,
+    181,
     89,
-    63
+    63,
+    82,
+    36,
+    24,
+    9
    ],
-   "peakDay": 578,
-   "peakDaysAgo": 3,
+   "peakDay": 181,
+   "peakDaysAgo": 6,
    "sample": {
     "posts": 25,
     "likes": 205,
@@ -13862,33 +13812,56 @@
     "replies": 21
    },
    "parts": {
-    "volume": 31.3,
+    "volume": 26.9,
     "velocity": 0,
     "engagement": 12.3
    },
-   "score": 44,
+   "score": 39,
    "label": "steady",
    "viral": false,
-   "topPosts": [
-    {
-     "id": "2130700505307344900",
-     "url": "https://x.com/ReneFraga/status/2130700505307344900",
-     "author": "ReneFraga",
-     "text": "Seu próximo colega de trabalho pode ser um bonequinho colorido. \n\nO Google apresentou os Gemini Minis, agentes de IA com e-mail e Drive próprios para tarefas no Workspace. São dois tipos: Personal Minis, só seus, e Team…",
-     "created_at": "2026-12-09T16:26:01.000Z",
-     "likes": 100,
-     "reposts": 9,
-     "replies": 7,
-     "views": 8935,
-     "quotes": 2
-    }
-   ],
+   "topPosts": [],
    "sampleAsOf": "2026-12-11T01:17:47.799Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "openpond": {
    "status": "live",
    "query": "(url:openpond.ai OR \"openpond.ai\" OR @openpondai OR \"Ponder Training\" OR \"OpenPond AI\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "priorDailyAvg": 0.2,
+   "velocity": 0,
+   "daily": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 3,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 3,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-11T01:17:47.799Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "tonestave": {
+   "status": "live",
+   "query": "(ToneStave OR url:tonestave.com OR \"tonestave.com\") -is:retweet",
    "mentions24h": 0,
    "mentions7d": 0,
    "priorDailyAvg": 0,
@@ -13904,42 +13877,6 @@
    ],
    "peakDay": 0,
    "peakDaysAgo": 6,
-   "sample": {
-    "posts": 0,
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0
-   },
-   "parts": {
-    "volume": 0,
-    "velocity": 0,
-    "engagement": 0
-   },
-   "score": 0,
-   "label": "quiet",
-   "viral": false,
-   "topPosts": [],
-   "sampleAsOf": "2026-12-11T01:17:47.799Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
-  },
-  "tonestave": {
-   "status": "live",
-   "query": "(ToneStave OR url:tonestave.com OR \"tonestave.com\") -is:retweet",
-   "mentions24h": 0,
-   "mentions7d": 6,
-   "priorDailyAvg": 1,
-   "velocity": 0,
-   "daily": [
-    0,
-    0,
-    0,
-    3,
-    1,
-    2,
-    0
-   ],
-   "peakDay": 3,
-   "peakDaysAgo": 3,
    "sample": {
     "posts": 6,
     "likes": 1,
@@ -13947,20 +13884,56 @@
     "replies": 7
    },
    "parts": {
-    "volume": 8.5,
+    "volume": 0,
     "velocity": 0,
     "engagement": 6
    },
-   "score": 14,
+   "score": 6,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-11T01:17:47.799Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "pagepop": {
    "status": "live",
    "query": "(PagePop OR url:pagepop.ai OR \"pagepop.ai\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "priorDailyAvg": 0.2,
+   "velocity": 0,
+   "daily": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 5,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 3,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 3,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-11T01:17:47.799Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "work-address": {
+   "status": "live",
+   "query": "(\"Work Address\" (timetracker OR \"time tracking\" OR agents OR \"address.work\") OR url:address.work OR \"address.work\") -is:retweet",
    "mentions24h": 0,
    "mentions7d": 0,
    "priorDailyAvg": 0,
@@ -13977,58 +13950,22 @@
    "peakDay": 0,
    "peakDaysAgo": 6,
    "sample": {
-    "posts": 0,
-    "likes": 0,
-    "reposts": 0,
-    "replies": 0
-   },
-   "parts": {
-    "volume": 0,
-    "velocity": 0,
-    "engagement": 0
-   },
-   "score": 0,
-   "label": "quiet",
-   "viral": false,
-   "topPosts": [],
-   "sampleAsOf": "2026-12-11T01:17:47.799Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
-  },
-  "work-address": {
-   "status": "live",
-   "query": "(\"Work Address\" (timetracker OR \"time tracking\" OR agents OR \"address.work\") OR url:address.work OR \"address.work\") -is:retweet",
-   "mentions24h": 1,
-   "mentions7d": 19,
-   "priorDailyAvg": 3,
-   "velocity": 0.33,
-   "daily": [
-    8,
-    10,
-    0,
-    0,
-    0,
-    0,
-    1
-   ],
-   "peakDay": 10,
-   "peakDaysAgo": 5,
-   "sample": {
     "posts": 19,
     "likes": 1,
     "reposts": 0,
     "replies": 10
    },
    "parts": {
-    "volume": 13,
+    "volume": 0,
     "velocity": 0,
     "engagement": 6.7
    },
-   "score": 20,
+   "score": 7,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-11T01:17:47.799Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "ai-agent-check": {
    "status": "live",
@@ -14064,26 +14001,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-11T01:17:47.799Z",
-   "computedAt": "2026-12-11T01:17:47.799Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gpt-6-3-astra": {
    "status": "live",
    "query": "(\"gpt-6.3 astra\" OR \"gpt-6.3-astra\" OR \"gpt 6.3 astra\" OR \"6.3 astra\") -is:retweet",
-   "mentions24h": 13785,
-   "mentions7d": 122037,
-   "priorDailyAvg": 18197.6,
-   "velocity": 0.76,
+   "mentions24h": 11577,
+   "mentions7d": 130646,
+   "priorDailyAvg": 20038.3,
+   "velocity": 0.58,
    "daily": [
-    2740,
-    13406,
+    13291,
     34462,
     23988,
     20157,
     13499,
-    13785
+    13672,
+    11577
    ],
    "peakDay": 34462,
-   "peakDaysAgo": 4,
+   "peakDaysAgo": 5,
    "sample": {
     "posts": 25,
     "likes": 390,
@@ -14100,26 +14037,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:45.547Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "weaver": {
    "status": "live",
    "query": "(url:weaver.app OR \"weaver.app\" OR @weaver_app_X OR (Weaver (inbox OR email OR emails OR \"Learning Machine\"))) -is:retweet",
-   "mentions24h": 99,
-   "mentions7d": 333,
-   "priorDailyAvg": 39.4,
-   "velocity": 2.51,
+   "mentions24h": 6,
+   "mentions7d": 251,
+   "priorDailyAvg": 41.2,
+   "velocity": 0.15,
    "daily": [
-    26,
-    14,
-    44,
-    48,
     30,
     72,
-    99
+    99,
+    31,
+    9,
+    4,
+    6
    ],
    "peakDay": 99,
-   "peakDaysAgo": 0,
+   "peakDaysAgo": 4,
    "sample": {
     "posts": 25,
     "likes": 21,
@@ -14127,35 +14064,35 @@
     "replies": 15
    },
    "parts": {
-    "volume": 25.2,
-    "velocity": 16.6,
+    "volume": 24,
+    "velocity": 0,
     "engagement": 9.1
    },
-   "score": 51,
-   "label": "hype",
+   "score": 33,
+   "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:45.547Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "nico": {
    "status": "live",
    "query": "((Nico (\"desktop buddy\" OR nico.app OR Mac OR \"AI buddy\")) OR url:nico.app OR \"nico.app\") -is:retweet",
-   "mentions24h": 21,
-   "mentions7d": 138,
-   "priorDailyAvg": 19.7,
-   "velocity": 1.07,
+   "mentions24h": 6,
+   "mentions7d": 130,
+   "priorDailyAvg": 20.9,
+   "velocity": 0.29,
    "daily": [
-    6,
-    10,
-    13,
-    6,
-    63,
+    61,
     19,
-    21
+    21,
+    8,
+    5,
+    10,
+    6
    ],
-   "peakDay": 63,
-   "peakDaysAgo": 2,
+   "peakDay": 61,
+   "peakDaysAgo": 6,
    "sample": {
     "posts": 25,
     "likes": 194,
@@ -14163,11 +14100,11 @@
     "replies": 103
    },
    "parts": {
-    "volume": 21.4,
-    "velocity": 0.8,
+    "volume": 21.2,
+    "velocity": 0,
     "engagement": 14.2
    },
-   "score": 36,
+   "score": 35,
    "label": "steady",
    "viral": false,
    "topPosts": [
@@ -14197,25 +14134,25 @@
     }
    ],
    "sampleAsOf": "2026-12-14T01:27:45.547Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "softsync": {
    "status": "live",
    "query": "(SoftSync OR url:softsync.ai OR \"softsync.ai\") -is:retweet",
-   "mentions24h": 10,
-   "mentions7d": 12,
-   "priorDailyAvg": 0.3,
-   "velocity": 10,
+   "mentions24h": 48,
+   "mentions7d": 81,
+   "priorDailyAvg": 5.6,
+   "velocity": 8.64,
    "daily": [
     0,
-    0,
-    0,
     1,
-    0,
-    1,
-    10
+    10,
+    14,
+    4,
+    4,
+    48
    ],
-   "peakDay": 10,
+   "peakDay": 48,
    "peakDaysAgo": 0,
    "sample": {
     "posts": 14,
@@ -14224,31 +14161,31 @@
     "replies": 10
    },
    "parts": {
-    "volume": 11.1,
-    "velocity": 13,
+    "volume": 19.1,
+    "velocity": 21.1,
     "engagement": 8
    },
-   "score": 32,
-   "label": "rising",
+   "score": 48,
+   "label": "hype",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:45.547Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "relayme": {
    "status": "live",
    "query": "(RelayMe OR \"relayme.ai\" OR url:relayme.ai) -is:retweet",
    "mentions24h": 0,
-   "mentions7d": 4,
-   "priorDailyAvg": 0.7,
+   "mentions7d": 2,
+   "priorDailyAvg": 0.3,
    "velocity": 0,
    "daily": [
     1,
-    1,
-    1,
+    0,
+    0,
+    0,
     0,
     1,
-    0,
     0
    ],
    "peakDay": 1,
@@ -14260,35 +14197,35 @@
     "replies": 0
    },
    "parts": {
-    "volume": 7,
+    "volume": 4.8,
     "velocity": 0,
     "engagement": 4.5
    },
-   "score": 12,
+   "score": 9,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:45.547Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "cadenzova": {
    "status": "live",
    "query": "(Cadenzova OR url:cadenzova.com OR \"cadenzova.com\") -is:retweet",
-   "mentions24h": 2,
-   "mentions7d": 47,
-   "priorDailyAvg": 7.6,
-   "velocity": 0.26,
+   "mentions24h": 9,
+   "mentions7d": 39,
+   "priorDailyAvg": 5,
+   "velocity": 1.78,
    "daily": [
-    10,
-    14,
-    2,
-    9,
     6,
     4,
-    2
+    2,
+    7,
+    5,
+    6,
+    9
    ],
-   "peakDay": 14,
-   "peakDaysAgo": 5,
+   "peakDay": 9,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 25,
     "likes": 11,
@@ -14296,16 +14233,16 @@
     "replies": 10
    },
    "parts": {
-    "volume": 16.8,
-    "velocity": 0,
+    "volume": 16,
+    "velocity": 5.2,
     "engagement": 7.5
    },
-   "score": 24,
-   "label": "quiet",
+   "score": 29,
+   "label": "rising",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:45.547Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "trueip": {
    "status": "live",
@@ -14341,26 +14278,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:11.131Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "odexy": {
    "status": "live",
    "query": "(Odexy OR url:odexy.app OR \"odexy.app\") -is:retweet",
    "mentions24h": 0,
-   "mentions7d": 5,
-   "priorDailyAvg": 0.8,
+   "mentions7d": 3,
+   "priorDailyAvg": 0.5,
    "velocity": 0,
    "daily": [
-    1,
-    1,
-    0,
-    1,
     0,
     2,
+    0,
+    1,
+    0,
+    0,
     0
    ],
    "peakDay": 2,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 5,
    "sample": {
     "posts": 5,
     "likes": 0,
@@ -14368,16 +14305,16 @@
     "replies": 3
    },
    "parts": {
-    "volume": 7.8,
+    "volume": 6,
     "velocity": 0,
     "engagement": 4.2
    },
-   "score": 12,
+   "score": 10,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:45.547Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "lockie": {
    "status": "live",
@@ -14413,26 +14350,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-14T01:27:11.131Z",
-   "computedAt": "2026-12-14T01:27:45.547Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "skydive": {
    "status": "live",
    "query": "(Skydive (OpenAI OR ChatGPT OR \"computer use\" OR macOS OR Mac OR Altman OR desktop)) -is:retweet",
-   "mentions24h": 5708,
-   "mentions7d": 24243,
-   "priorDailyAvg": 3115.8,
-   "velocity": 1.83,
+   "mentions24h": 3276,
+   "mentions7d": 27489,
+   "priorDailyAvg": 4074.8,
+   "velocity": 0.8,
    "daily": [
-    1,
     0,
     0,
     0,
     4954,
-    13580,
-    5708
+    13578,
+    5681,
+    3276
    ],
-   "peakDay": 13580,
-   "peakDaysAgo": 1,
+   "peakDay": 13578,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 24,
     "likes": 87,
@@ -14440,35 +14377,35 @@
     "replies": 19
    },
    "parts": {
-    "volume": 43.8,
-    "velocity": 10.9,
+    "volume": 44.4,
+    "velocity": 0,
     "engagement": 10.7
    },
-   "score": 65,
-   "label": "rising",
+   "score": 55,
+   "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "deepseek-v4-1-flash-1214": {
    "status": "live",
    "query": "(\"DeepSeek V4.1 Flash\" OR \"DeepSeek-V4.1-Flash\" OR \"V4.1-Flash-1214\" OR \"V4.1 Flash\" OR \"DeepSeek V4.1\") -is:retweet",
-   "mentions24h": 3475,
-   "mentions7d": 20531,
-   "priorDailyAvg": 2867.2,
-   "velocity": 1.21,
+   "mentions24h": 2604,
+   "mentions7d": 21817,
+   "priorDailyAvg": 3233.4,
+   "velocity": 0.81,
    "daily": [
-    1237,
-    941,
+    880,
     767,
     893,
     6960,
-    6258,
-    3475
+    6257,
+    3456,
+    2604
    ],
    "peakDay": 6960,
-   "peakDaysAgo": 2,
+   "peakDaysAgo": 3,
    "sample": {
     "posts": 25,
     "likes": 736,
@@ -14476,11 +14413,11 @@
     "replies": 98
    },
    "parts": {
-    "volume": 43.1,
-    "velocity": 3.4,
+    "volume": 43.4,
+    "velocity": 0,
     "engagement": 15.3
    },
-   "score": 62,
+   "score": 59,
    "label": "steady",
    "viral": false,
    "topPosts": [
@@ -14522,26 +14459,26 @@
     }
    ],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gemini-agent": {
    "status": "live",
    "query": "((\"Gemini agent\" OR \"Gemini Agent\") -minis -Workspace) -is:retweet",
-   "mentions24h": 1234,
-   "mentions7d": 5884,
-   "priorDailyAvg": 781.7,
-   "velocity": 1.58,
+   "mentions24h": 967,
+   "mentions7d": 6403,
+   "priorDailyAvg": 914.8,
+   "velocity": 1.06,
    "daily": [
-    425,
-    188,
+    174,
     96,
     115,
     1348,
-    2478,
-    1234
+    2477,
+    1226,
+    967
    ],
-   "peakDay": 2478,
-   "peakDaysAgo": 1,
+   "peakDay": 2477,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 24,
     "likes": 86,
@@ -14549,35 +14486,35 @@
     "replies": 13
    },
    "parts": {
-    "volume": 37.7,
-    "velocity": 8.2,
+    "volume": 38.1,
+    "velocity": 1.1,
     "engagement": 10.6
    },
-   "score": 57,
-   "label": "rising",
+   "score": 50,
+   "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "kling-4-5-preview": {
    "status": "live",
    "query": "(\"Kling 4.5\" OR \"Kling 4.5 Preview\" OR \"Kling v4.5\") -is:retweet",
-   "mentions24h": 5750,
-   "mentions7d": 15874,
-   "priorDailyAvg": 1701.9,
-   "velocity": 3.38,
+   "mentions24h": 3445,
+   "mentions7d": 19285,
+   "priorDailyAvg": 2665.7,
+   "velocity": 1.29,
    "daily": [
-    1,
     344,
     634,
     485,
     2525,
     6135,
-    5750
+    5717,
+    3445
    ],
    "peakDay": 6135,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 24,
     "likes": 3317,
@@ -14585,12 +14522,12 @@
     "replies": 197
    },
    "parts": {
-    "volume": 42,
-    "velocity": 22,
+    "volume": 42.9,
+    "velocity": 4.6,
     "engagement": 18.6
    },
-   "score": 83,
-   "label": "hype",
+   "score": 66,
+   "label": "steady",
    "viral": false,
    "topPosts": [
     {
@@ -14631,26 +14568,26 @@
     }
    ],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "seed3d-3": {
    "status": "live",
    "query": "(\"Seed3D 3.0\" OR \"Seed3D 3\" OR Seed3D OR \"Seed 3D\") -is:retweet",
-   "mentions24h": 144,
-   "mentions7d": 425,
-   "priorDailyAvg": 47.2,
-   "velocity": 3.05,
+   "mentions24h": 104,
+   "mentions7d": 527,
+   "priorDailyAvg": 71.2,
+   "velocity": 1.46,
    "daily": [
-    2,
     1,
     1,
     0,
     97,
     180,
-    144
+    144,
+    104
    ],
    "peakDay": 180,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 25,
     "likes": 129,
@@ -14658,12 +14595,12 @@
     "replies": 25
    },
    "parts": {
-    "volume": 26.3,
-    "velocity": 20.1,
+    "volume": 27.2,
+    "velocity": 6.8,
     "engagement": 11.5
    },
-   "score": 58,
-   "label": "hype",
+   "score": 46,
+   "label": "rising",
    "viral": false,
    "topPosts": [
     {
@@ -14680,18 +14617,18 @@
     }
    ],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "ai-bridge": {
    "status": "live",
    "query": "((\"AI Bridge\" (Mac OR agents OR \"Claude Code\" OR Codex OR aibridge)) OR url:aibridge.sh OR \"aibridge.sh\") -is:retweet",
    "mentions24h": 0,
-   "mentions7d": 4,
-   "priorDailyAvg": 0.7,
+   "mentions7d": 2,
+   "priorDailyAvg": 0.3,
    "velocity": 0,
    "daily": [
-    1,
-    1,
+    0,
+    0,
     0,
     0,
     1,
@@ -14699,7 +14636,7 @@
     0
    ],
    "peakDay": 1,
-   "peakDaysAgo": 6,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 1,
     "likes": 2,
@@ -14707,30 +14644,30 @@
     "replies": 0
    },
    "parts": {
-    "volume": 7,
+    "volume": 4.8,
     "velocity": 0,
     "engagement": 2.4
    },
-   "score": 9,
+   "score": 7,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "notfair": {
    "status": "live",
    "query": "(url:notfair.co OR \"notfair.co\" OR (NotFair (MCP OR \"Google Ads\" OR \"Meta Ads\" OR Claude OR ChatGPT OR marketing OR PPC))) -is:retweet -#notfair",
    "mentions24h": 0,
-   "mentions7d": 5,
-   "priorDailyAvg": 0.8,
+   "mentions7d": 4,
+   "priorDailyAvg": 0.7,
    "velocity": 0,
    "daily": [
     1,
     1,
     1,
     1,
-    1,
+    0,
     0,
     0
    ],
@@ -14743,35 +14680,35 @@
     "replies": 5
    },
    "parts": {
-    "volume": 7.8,
+    "volume": 7,
     "velocity": 0,
     "engagement": 6.5
    },
-   "score": 14,
+   "score": 13,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-15T01:28:16.853Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "tabi": {
    "status": "live",
    "query": "(tabi.chat OR url:tabi.chat OR @tabi_chat OR \"Tabi AI\" OR (Tabi (нейросеть OR чат-бот OR \"AI чат\" OR \"бот для\" OR telegram OR chatbot))) -is:retweet -lang:tr",
-   "mentions24h": 0,
-   "mentions7d": 1,
+   "mentions24h": 2,
+   "mentions7d": 3,
    "priorDailyAvg": 0.2,
-   "velocity": 0,
+   "velocity": 2,
    "daily": [
-    0,
     1,
     0,
     0,
     0,
     0,
-    0
+    0,
+    2
    ],
-   "peakDay": 1,
-   "peakDaysAgo": 5,
+   "peakDay": 2,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 2,
     "likes": 3,
@@ -14779,35 +14716,35 @@
     "replies": 0
    },
    "parts": {
-    "volume": 3,
-    "velocity": 0,
+    "volume": 6,
+    "velocity": 3,
     "engagement": 3
    },
-   "score": 6,
+   "score": 12,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gemini-decision-2": {
    "status": "live",
    "query": "(\"Gemini Decision 2\" OR \"gemini-decision-2\" OR \"Gemini Decisions API\") -is:retweet",
-   "mentions24h": 1937,
-   "mentions7d": 2472,
-   "priorDailyAvg": 89.9,
-   "velocity": 21.54,
+   "mentions24h": 578,
+   "mentions7d": 3013,
+   "priorDailyAvg": 409.8,
+   "velocity": 1.41,
    "daily": [
-    30,
-    13,
+    11,
     6,
     10,
     20,
     456,
-    1937
+    1932,
+    578
    ],
-   "peakDay": 1937,
-   "peakDaysAgo": 0,
+   "peakDay": 1932,
+   "peakDaysAgo": 1,
    "sample": {
     "posts": 25,
     "likes": 2318,
@@ -14815,12 +14752,12 @@
     "replies": 107
    },
    "parts": {
-    "volume": 33.9,
-    "velocity": 25,
+    "volume": 34.8,
+    "velocity": 6.2,
     "engagement": 17.4
    },
-   "score": 76,
-   "label": "hype",
+   "score": 58,
+   "label": "rising",
    "viral": false,
    "topPosts": [
     {
@@ -14861,26 +14798,26 @@
     }
    ],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "lyria-4": {
    "status": "live",
    "query": "(\"Lyria 4\" OR \"Lyria4\" OR \"lyria-4\") -is:retweet",
-   "mentions24h": 2497,
-   "mentions7d": 3722,
-   "priorDailyAvg": 205.9,
-   "velocity": 12.13,
+   "mentions24h": 698,
+   "mentions7d": 4410,
+   "priorDailyAvg": 624.7,
+   "velocity": 1.12,
    "daily": [
-    1,
     0,
     0,
     0,
     1,
     1223,
-    2497
+    2488,
+    698
    ],
-   "peakDay": 2497,
-   "peakDaysAgo": 0,
+   "peakDay": 2488,
+   "peakDaysAgo": 1,
    "sample": {
     "posts": 25,
     "likes": 6,
@@ -14888,35 +14825,35 @@
     "replies": 5
    },
    "parts": {
-    "volume": 35.7,
-    "velocity": 25,
+    "volume": 36.4,
+    "velocity": 2,
     "engagement": 6.5
    },
-   "score": 67,
-   "label": "hype",
+   "score": 45,
+   "label": "steady",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "pixverse-v7": {
    "status": "live",
    "query": "(\"PixVerse V7\" OR \"PixVerse-V7\" OR PixVerseV7 OR \"Pixverse v7\") -is:retweet",
-   "mentions24h": 1752,
-   "mentions7d": 4126,
-   "priorDailyAvg": 399.1,
-   "velocity": 4.39,
+   "mentions24h": 912,
+   "mentions7d": 5029,
+   "priorDailyAvg": 692.9,
+   "velocity": 1.32,
    "daily": [
-    3,
     5,
     3,
     2,
     134,
     2227,
-    1752
+    1746,
+    912
    ],
    "peakDay": 2227,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 25,
     "likes": 104,
@@ -14924,16 +14861,16 @@
     "replies": 16
    },
    "parts": {
-    "volume": 36.2,
-    "velocity": 25,
+    "volume": 37,
+    "velocity": 5,
     "engagement": 11.2
    },
-   "score": 72,
-   "label": "hype",
+   "score": 53,
+   "label": "rising",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "pdf-translate": {
    "status": "live",
@@ -14969,7 +14906,7 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "shortsmonkey": {
    "status": "live",
@@ -15005,26 +14942,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "kunavo": {
    "status": "live",
    "query": "(Kunavo OR url:kunavo.com OR \"kunavo.com\") -is:retweet",
-   "mentions24h": 1,
+   "mentions24h": 0,
    "mentions7d": 7,
-   "priorDailyAvg": 1,
-   "velocity": 0.99,
+   "priorDailyAvg": 1.2,
+   "velocity": 0,
    "daily": [
-    0,
     0,
     1,
     1,
     1,
     3,
-    1
+    1,
+    0
    ],
    "peakDay": 3,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 6,
     "likes": 0,
@@ -15041,7 +14978,7 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "telo-health": {
    "status": "live",
@@ -15077,26 +15014,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "utobo-email": {
    "status": "live",
    "query": "(url:utobo.com OR \"utobo.com\" OR (utobo (email OR SMTP OR newsletter OR MCP OR inbox OR outreach))) -is:retweet",
-   "mentions24h": 1,
+   "mentions24h": 0,
    "mentions7d": 2,
-   "priorDailyAvg": 0.2,
-   "velocity": 1,
+   "priorDailyAvg": 0.3,
+   "velocity": 0,
    "daily": [
-    0,
     0,
     0,
     0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "peakDay": 1,
-   "peakDaysAgo": 2,
+   "peakDaysAgo": 3,
    "sample": {
     "posts": 1,
     "likes": 0,
@@ -15113,25 +15050,25 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-16T01:29:57.923Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "gemini-live-duplex-1": {
    "status": "live",
    "query": "(\"Gemini Live Duplex 1\" OR \"Gemini Live Duplex\" OR \"gemini-live-duplex-1\" OR \"Gemini Live 1\") -is:retweet",
-   "mentions24h": 685,
-   "mentions7d": 689,
-   "priorDailyAvg": 0.7,
-   "velocity": 685,
+   "mentions24h": 1968,
+   "mentions7d": 2653,
+   "priorDailyAvg": 115.3,
+   "velocity": 17.07,
    "daily": [
-    0,
     3,
     0,
     0,
     0,
     1,
-    685
+    681,
+    1968
    ],
-   "peakDay": 685,
+   "peakDay": 1968,
    "peakDaysAgo": 0,
    "sample": {
     "posts": 25,
@@ -15140,11 +15077,11 @@
     "replies": 33
    },
    "parts": {
-    "volume": 28.4,
+    "volume": 34.2,
     "velocity": 25,
     "engagement": 14.1
    },
-   "score": 67,
+   "score": 73,
    "label": "hype",
    "viral": false,
    "topPosts": [
@@ -15162,25 +15099,25 @@
     }
    ],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "muse-video-2": {
    "status": "live",
    "query": "(\"Muse Video 2\" OR \"Muse Image 2\" OR \"Muse Video2\" OR \"Muse Image2\") -is:retweet",
-   "mentions24h": 661,
-   "mentions7d": 662,
-   "priorDailyAvg": 0.2,
-   "velocity": 661,
+   "mentions24h": 8365,
+   "mentions7d": 9019,
+   "priorDailyAvg": 110.1,
+   "velocity": 76,
    "daily": [
-    0,
     0,
     1,
     0,
     0,
     0,
-    661
+    653,
+    8365
    ],
-   "peakDay": 661,
+   "peakDay": 8365,
    "peakDaysAgo": 0,
    "sample": {
     "posts": 25,
@@ -15189,11 +15126,11 @@
     "replies": 82
    },
    "parts": {
-    "volume": 28.2,
+    "volume": 39.6,
     "velocity": 25,
     "engagement": 16.4
    },
-   "score": 70,
+   "score": 81,
    "label": "hype",
    "viral": false,
    "topPosts": [
@@ -15235,26 +15172,26 @@
     }
    ],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "nemotron-3-5-decision": {
    "status": "live",
    "query": "(\"Nemotron 3.5 Decision\" OR \"Nemotron-3.5-Decision\" OR \"Nemotron 3.5 Decision 8B\") -is:retweet",
-   "mentions24h": 715,
-   "mentions7d": 991,
-   "priorDailyAvg": 46.4,
-   "velocity": 15.41,
+   "mentions24h": 320,
+   "mentions7d": 1308,
+   "priorDailyAvg": 166.3,
+   "velocity": 1.92,
    "daily": [
-    2,
     3,
     6,
     1,
     3,
     261,
-    715
+    714,
+    320
    ],
-   "peakDay": 715,
-   "peakDaysAgo": 0,
+   "peakDay": 714,
+   "peakDaysAgo": 1,
    "sample": {
     "posts": 25,
     "likes": 140,
@@ -15262,35 +15199,35 @@
     "replies": 6
    },
    "parts": {
-    "volume": 30,
-    "velocity": 25,
+    "volume": 31.2,
+    "velocity": 11.8,
     "engagement": 11.2
    },
-   "score": 66,
-   "label": "hype",
+   "score": 54,
+   "label": "rising",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "xcrop-mcp": {
    "status": "live",
    "query": "(XCROP OR url:xcrop.io OR \"xcrop.io\" OR @xcropio) -is:retweet",
-   "mentions24h": 0,
-   "mentions7d": 6,
-   "priorDailyAvg": 1,
-   "velocity": 0,
+   "mentions24h": 2,
+   "mentions7d": 7,
+   "priorDailyAvg": 0.8,
+   "velocity": 2,
    "daily": [
-    1,
     1,
     1,
     2,
     1,
     0,
-    0
+    0,
+    2
    ],
    "peakDay": 2,
-   "peakDaysAgo": 3,
+   "peakDaysAgo": 4,
    "sample": {
     "posts": 6,
     "likes": 64,
@@ -15298,35 +15235,35 @@
     "replies": 4
    },
    "parts": {
-    "volume": 8.5,
-    "velocity": 0,
+    "volume": 9,
+    "velocity": 3,
     "engagement": 9.6
    },
-   "score": 18,
+   "score": 22,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "nubase": {
    "status": "live",
    "query": "(Nubase OR url:nubase.ai OR \"nubase.ai\") -is:retweet",
-   "mentions24h": 0,
-   "mentions7d": 1,
+   "mentions24h": 1,
+   "mentions7d": 2,
    "priorDailyAvg": 0.2,
-   "velocity": 0,
+   "velocity": 1,
    "daily": [
     0,
     0,
     0,
     0,
-    0,
     1,
-    0
+    0,
+    1
    ],
    "peakDay": 1,
-   "peakDaysAgo": 1,
+   "peakDaysAgo": 2,
    "sample": {
     "posts": 1,
     "likes": 0,
@@ -15334,16 +15271,16 @@
     "replies": 1
    },
    "parts": {
-    "volume": 3,
+    "volume": 4.8,
     "velocity": 0,
     "engagement": 2.4
    },
-   "score": 5,
+   "score": 7,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "flossplot": {
    "status": "live",
@@ -15379,7 +15316,7 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "salesgym": {
    "status": "live",
@@ -15415,26 +15352,26 @@
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
   },
   "cadenzova-spotlight": {
    "status": "live",
    "query": "((Cadenzova Spotlight) OR (Spotlight Cadenzova) OR url:spotlight.cadenzova.com OR \"spotlight.cadenzova.com\") -is:retweet",
-   "mentions24h": 0,
-   "mentions7d": 3,
+   "mentions24h": 3,
+   "mentions7d": 6,
    "priorDailyAvg": 0.5,
-   "velocity": 0,
+   "velocity": 3,
    "daily": [
-    0,
     0,
     0,
     0,
     1,
     2,
-    0
+    0,
+    3
    ],
-   "peakDay": 2,
-   "peakDaysAgo": 1,
+   "peakDay": 3,
+   "peakDaysAgo": 0,
    "sample": {
     "posts": 3,
     "likes": 1,
@@ -15442,16 +15379,366 @@
     "replies": 1
    },
    "parts": {
-    "volume": 6,
-    "velocity": 0,
+    "volume": 8.5,
+    "velocity": 6,
     "engagement": 3
    },
-   "score": 9,
+   "score": 17,
    "label": "quiet",
    "viral": false,
    "topPosts": [],
    "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-17T01:21:40.611Z"
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "mistral-5": {
+   "status": "live",
+   "query": "(\"Mistral 5\" OR \"mistral-5\" OR NemoChonks OR NemoChonk) -is:retweet",
+   "mentions24h": 1650,
+   "mentions7d": 1654,
+   "priorDailyAvg": 0.7,
+   "velocity": 1650,
+   "daily": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    1650
+   ],
+   "peakDay": 1650,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 10,
+    "likes": 252,
+    "reposts": 18,
+    "replies": 27
+   },
+   "parts": {
+    "volume": 32.2,
+    "velocity": 25,
+    "engagement": 12.8
+   },
+   "score": 70,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2133594562773844200",
+     "url": "https://x.com/testingcatalog/status/2133594562773844200",
+     "author": "testingcatalog",
+     "text": "MISTRAL 🔥: NemoChonk models are now available on Mistral Vibe as Mistral 5 Flash and Mistral 5 Nano under Preview. \n\nLow, High, and Max effort levels are available. \n\nTesting time! 👀 https://t.co/pomBuy1flT…",
+     "created_at": "2026-12-17T16:05:58.000Z",
+     "likes": 149,
+     "reposts": 8,
+     "replies": 11,
+     "views": 9119,
+     "quotes": 1
+    }
+   ],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "muse-realtime-voice": {
+   "status": "live",
+   "query": "(\"Muse Realtime Voice\" OR \"muse-realtime-voice\" OR \"Muse Realtime\") -is:retweet",
+   "mentions24h": 199,
+   "mentions7d": 206,
+   "priorDailyAvg": 1.2,
+   "velocity": 168.92,
+   "daily": [
+    1,
+    0,
+    3,
+    3,
+    0,
+    0,
+    199
+   ],
+   "peakDay": 199,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 677,
+    "reposts": 54,
+    "replies": 65
+   },
+   "parts": {
+    "volume": 23.2,
+    "velocity": 25,
+    "engagement": 15.1
+   },
+   "score": 63,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2133626130967965841",
+     "url": "https://x.com/AIatMeta/status/2133626130967965841",
+     "author": "AIatMeta",
+     "text": "Muse Realtime Voice, the speech-to-speech system that powers voice in @Muse, is now available to developers via the Meta Model API.\n\nIt pairs a conversational voice model with a reasoning and agentic text backend. When…",
+     "created_at": "2026-12-17T18:11:25.000Z",
+     "likes": 479,
+     "reposts": 48,
+     "replies": 42,
+     "views": 29847,
+     "quotes": 37
+    }
+   ],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "inkling-interaction": {
+   "status": "live",
+   "query": "(\"Inkling Interaction\" OR \"Inkling Interactions\") -is:retweet",
+   "mentions24h": 114,
+   "mentions7d": 114,
+   "priorDailyAvg": 0,
+   "velocity": 114,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    114
+   ],
+   "peakDay": 114,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 458,
+    "reposts": 14,
+    "replies": 30
+   },
+   "parts": {
+    "volume": 20.6,
+    "velocity": 25,
+    "engagement": 13.7
+   },
+   "score": 59,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "perplexity-for-engineering": {
+   "status": "live",
+   "query": "(\"Perplexity for Engineering\" OR \"Perplexity for Engineers\") -is:retweet",
+   "mentions24h": 97,
+   "mentions7d": 97,
+   "priorDailyAvg": 0,
+   "velocity": 97,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    97
+   ],
+   "peakDay": 97,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 25,
+    "likes": 76,
+    "reposts": 6,
+    "replies": 8
+   },
+   "parts": {
+    "volume": 19.9,
+    "velocity": 24.9,
+    "engagement": 10.2
+   },
+   "score": 55,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "sum": {
+   "status": "live",
+   "query": "(sumtranscribe OR url:sumtranscribe.com OR \"sumtranscribe.com\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 1,
+   "priorDailyAvg": 0.2,
+   "velocity": 0,
+   "daily": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 1,
+    "likes": 15,
+    "reposts": 3,
+    "replies": 5
+   },
+   "parts": {
+    "volume": 3,
+    "velocity": 0,
+    "engagement": 7.7
+   },
+   "score": 11,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "vidmoat": {
+   "status": "live",
+   "query": "(Vidmoat OR url:vidmoat.com OR \"vidmoat.com\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 5,
+   "priorDailyAvg": 0.8,
+   "velocity": 0,
+   "daily": [
+    0,
+    1,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 4,
+   "peakDaysAgo": 3,
+   "sample": {
+    "posts": 5,
+    "likes": 9,
+    "reposts": 0,
+    "replies": 3
+   },
+   "parts": {
+    "volume": 7.8,
+    "velocity": 0,
+    "engagement": 6
+   },
+   "score": 14,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "objectremover": {
+   "status": "live",
+   "query": "(url:objectremover.pro OR \"objectremover.pro\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "magicspeak": {
+   "status": "live",
+   "query": "(MagicSpeak OR url:magicspeak.app OR \"magicspeak.app\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "vamithreat": {
+   "status": "live",
+   "query": "(VamiThreat OR url:vamithreat.com OR \"vamithreat.com\") -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-18T01:30:56.548Z",
+   "computedAt": "2026-12-18T01:30:56.548Z"
   }
  }
 }

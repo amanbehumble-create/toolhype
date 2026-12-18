@@ -12046,5 +12046,269 @@
       "updatedAt": null
     },
     "logo": "/logos/cadenzova-spotlight.png"
+  },
+  {
+    "slug": "mistral-5",
+    "name": "Mistral 5 (Nano and Flash)",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Preview of Mistral's new open-weight model family, the \"NemoChonks\", announced 17 Dec 2026 and built with NVIDIA as part of the Nemotron Coalition. Mistral 5 Nano has 95B total parameters (Mistral puts it at about 7B active; the model cards say 6.7B) and is meant to run on a single NVIDIA Hopper GPU. Mistral 5 Flash has 422B parameters with 24B active. Both are multimodal with a 1M-token context, and Mistral calls them preview releases with more improvements to come. Mistral says Flash matches recent DeepSeek, GLM and Qwen models at a smaller size, and that it solves 77% of its internal real-world coding tasks, up from 60% for Mistral Large 4. The weights use the Mistral Ecosystem Open-Weight 5 license, a modified MIT license: free to use and to test or benchmark, but commercial model hosts and very large companies need separate terms. API pricing at launch, per 1M tokens: Flash $0.21 input / $0.60 output, Nano $0.105 / $0.30, with cached input cheaper. The models are also on OpenRouter. Because these are previews, expect the weights and behavior to change.",
+    "useThisIf": "you want efficient open-weight models you can self-host or call through an API for coding and knowledge work, and you are fine running preview releases.",
+    "alternatives": [
+      "deepseek-v4-1-flash-1214",
+      "qwen4-max",
+      "kimi"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/mistral-5.png"
+  },
+  {
+    "slug": "muse-realtime-voice",
+    "name": "Muse Realtime Voice",
+    "url": "https://research.meta.ai/blog/muse-realtime-voice",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "agents"
+    ],
+    "pricing": "paid (API)",
+    "verdict": "Meta's speech-to-speech model for real-time voice agents, introduced 17 Dec 2026. It already powers voice in Muse and is now available to developers through the Meta Model API. Its main trick is asynchronous delegation: the conversation keeps going while a Muse text model or your own agent does the work in the background. Developers can steer which requests get delegated, how quickly the model answers after the user stops speaking, and its personality, speaking style, wording and voice, with more than 200 preset voices to choose from. It was trained with 70+ languages, but Meta says only 11 are extensively verified and recommends those for the initial release. Meta reports an Artificial Analysis Speech-to-Speech Index score of 87 at $1.41 per hour of input audio. Pricing checked 18 Dec 2026: $0.02 per minute of session time, counting silence, and work delegated to a text model is billed separately. This is a developer API, not a consumer app.",
+    "useThisIf": "you are building a voice agent and want low-latency speech-to-speech that can hand tasks to a backend model without pausing the conversation.",
+    "alternatives": [
+      "gemini-live-duplex-1",
+      "elevenlabs",
+      "muse-ember"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/muse-realtime-voice.png"
+  },
+  {
+    "slug": "inkling-interaction",
+    "name": "Inkling Interaction",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "agents",
+      "audio"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "Thinking Machines Lab's real-time interaction model, introduced 17 Dec 2026. It stays on and follows what you are seeing, saying and doing, so it can step in, wait or stay quiet as fits the moment, and it can split off separate streams for tasks such as searching, showing or building while it keeps talking with you. The demos include a tutor that corrects a student mid-problem, a clinical assistant that stays silent and takes notes until the clinician calls on it, live chart, 3D model and web page building, screen-share walkthroughs, and real-time tool calls that control a small robot. Anyone can try it in the Thinking Machines playground (playground.thinkingmachines.ai). The Interaction API, which adds your own tools, system prompt, backend model and longer sessions, is in preview with a small group of design partners, and developers can join a waitlist; MCP tool access is API-only. The company has not published pricing, and the demos use a preview version that may change.",
+    "useThisIf": "you want to try an always-on AI collaborator that watches, listens and talks in real time, and you don't need API access yet.",
+    "alternatives": [
+      "gemini-live-duplex-1",
+      "muse-realtime-voice",
+      "chatgpt"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/inkling-interaction.png"
+  },
+  {
+    "slug": "perplexity-for-engineering",
+    "name": "Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (in Perplexity Pro, Max and Enterprise plans)",
+    "verdict": "Perplexity's coding agent, launched 17 Dec 2026 in the Perplexity Mac app and the Perplexity CLI on macOS and Linux. Every task runs in the same harness, so you can pick a model for each task or switch to a model from another provider between two messages and keep the task history; two models can also pair up, one writing code and the other reviewing it. With Connected Devices, the agent's commands, edits and test runs can happen on your Mac, on another Mac or Linux machine such as a devbox or GPU server (existing SSH configs can be imported), or in Perplexity's cloud. Sessions keep going after you close your laptop if they run in the cloud or on a machine that stays on, and you can follow them and review diffs from the web, Slack, iOS or Android. Persistent agents called Teammates can take standing assignments. Perplexity says it scored 60.2 on the Artificial Analysis Coding Agent Index. Perplexity's help center says it is included in Pro, Max, and Enterprise plans that include Computer, uses your plan's Computer usage, and is still rolling out to some Enterprise organizations.",
+    "useThisIf": "you already pay for Perplexity and want a coding agent that can switch models mid-task and run work on your own machines, remote servers or the cloud.",
+    "alternatives": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/perplexity-for-engineering.png"
+  },
+  {
+    "slug": "sum",
+    "name": "Sum",
+    "url": "https://sumtranscribe.com/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Online audio and video transcription tool that turns recordings into editable transcripts with speaker labels and timestamps, plus AI summaries and subtitle exports. It also has pages for lecture notes, interview transcription, podcast transcripts and show notes, and converting M4A, MP3 or MP4 files to text, and it offers an MCP connection and apps. Pricing checked 18 Dec 2026 on sumtranscribe.com/pricing: the free tier needs no account and transcribes 1 file per day, up to 30 minutes and 20 MB per file. Sum Pro is $9.99 a month or $79.99 a year (about $6.67 a month) for 100 hours of transcription a month, batch upload of 10 files, and files up to 5 GB and 5 hours; when the 100 hours run out there are no overage fees, and you wait for the reset. The site notes that Sum Pro on the web is separate from a Sum app subscription, with its own allowance. A solid, simple choice for occasional transcripts, but the free tier is small.",
+    "useThisIf": "you need transcripts of lectures, interviews, podcasts or videos with speaker labels and summaries, and one free file a day is enough to try it.",
+    "alternatives": [
+      "transcript-dock",
+      "descript",
+      "cohere-transcribe-2"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/sum.png"
+  },
+  {
+    "slug": "vidmoat",
+    "name": "Vidmoat",
+    "url": "https://vidmoat.com/",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI video editor from Buzz Innovations Ltd with a full timeline and a built-in AI editing agent called Otto. You describe the edit and Otto cuts, captions and grades, and every change it makes stays editable by hand. It also offers storyboards that turn a brief into shots and then a first cut, generation of video, images, music and voice from a prompt, templates, one-tap effects, auto captions, silence and filler-word removal, AI voiceover and music, audio cleanup, reframing, motion tracking and color grading. You can send a clip to edit from Telegram, WhatsApp or Discord, turn a product page into a vertical ad, and use apps for phone, Mac and Windows. Pricing checked 18 Dec 2026 on vidmoat.com/pricing: Hobby is free forever with no card, but exports are limited to 720p with a watermark and end card. Creator is $19 a month ($15 a month billed yearly), Studio $49 ($39 yearly) and Studio Max $100, and new users get 5 days of Creator free with a code. Good if you want an agent to do the first cut, but plan on a paid tier for clean exports.",
+    "useThisIf": "you make shorts, clips or ads and want to describe the edit to an AI agent while keeping a real timeline to fix things yourself.",
+    "alternatives": [
+      "capcut",
+      "descript",
+      "opusclip"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/vidmoat.png"
+  },
+  {
+    "slug": "objectremover",
+    "name": "ObjectRemover",
+    "url": "https://objectremover.pro/",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "design"
+    ],
+    "pricing": "paid",
+    "verdict": "Browser tool that removes unwanted objects, people, logos, on-screen text or captions from videos with AI and fills in the background. You upload an MP4 or MOV clip and describe what to remove; captions and on-screen text can be removed without a prompt. Despite its submission describing photos as well, the site's upload box and FAQ accept only MP4 and MOV videos, so treat it as video-only. Pricing checked 18 Dec 2026 on objectremover.pro: eligible verified accounts get a free trial of 3 credits, which covers 3 seconds of video because processing costs 1 credit per second, and trial results are kept 7 days. Starter is $24.99 a month, with higher plans at $69.99 and $199.99 a month, and credit packs are also sold. There is a refund policy. It is a narrow, paid tool, so the trial is only enough to check quality on a very short clip.",
+    "useThisIf": "you need to erase a person, logo, watermark-like overlay or caption from a short video clip and are willing to pay per second of processing.",
+    "alternatives": [
+      "runway",
+      "capcut",
+      "videobgremover"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/objectremover.png"
+  },
+  {
+    "slug": "magicspeak",
+    "name": "MagicSpeak",
+    "url": "https://magicspeak.app/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "productivity",
+      "coding"
+    ],
+    "pricing": "freemium",
+    "verdict": "Speech-to-text app for Apple silicon Macs on macOS 14.4 or later. Press Fn, speak, and the text is typed into whatever text field has focus, including terminals and IDEs such as VS Code, Cursor and Ghostty. With the local 1.7B model downloaded, recognition runs offline and audio stays on the Mac; you can also use MagicSpeak Cloud or bring your own API keys. It adds meeting notes, bilingual live captions, and Voice Markup, which freezes the screen so you can circle UI issues or blur secrets while speaking and send the annotated task to a coding agent. Pricing checked 18 Dec 2026 on magicspeak.app: Free includes unlimited local models and your own keys, 30 minutes a month of cloud dictation and 15 minutes of cloud meeting notes; Pro is $99 a year and Max $199 a year (yearly billing shown, about 31% off monthly), and a 500-minute cloud top-up is $12. The download is a Developer ID-signed, notarized DMG. Caveats: there is no terms-of-service page on the site, and support is mainly through its Discord community. Mac only.",
+    "useThisIf": "you use an Apple silicon Mac and want free, offline dictation into any app, with optional meeting notes and voice-annotated screenshots for coding agents.",
+    "alternatives": [
+      "wispr-flow",
+      "hex-dictation",
+      "voice-cursor"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/magicspeak.png"
+  },
+  {
+    "slug": "vamithreat",
+    "name": "VamiThreat",
+    "url": "https://vamithreat.com/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "coding",
+      "agents"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "AI-assisted threat modeling platform from VamiSec GmbH, a German security company, for software, cloud and agentic AI systems. You describe an architecture in writing or import diagrams, and it turns them into editable data-flow diagrams with trust boundaries. It then identifies threats with STRIDE and, for agentic AI systems, the MAESTRO framework, classifies findings against the OWASP Top 10 lists, maps them to MITRE ATT&CK and ATLAS techniques, and helps prioritize fixes; exports and attack paths are included. It is aimed at security teams and developers rather than casual users, and the main call to action is booking a free 30-minute assessment or a demo. Checked 18 Dec 2026: no public pricing is listed, and the privacy policy is hosted on vamisec.com. Useful for teams that need structured threat models, including for AI agents, but expect a sales-led process.",
+    "useThisIf": "you are a developer or security team that needs threat models for an app, cloud system or AI agent mapped to STRIDE, MAESTRO, OWASP and MITRE.",
+    "alternatives": [
+      "nemotron-3-5-decision",
+      "kunavo"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-18",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/vamithreat.png"
   }
 ]

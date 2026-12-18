@@ -32,5 +32,5 @@ const ld = [listLd('New AI tools this week', tools), crumbsLd([['Home', '/'], ['
   <ul style="margin:0;padding-left:1.1rem">{newest.map((t) => <li><a href={`/tools/${t.slug}`}>{t.name}</a> <a class="chip c" href={`/c/${t.category}`} style="margin-left:.35rem;font-size:.7rem">c/{t.category}</a> <span class="muted">(added {t.addedAt}{SRC[t.source] && <> via {SRC[t.source]}</>})</span>: {t.useThisIf ? `use it if ${t.useThisIf}` : t.verdict}</li>)}</ul>
   <p class="muted" style="font-size:.75rem;margin:.5rem 0 0">Buzz scores updated {hkt(BUZZ_AT)}.</p>
 </div>}
-{tools.length ? <Feed tools={tools}/> : <p class="card">No new tools this week yet. The daily scan adds them here.</p>}</Shell>
+{tools.length ? <Feed tools={tools} defaultSort="new"/> : <p class="card">No new tools this week yet. The daily scan adds them here.</p>}</Shell>
 </Base>

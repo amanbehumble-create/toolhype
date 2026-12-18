@@ -151,7 +151,8 @@ const legacyWithFacts = (t: Tool): string => {
     const next = `${d} ${b}`.replace(/\s+/g, ' ').trim();
     if (next.length <= 160) { d = next; continue; }
     const room = 160 - d.length - 1;
-    if (room >= 40) d = `${d} ${b.slice(0, room).replace(/[\s,;:]+$/g, '').replace(/\s+\S*$/, '')}.`;
+    // A fact that doesn't fit whole is skipped instead of cut mid-phrase and closed with a period
+    // (for example "Use it if you want efficient open-weight models you can.").
     break;
   }
   return d;
@@ -184,7 +185,8 @@ const metaWithFacts = (t: Tool): string => {
     const next = `${d} ${b}`.replace(/\s+/g, ' ').trim();
     if (next.length <= 160) { d = next; continue; }
     const room = 160 - d.length - 1;
-    if (room >= 40) d = `${d} ${b.slice(0, room).replace(/[\s,;:]+$/g, '').replace(/\s+\S*$/, '')}.`;
+    // A fact that doesn't fit whole is skipped instead of cut mid-phrase and closed with a period
+    // (for example "Use it if you want efficient open-weight models you can.").
     break;
   }
   return d;

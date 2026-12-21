@@ -1,5 +1,5 @@
 {
- "computedAt": "2026-12-18T01:30:56.548Z",
+ "computedAt": "2026-12-21T01:22:19.011Z",
  "method": "v1",
  "tools": {
   "inbox-zero": {
@@ -15055,83 +15055,95 @@
   "gemini-live-duplex-1": {
    "status": "live",
    "query": "(\"Gemini Live Duplex 1\" OR \"Gemini Live Duplex\" OR \"gemini-live-duplex-1\" OR \"Gemini Live 1\") -is:retweet",
-   "mentions24h": 1968,
-   "mentions7d": 2653,
-   "priorDailyAvg": 115.3,
-   "velocity": 17.07,
+   "mentions24h": 151,
+   "mentions7d": 3797,
+   "priorDailyAvg": 613.1,
+   "velocity": 0.25,
    "daily": [
-    3,
-    0,
-    0,
     0,
     1,
     681,
-    1968
+    1962,
+    717,
+    285,
+    151
    ],
-   "peakDay": 1968,
-   "peakDaysAgo": 0,
+   "peakDay": 1962,
+   "peakDaysAgo": 3,
    "sample": {
-    "posts": 25,
-    "likes": 488,
-    "reposts": 28,
-    "replies": 33
+    "posts": 15,
+    "likes": 668,
+    "reposts": 40,
+    "replies": 49
    },
    "parts": {
-    "volume": 34.2,
-    "velocity": 25,
-    "engagement": 14.1
+    "volume": 35.8,
+    "velocity": 0,
+    "engagement": 14.8
    },
-   "score": 73,
-   "label": "hype",
+   "score": 51,
+   "label": "steady",
    "viral": false,
    "topPosts": [
     {
      "id": "2133291149771334036",
-     "url": "https://x.com/ArtificialAnlys/status/2133291149771334036",
+     "url": "https://x.com/i/status/2133291149771334036",
      "author": "ArtificialAnlys",
      "text": "Google's Gemini Live Duplex 1 (Medium) takes #1 on the Artificial Analysis Speech to Speech Index at 90.9, and Gemini Live 1 (High) ranks #3 at 89.6\n\n➤ Speech to Speech Index: Phonic 1.1 (High) sits between them at 90.2…",
      "created_at": "2026-12-16T20:00:19.000Z",
-     "likes": 288,
-     "reposts": 19,
-     "replies": 16,
-     "views": 20422,
-     "quotes": 7
+     "likes": 474,
+     "reposts": 30,
+     "replies": 27,
+     "views": 35047,
+     "quotes": 12
+    },
+    {
+     "id": "2133291432534495307",
+     "url": "https://x.com/i/status/2133291432534495307",
+     "author": "thorwebdev",
+     "text": "Today we're launching Gemini Live 1 and Gemini Live Duplex 1 on the new Live Interactions API, with native WebRTC streaming straight from browsers and mobile apps.\n\n- Gemini Live 1 (gemini-live-1): Production voice…",
+     "created_at": "2026-12-16T20:01:26.000Z",
+     "likes": 80,
+     "reposts": 7,
+     "replies": 18,
+     "views": 12042,
+     "quotes": 2
     }
    ],
-   "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-18T01:30:56.548Z"
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
   },
   "muse-video-2": {
    "status": "live",
    "query": "(\"Muse Video 2\" OR \"Muse Image 2\" OR \"Muse Video2\" OR \"Muse Image2\") -is:retweet",
-   "mentions24h": 8365,
-   "mentions7d": 9019,
-   "priorDailyAvg": 110.1,
-   "velocity": 76,
+   "mentions24h": 1020,
+   "mentions7d": 14785,
+   "priorDailyAvg": 2314.7,
+   "velocity": 0.44,
    "daily": [
-    0,
-    1,
-    0,
     0,
     0,
     653,
-    8365
+    8320,
+    3295,
+    1497,
+    1020
    ],
-   "peakDay": 8365,
-   "peakDaysAgo": 0,
+   "peakDay": 8320,
+   "peakDaysAgo": 3,
    "sample": {
-    "posts": 25,
-    "likes": 1171,
-    "reposts": 153,
-    "replies": 82
+    "posts": 15,
+    "likes": 204,
+    "reposts": 17,
+    "replies": 17
    },
    "parts": {
-    "volume": 39.6,
-    "velocity": 25,
-    "engagement": 16.4
+    "volume": 41.7,
+    "velocity": 0,
+    "engagement": 13.2
    },
-   "score": 81,
-   "label": "hype",
+   "score": 55,
+   "label": "steady",
    "viral": false,
    "topPosts": [
     {
@@ -15159,20 +15171,20 @@
      "quotes": 7
     },
     {
-     "id": "2133324528105456052",
-     "url": "https://x.com/FirstSquawk/status/2133324528105456052",
-     "author": "FirstSquawk",
-     "text": "META LAUNCHES MUSE VIDEO 2 AND MUSE IMAGE 2 MODELS: MUSE VIDEO 2 GENERATES CLIPS UP TO 30 SECONDS",
-     "created_at": "2026-12-16T22:12:57.000Z",
-     "likes": 26,
-     "reposts": 3,
-     "replies": 3,
-     "views": 18195,
+     "id": "2133491137604157545",
+     "url": "https://x.com/i/status/2133491137604157545",
+     "author": "StudioNoGimmick",
+     "text": "元絵をmuse image2で生成してmuse video2で動かす。\n連日いろんなツールがアップデートされるのでキャッチアップが追いつかない(*´ω｀*)\n嬉しい悲鳴ですな🐈‍⬛ https://t.co/3o7NzEvS4y",
+     "created_at": "2026-12-17T09:15:00.000Z",
+     "likes": 162,
+     "reposts": 13,
+     "replies": 5,
+     "views": 2349,
      "quotes": 0
     }
    ],
-   "sampleAsOf": "2026-12-17T01:21:40.611Z",
-   "computedAt": "2026-12-18T01:30:56.548Z"
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
   },
   "nemotron-3-5-decision": {
    "status": "live",
@@ -15393,34 +15405,34 @@
   "mistral-5": {
    "status": "live",
    "query": "(\"Mistral 5\" OR \"mistral-5\" OR NemoChonks OR NemoChonk) -is:retweet",
-   "mentions24h": 1650,
-   "mentions7d": 1654,
-   "priorDailyAvg": 0.7,
-   "velocity": 1650,
+   "mentions24h": 1442,
+   "mentions7d": 8595,
+   "priorDailyAvg": 1202.8,
+   "velocity": 1.2,
    "daily": [
     0,
     0,
-    1,
-    0,
-    0,
     3,
-    1650
+    1645,
+    3710,
+    1795,
+    1442
    ],
-   "peakDay": 1650,
-   "peakDaysAgo": 0,
+   "peakDay": 3710,
+   "peakDaysAgo": 2,
    "sample": {
-    "posts": 10,
-    "likes": 252,
-    "reposts": 18,
-    "replies": 27
+    "posts": 15,
+    "likes": 123,
+    "reposts": 14,
+    "replies": 19
    },
    "parts": {
-    "volume": 32.2,
-    "velocity": 25,
-    "engagement": 12.8
+    "volume": 39.3,
+    "velocity": 3.3,
+    "engagement": 11.6
    },
-   "score": 70,
-   "label": "hype",
+   "score": 54,
+   "label": "steady",
    "viral": false,
    "topPosts": [
     {
@@ -15436,8 +15448,8 @@
      "quotes": 1
     }
    ],
-   "sampleAsOf": "2026-12-18T01:30:56.548Z",
-   "computedAt": "2026-12-18T01:30:56.548Z"
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
   },
   "muse-realtime-voice": {
    "status": "live",
@@ -15739,6 +15751,380 @@
    "topPosts": [],
    "sampleAsOf": "2026-12-18T01:30:56.548Z",
    "computedAt": "2026-12-18T01:30:56.548Z"
+  },
+  "gemini-helium": {
+   "status": "live",
+   "query": "(\"Gemini Helium\" OR \"gemini-helium\") -is:retweet",
+   "mentions24h": 2457,
+   "mentions7d": 13624,
+   "priorDailyAvg": 1877.7,
+   "velocity": 1.31,
+   "daily": [
+    1,
+    0,
+    1,
+    208,
+    5153,
+    5804,
+    2457
+   ],
+   "peakDay": 5804,
+   "peakDaysAgo": 1,
+   "sample": {
+    "posts": 15,
+    "likes": 2502,
+    "reposts": 89,
+    "replies": 96
+   },
+   "parts": {
+    "volume": 41.3,
+    "velocity": 4.9,
+    "engagement": 17.5
+   },
+   "score": 64,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2133410351299588270",
+     "url": "https://x.com/i/status/2133410351299588270",
+     "author": "StatsWire",
+     "text": "🚨BREAKING: Gemini Helium has been spotted in today's Antigravity Insiders build.\n\n> gemini-helium-medium\n> Gemini Helium (Medium)\n\nHydrogen → Helium → Carbon → Neon → Titanium → Krypton. https://t.co/J1UbJi6g56",
+     "created_at": "2026-12-17T03:53:59.000Z",
+     "likes": 1751,
+     "reposts": 62,
+     "replies": 51,
+     "views": 172595,
+     "quotes": 60
+    },
+    {
+     "id": "2133426551094194549",
+     "url": "https://x.com/i/status/2133426551094194549",
+     "author": "theyashraj7",
+     "text": "🚨 BREAKING: Gemini Helium has appeared in today's Antigravity Insiders build!\n\nThe new model entries include:\n\n- \"gemini-helium-medium\"\n- Gemini Helium (Medium)\n\nGoogle's apparent model naming sequence keeps expanding:…",
+     "created_at": "2026-12-17T04:58:21.000Z",
+     "likes": 564,
+     "reposts": 17,
+     "replies": 20,
+     "views": 83327,
+     "quotes": 15
+    }
+   ],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "gpt-live-1-2": {
+   "status": "live",
+   "query": "(\"GPT-Live-1.2\" OR \"GPT Live 1.2\") -is:retweet",
+   "mentions24h": 1215,
+   "mentions7d": 6254,
+   "priorDailyAvg": 847.3,
+   "velocity": 1.43,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    1876,
+    3163,
+    1215
+   ],
+   "peakDay": 3163,
+   "peakDaysAgo": 1,
+   "sample": {
+    "posts": 15,
+    "likes": 47,
+    "reposts": 0,
+    "replies": 3
+   },
+   "parts": {
+    "volume": 38,
+    "velocity": 6.5,
+    "engagement": 8.7
+   },
+   "score": 53,
+   "label": "rising",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "fish-audio-realtime1-mini": {
+   "status": "live",
+   "query": "(\"Realtime1-Mini\" OR \"Realtime1 Mini\" OR (\"Fish Audio\" realtime)) -is:retweet",
+   "mentions24h": 19,
+   "mentions7d": 1148,
+   "priorDailyAvg": 189.8,
+   "velocity": 0.1,
+   "daily": [
+    818,
+    190,
+    66,
+    24,
+    20,
+    11,
+    19
+   ],
+   "peakDay": 818,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 15,
+    "likes": 1065,
+    "reposts": 119,
+    "replies": 203
+   },
+   "parts": {
+    "volume": 30.6,
+    "velocity": 0,
+    "engagement": 16.4
+   },
+   "score": 47,
+   "label": "steady",
+   "viral": false,
+   "topPosts": [
+    {
+     "id": "2132521805244219560",
+     "url": "https://x.com/i/status/2132521805244219560",
+     "author": "rissa_cao",
+     "text": "A year ago, we started with a single GPU in a living room.\n\nSince then, our team of 30 has released 13 models and reached 20M+ users.\n\nToday, we're releasing Realtime1 Mini: our 35B open-weight, full-duplex…",
+     "created_at": "2026-12-14T17:03:13.000Z",
+     "likes": 928,
+     "reposts": 105,
+     "replies": 189,
+     "views": 124904,
+     "quotes": 38
+    },
+    {
+     "id": "2132755301564637373",
+     "url": "https://x.com/i/status/2132755301564637373",
+     "author": "NielsRogge",
+     "text": "Fish Audio casually dropped a model on @huggingface which beats OpenAI’s realtime models on @ArtificialAnlys \n\n\"Realtime1-Mini-Thinker is the open-weight 35B-A3B speech-in, text-out reasoning model behind Fish Audio…",
+     "created_at": "2026-12-15T08:31:03.000Z",
+     "likes": 100,
+     "reposts": 9,
+     "replies": 6,
+     "views": 10828,
+     "quotes": 1
+    }
+   ],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "zizkadb": {
+   "status": "live",
+   "query": "(ZizkaDB OR url:db.zizka.ai) -is:retweet",
+   "mentions24h": 21,
+   "mentions7d": 37,
+   "priorDailyAvg": 2.7,
+   "velocity": 7.81,
+   "daily": [
+    1,
+    2,
+    3,
+    3,
+    1,
+    6,
+    21
+   ],
+   "peakDay": 21,
+   "peakDaysAgo": 0,
+   "sample": {
+    "posts": 15,
+    "likes": 7,
+    "reposts": 0,
+    "replies": 17
+   },
+   "parts": {
+    "volume": 15.8,
+    "velocity": 16.8,
+    "engagement": 8.1
+   },
+   "score": 41,
+   "label": "hype",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "skyvern": {
+   "status": "live",
+   "query": "(Skyvern OR url:skyvern.com OR \"Skyvern-AI/skyvern\") -is:retweet",
+   "mentions24h": 4,
+   "mentions7d": 35,
+   "priorDailyAvg": 5.2,
+   "velocity": 0.77,
+   "daily": [
+    4,
+    11,
+    5,
+    3,
+    4,
+    4,
+    4
+   ],
+   "peakDay": 11,
+   "peakDaysAgo": 5,
+   "sample": {
+    "posts": 15,
+    "likes": 8,
+    "reposts": 0,
+    "replies": 10
+   },
+   "parts": {
+    "volume": 15.6,
+    "velocity": 0,
+    "engagement": 7.3
+   },
+   "score": 23,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "starizon-ai": {
+   "status": "live",
+   "query": "(\"Starizon AI\" OR url:starizon.ai) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 3,
+   "priorDailyAvg": 0.5,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0
+   ],
+   "peakDay": 2,
+   "peakDaysAgo": 1,
+   "sample": {
+    "posts": 3,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 6,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 6,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "citehere": {
+   "status": "live",
+   "query": "(CiteHere OR url:citehere.com) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 2,
+   "priorDailyAvg": 0.3,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "peakDay": 1,
+   "peakDaysAgo": 3,
+   "sample": {
+    "posts": 2,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 4.8,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 5,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "renderalpha": {
+   "status": "live",
+   "query": "(RenderAlpha OR url:renderalpha.com) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 0,
+   "priorDailyAvg": 0,
+   "velocity": 0,
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "peakDay": 0,
+   "peakDaysAgo": 6,
+   "sample": {
+    "posts": 0,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 0,
+    "velocity": 0,
+    "engagement": 0
+   },
+   "score": 0,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
+  },
+  "octosift": {
+   "status": "live",
+   "query": "(Octosift OR url:octosift.com) -is:retweet",
+   "mentions24h": 0,
+   "mentions7d": 5,
+   "priorDailyAvg": 0.8,
+   "velocity": 0,
+   "daily": [
+    0,
+    2,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "peakDay": 2,
+   "peakDaysAgo": 5,
+   "sample": {
+    "posts": 5,
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0
+   },
+   "parts": {
+    "volume": 7.8,
+    "velocity": 0,
+    "engagement": 2.4
+   },
+   "score": 10,
+   "label": "quiet",
+   "viral": false,
+   "topPosts": [],
+   "sampleAsOf": "2026-12-21T01:22:19.011Z",
+   "computedAt": "2026-12-21T01:22:19.011Z"
   }
  }
 }

@@ -435,5 +435,14 @@
   "vidmoat": "(Vidmoat OR url:vidmoat.com OR \"vidmoat.com\") -is:retweet",
   "objectremover": "(url:objectremover.pro OR \"objectremover.pro\") -is:retweet",
   "magicspeak": "(MagicSpeak OR url:magicspeak.app OR \"magicspeak.app\") -is:retweet",
-  "vamithreat": "(VamiThreat OR url:vamithreat.com OR \"vamithreat.com\") -is:retweet"
+  "vamithreat": "(VamiThreat OR url:vamithreat.com OR \"vamithreat.com\") -is:retweet",
+  "gemini-helium": "(\"Gemini Helium\" OR \"gemini-helium\") -is:retweet",
+  "gpt-live-1-2": "(\"GPT-Live-1.2\" OR \"GPT Live 1.2\") -is:retweet",
+  "fish-audio-realtime1-mini": "(\"Realtime1-Mini\" OR \"Realtime1 Mini\" OR (\"Fish Audio\" realtime)) -is:retweet",
+  "zizkadb": "(ZizkaDB OR url:db.zizka.ai) -is:retweet",
+  "skyvern": "(Skyvern OR url:skyvern.com OR \"Skyvern-AI/skyvern\") -is:retweet",
+  "starizon-ai": "(\"Starizon AI\" OR url:starizon.ai) -is:retweet",
+  "citehere": "(CiteHere OR url:citehere.com) -is:retweet",
+  "renderalpha": "(RenderAlpha OR url:renderalpha.com) -is:retweet",
+  "octosift": "(Octosift OR url:octosift.com) -is:retweet"
 }

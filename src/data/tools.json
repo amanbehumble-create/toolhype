@@ -12310,5 +12310,260 @@
       "updatedAt": null
     },
     "logo": "/logos/vamithreat.png"
+  },
+  {
+    "slug": "gemini-helium",
+    "name": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Google's fast, lightweight AI model for high-volume workloads, launched 18 December 2026 as the successor to Gemini 4 Hydrogen. Rolling out across the Gemini app, Google AI Studio, the Gemini API, Antigravity, AI Mode in Search, and select Google Workspace features for Google AI Pro and Ultra subscribers. Built for low-latency, high-throughput tasks where frontier reasoning models are overkill. Checked 21 Dec 2026: free access is available in the Gemini app and AI Studio with paid API and Pro/Ultra tiers.",
+    "useThisIf": "you want Google's fastest lightweight Gemini model for high-volume API calls, quick chat tasks or Workspace workflows.",
+    "alternatives": [
+      "gemini-live-duplex-1",
+      "mistral-5"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gemini-helium.png"
+  },
+  {
+    "slug": "gpt-live-1-2",
+    "name": "GPT-Live-1.2",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "video",
+      "chat"
+    ],
+    "pricing": "paid",
+    "verdict": "OpenAI's upgraded full-duplex live voice, video and screen-sharing model, announced 18 December 2026. The main leap over GPT-Live-1.1 is knowing when not to interrupt: OpenAI reports 94% on Full-Duplex-Bench 1.5 for distinguishing speech directed at the model from background chatter and side conversations, up from 60% on 1.1. Useful for hands-free tutoring, live troubleshooting and real-time voice/video agents in noisy environments. Checked 21 Dec 2026: billed via OpenAI's realtime API and paid ChatGPT tiers.",
+    "useThisIf": "you are building or using a real-time voice and live-video assistant that needs to handle interruptions and noisy rooms cleanly.",
+    "alternatives": [
+      "gemini-live-duplex-1",
+      "muse-realtime-voice"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/gpt-live-1-2.png"
+  },
+  {
+    "slug": "fish-audio-realtime1-mini",
+    "name": "Fish Audio Realtime1-Mini",
+    "url": "https://fish.audio/realtime1-mini/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Open-weight full-duplex speech-to-speech voice agent model from Fish Audio (#4 on Product Hunt, 20 December 2026). Uses a 36B-parameter (3B active) architecture with a built-in turn detector to transcribe raw audio, respond directly, and trigger tool calls with 77 ms latency. Developers can run it locally on Apple Silicon or self-host it instead of paying per-minute closed voice APIs. Checked 21 Dec 2026: weights and technical report (arXiv 2612.21664) are public.",
+    "useThisIf": "you want an open-weight, low-latency full-duplex voice agent you can self-host or run locally with tool calling.",
+    "alternatives": [
+      "fish-audio",
+      "muse-realtime-voice"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/fish-audio-realtime1-mini.png"
+  },
+  {
+    "slug": "zizkadb",
+    "name": "ZizkaDB",
+    "url": "https://db.zizka.ai/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "open-source",
+    "verdict": "Open-source (AGPL-3.0, MIT MCP server) compliance database built specifically for AI agents in regulated industries (#1 on Product Hunt, 20 December 2026). Links every agent decision to its cause, checksums and hash-chains records so auditors can verify nothing was tampered with, and maps to EU AI Act, DORA and GDPR record-keeping requirements. Ships with MCP, Python, TypeScript and REST SDKs, and can be self-hosted, deployed in a VPC or run in EU cloud. Checked 21 Dec 2026: overkill for hobby bots, but directly solves auditability for enterprise agents.",
+    "useThisIf": "you deploy AI agents in finance, healthcare or EU-regulated teams and need tamper-evident audit trails.",
+    "alternatives": [
+      "nemotron-3-5-decision",
+      "vamithreat"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/zizkadb.png"
+  },
+  {
+    "slug": "skyvern",
+    "name": "Skyvern",
+    "url": "https://www.skyvern.com/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding",
+      "productivity"
+    ],
+    "pricing": "open-source",
+    "verdict": "Open-source AI browser automation agent (GitHub: Skyvern-AI/skyvern) that logs into websites, fills out complex forms, solves CAPTCHAs and downloads files using LLMs and computer vision instead of brittle CSS selectors. Built for operational workflows like invoice retrieval, procurement portals and form submissions across sites that lack APIs. Checked 21 Dec 2026: self-hostable open-source core, plus managed cloud plans with a 14-day free trial (Hobby $29/mo for 30,000 credits, Pro $149/mo for 150,000 credits with 2FA/1Password support, and Enterprise).",
+    "useThisIf": "you need an open-source or managed AI agent to automate logins, forms and downloads on websites without APIs.",
+    "alternatives": [
+      "tabstack",
+      "starizon-ai"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/skyvern.png"
+  },
+  {
+    "slug": "starizon-ai",
+    "name": "Starizon AI",
+    "url": "https://starizon.ai/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Chrome extension AI agent that works directly across your open tabs, bookmarks, saved Knowledge Base, connected apps and MCP tools. You can ask it to group tabs, extract research into notes, schedule recurring web monitors, or fill forms on sites where you are already signed in. Checked 21 Dec 2026: Free tier includes 200,000 one-time signup credits with no card required (2 active schedules and 2 monitors); paid Basic plan starts at $8/mo for 3.6M monthly credits.",
+    "useThisIf": "you want a Chrome-native AI agent that organizes tabs, saves web research and automates tasks in your signed-in browser.",
+    "alternatives": [
+      "skyvern",
+      "tabstack"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/starizon-ai.png"
+  },
+  {
+    "slug": "citehere",
+    "name": "CiteHere",
+    "url": "https://citehere.com/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI market research, SEO and GEO (AI visibility) tool that compares search demand, competitor rankings and brand citations across Google, ChatGPT, Perplexity, Gemini, Claude, Amazon, TikTok Shop, Reddit and YouTube in one report. Also includes 35 free browser SEO/GEO utilities, a 12-page technical audit and MCP/REST API access. Checked 21 Dec 2026: free forever for technical audits and browser tools (plus 3 free AI assistant replies), then pay-as-you-go via Stripe top-ups from $0.02/call with no monthly subscription required.",
+    "useThisIf": "you are a marketer or founder checking how your brand and competitors appear in both Google and AI search answers without a monthly lock-in.",
+    "alternatives": [
+      "citedby",
+      "octosift"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/citehere.png"
+  },
+  {
+    "slug": "renderalpha",
+    "name": "RenderAlpha",
+    "url": "https://renderalpha.com/",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "design"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser-based AI video background remover focused on exporting real alpha-channel transparency — WebM (VP9, up to 60s at 1080p) for web/OBS and ProRes 4444 (.mov, up to 10s) for Premiere, Final Cut, DaVinci Resolve and After Effects — without needing a green screen. Uploads auto-delete after 24 hours. Checked 21 Dec 2026: 5 free signup credits (5 seconds of unwatermarked Standard export, no card needed); paid credit packs start at $9.99 (1 credit/s Standard, 2 credits/s Pro).",
+    "useThisIf": "you need clean transparent-background video exports in WebM or ProRes 4444 for motion design, overlays or OBS without a green screen.",
+    "alternatives": [
+      "objectremover",
+      "vidmoat"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/renderalpha.png"
+  },
+  {
+    "slug": "octosift",
+    "name": "Octosift",
+    "url": "https://www.octosift.com/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "paid ($99–$149/mo, 7-day free trial)",
+    "verdict": "Reddit marketing agent that monitors subreddits for buyers asking for products like yours, scores threads for fit, checks subreddit rules, and drafts replies in your brand voice to earn both direct leads and AI search citations. Checked 21 Dec 2026: 7-day free trial, then Pro at $99/mo (watches 10 subreddits, 300 drafted replies/mo that you review and post manually) or Autopilot at $149/mo (automated posting, DM follow-ups and karma warm-up). Manual Pro mode is far safer than full Autopilot given Reddit's strict anti-spam enforcement.",
+    "useThisIf": "you are a SaaS or ecommerce founder who wants to spot high-intent Reddit threads and draft helpful replies for leads and AI visibility.",
+    "alternatives": [
+      "citehere",
+      "citedby"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-21",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/octosift.png"
   }
 ]

@@ -1,0 +1,116 @@
+{
+ "week": "2026-w51",
+ "computedAt": "2026-12-18T01:30:56.548Z",
+ "rows": [
+  {
+   "slug": "muse-video-2",
+   "name": "Muse Video 2",
+   "score": 81,
+   "mentions7d": 9019,
+   "mentions24h": 8365,
+   "velocity": 76,
+   "label": "hype",
+   "verdict": "Meta's newest video generation model, introduced 16 Dec 2026 alongside Muse Image 2, its newest image model. Muse Video 2 makes clips up to 30 seconds long with audio synchronized to the action, and can use images, video or audio as references. In Muse it can extend a clip while carrying forward the motion, lighting and sound, keep characters and style consistent from a reference when you ask for a new scene, and let you pick a keyframe and say what to change at that timestamp; for longer stories Muse can make clips for several scenes and join them. Muse Image 2 improves realism and text in generated and edited images. The models power creation in Muse and Meta AI, new effects on Instagram and in Edits, and image creation in Meta AI on WhatsApp and Messenger, and developers can use them through the Meta Model API and Muse Code. Pricing checked 17 Dec 2026 on research.meta.ai/blog/muse-video2-and-image2: Muse Video 2 is $0.08 per second of input and output video, and Muse Image 2 is $0.01 per image. Consumer pricing inside Meta's apps is not listed there.",
+   "why": "9,019 X posts in 7 days (8365 in the last 24h, 76x velocity); top post by @AIatMeta got 705 likes."
+  },
+  {
+   "slug": "gemini-live-duplex-1",
+   "name": "Gemini Live Duplex 1",
+   "score": 73,
+   "mentions7d": 2653,
+   "mentions24h": 1968,
+   "velocity": 17.07,
+   "label": "hype",
+   "verdict": "Google DeepMind's first full-duplex voice model, announced 16 Dec 2026 together with Gemini Live 1, the upgrade to its production real-time dialogue model. Duplex 1 can listen, speak and watch your camera or screen at the same time, so you can think out loud, drop in a quick \"mm-hmm\" or interrupt without the rigid turn-taking of earlier voice AI, and it can chime in itself to flag a mistake or push back in a debate. It is mainly optimized for English and supports 2,000+ voices. Google says it debuts at #1 on the Artificial Analysis Speech-to-Speech Index; Gemini Live 1 is #3 and powers the updated Gemini Live in the Gemini app on mobile, across 70+ languages. Both can be tried in Google AI Studio and used through the Live Interactions API. Pricing checked 17 Dec 2026 on ai.google.dev/gemini-api/docs/pricing: both are on the free tier (free of charge, content used to improve Google's products). On the paid tier Duplex 1 is billed by session time, $0.09 per minute of audio or $0.105 per minute with video at 1 FPS, plus thinking tokens; Gemini Live 1 is billed per token ($3.00 per 1M audio input tokens or $0.005/min, $12.00 per 1M audio output tokens or $0.018/min). Every audio stream carries a SynthID watermark.",
+   "why": "2,653 X posts in 7 days (1968 in the last 24h, 17.07x velocity); top post by @ArtificialAnlys got 288 likes."
+  },
+  {
+   "slug": "mistral-5",
+   "name": "Mistral 5 (Nano and Flash)",
+   "score": 70,
+   "mentions7d": 1654,
+   "mentions24h": 1650,
+   "velocity": 1650,
+   "label": "hype",
+   "verdict": "Preview of Mistral's new open-weight model family, the \"NemoChonks\", announced 17 Dec 2026 and built with NVIDIA as part of the Nemotron Coalition. Mistral 5 Nano has 95B total parameters (Mistral puts it at about 7B active; the model cards say 6.7B) and is meant to run on a single NVIDIA Hopper GPU. Mistral 5 Flash has 422B parameters with 24B active. Both are multimodal with a 1M-token context, and Mistral calls them preview releases with more improvements to come. Mistral says Flash matches recent DeepSeek, GLM and Qwen models at a smaller size, and that it solves 77% of its internal real-world coding tasks, up from 60% for Mistral Large 4. The weights use the Mistral Ecosystem Open-Weight 5 license, a modified MIT license: free to use and to test or benchmark, but commercial model hosts and very large companies need separate terms. API pricing at launch, per 1M tokens: Flash $0.21 input / $0.60 output, Nano $0.105 / $0.30, with cached input cheaper. The models are also on OpenRouter. Because these are previews, expect the weights and behavior to change.",
+   "why": "1,654 X posts in 7 days (1650 in the last 24h, 1650x velocity); top post by @testingcatalog got 149 likes."
+  },
+  {
+   "slug": "heygen",
+   "name": "HeyGen",
+   "score": 67,
+   "mentions7d": 7718,
+   "mentions24h": 1654,
+   "velocity": 1.62,
+   "label": "rising",
+   "verdict": "AI avatars and video translation for talking-head content.",
+   "why": "7,718 X posts in 7 days (1654 in the last 24h, 1.62x velocity)."
+  },
+  {
+   "slug": "suno",
+   "name": "Suno",
+   "score": 67,
+   "mentions7d": 21911,
+   "mentions24h": 3464,
+   "velocity": 1.12,
+   "label": "steady",
+   "verdict": "Make full songs with vocals and lyrics from a text prompt, in the browser or the iOS and Android apps. The newest model is v6 (fuller vocals, tighter arrangements), and beyond one-shot songs you can remix, split stems, sing with your own recorded voice and train custom models on your recordings; Premier adds Suno Studio, a browser DAW with MIDI and effects. Free gives 50 credits a day on the free models, but no song downloads, no commercial rights and no stem separation. Pro is $10/mo ($8 billed yearly) for 2,500 credits, 20 downloads a month and commercial use; Premier is $30/mo ($24 yearly) for 10,000 credits and 60 downloads. Subscription credits do not roll over. Read the commercial-use terms before releasing songs, and don't prompt for real artists' voices.",
+   "why": "21,911 X posts in 7 days (3464 in the last 24h, 1.12x velocity)."
+  },
+  {
+   "slug": "kling-4-5-preview",
+   "name": "Kling 4.5 Preview",
+   "score": 66,
+   "mentions7d": 19285,
+   "mentions24h": 3445,
+   "velocity": 1.29,
+   "label": "steady",
+   "verdict": "Kling AI's preview of its next video model, released 14 Dec 2026 to subscribers on the Kling website and through MCP, with API access for select enterprise customers and developers. It generates up to 45 seconds of video in a single pass from text or an image, with lengths from 3 to 45 seconds and aspect ratios from 21:9 to 9:16. Kling highlights better motion and camera control, more nuanced character performances, and upgraded dialogue, music and sound effects in more than 18 languages. A new Draft Mode makes a lower-cost 480p draft so you can test an idea before rendering the final 1080p video. It is a preview ahead of the full Kling 4.5 release, and it is not in the mobile app yet. Access needs a paid Kling subscription; Kling has not published separate credit pricing for the preview. Through fal, 1080p is listed at $0.197 per second and 480p drafts at $0.049 per second.",
+   "why": "19,285 X posts in 7 days (3445 in the last 24h, 1.29x velocity); top post by @h64g_ got 1,247 likes."
+  },
+  {
+   "slug": "claude",
+   "name": "Claude",
+   "score": 65,
+   "mentions7d": 59636,
+   "mentions24h": 10742,
+   "velocity": 1.31,
+   "label": "rising",
+   "verdict": "Anthropic's general assistant at claude.ai, on the web and in official iOS, Android and desktop apps. Individual plans on Anthropic's pricing page (checked Nov 30, 2026) are Free at $0, Pro at $17/month with annual billing ($200 billed up front) or $20 if billed monthly, Max at $100/month, and Ultra at $200/month, plus tax. Free includes chat, web search, file creation, code execution, memory, Artifacts, Claude Design, Slides and Docs, with limited usage every 5 hours and every week, and access to Sonnet and Haiku (not Opus). Pro adds more usage, Claude Code, more Claude models including Opus, research, Projects, Claude in Chrome and Microsoft 365, Claude Data plus Sheets and Whiteboards (beta), the ability to hand off and schedule tasks, and Fable paid with usage credits. Max includes five times Pro usage every 5 hours and every week, Fable up to half the weekly limit, $100 a month in API credits, early access and priority at busy times. Ultra includes ten times Pro usage every week, $200 a month in API credits, and no 5-hour limit for verified accounts. Context windows are listed as up to 1M tokens, varying by model. Prices and plans can change. API and Enterprise pricing is separate.",
+   "why": "59,636 X posts in 7 days (10742 in the last 24h, 1.31x velocity)."
+  },
+  {
+   "slug": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "score": 65,
+   "mentions7d": 130646,
+   "mentions24h": 11577,
+   "velocity": 0.58,
+   "label": "steady",
+   "verdict": "OpenAI's new flagship model, released 11 Dec 2026 in ChatGPT, Codex and the API as gpt-6.3-astra, about three weeks after GPT-6.2 Astra. For the first time in the Astra line it understands audio and video directly, so it can pick up tone, background sounds and small movements that transcripts or still frames miss; in the Responses API a video_read tool lets it revisit parts of a recording. A new persistent mode in Codex and, in beta, the Responses API lets it work on one request for hours, up to 24 hours per turn in the API. OpenAI reports 67.3% on Terminal-Bench 4.1 and says Plus, Pro and Business users get 3x the GPT-6.3 Astra usage they had on 6.2. It is rolling out to Plus, Pro, Business, Edu and Enterprise users, not the free plan. API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 cached input and $40 per million output tokens. Benchmark figures are OpenAI's own.",
+   "why": "130,646 X posts in 7 days (11577 in the last 24h, 0.58x velocity)."
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT",
+   "score": 64,
+   "mentions7d": 286743,
+   "mentions24h": 43622,
+   "velocity": 1.07,
+   "label": "steady",
+   "verdict": "OpenAI's general assistant at chatgpt.com, on the web and in official apps. Individual plans are Free, Go, Plus and Pro. Go is a lower-cost paid plan with higher limits than Free for image generation, file uploads and data analysis, plus access to projects, tasks, custom GPTs and Library; OpenAI's help center (checked Nov 27, 2026) points to its pricing page for the current local price, and notes that ads are being tested with some Go users in select regions. Plus is $20/month and, on OpenAI's pricing page the same day, includes advanced reasoning with GPT-6.2, expanded messages and uploads, image creation, deep research, memory, Projects, scheduled tasks, custom GPTs and expanded Codex usage. Pro is sold as three monthly tiers — Pro 100 at $100, Pro 200 at $200 and Pro 500 at $500 — with Pro reasoning powered by GPT-6 Astra, a 400K GPT Reasoning context window (256K on Go and Plus), Dot (an always-on agent), and higher Codex and ChatGPT Work limits. Model availability changes; use the model picker on your account. API usage is billed separately.",
+   "why": "286,743 X posts in 7 days (43622 in the last 24h, 1.07x velocity)."
+  },
+  {
+   "slug": "gpt-6-2-astra",
+   "name": "GPT-6.2 Astra",
+   "score": 64,
+   "mentions7d": 10276,
+   "mentions24h": 585,
+   "velocity": 0.36,
+   "label": "steady",
+   "verdict": "OpenAI's new top model for hard professional work, released Nov 17, 2026. OpenAI says it makes slides, spreadsheets and documents that follow your templates more closely and 'read less like AI', and that it writes cleaner code, especially for websites, games and 3D design. It's in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users (not the free plan), and in the API as gpt-6.2-astra at $8 in / $40 out per million tokens, 20% less than GPT-6 Astra. Artificial Analysis puts it second on its Intelligence Index, just behind Claude Fable 5.2. Early testers on X report mixed results on long tasks, and OpenAI's system card says it was more likely than its predecessor to leave out obstacles when reporting its work, so check what it tells you it did.",
+   "why": "10,276 X posts in 7 days (585 in the last 24h, 0.36x velocity)."
+  }
+ ]
+}

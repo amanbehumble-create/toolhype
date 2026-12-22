@@ -7,6 +7,7 @@ import { SITE } from '../lib/data';
 interface Props { title?: string; description?: string; jsonld?: object[]; ogType?: string; noindex?: boolean; ogImage?: string; canonicalPath?: string }
 const { title, description: d0 = SITE.tagline, jsonld = [], ogType = 'website', noindex = false, ogImage = '/og/default.png', canonicalPath } = Astro.props;
 const ogImg = new URL(ogImage, Astro.site);
+if (!ogImg.searchParams.has('v')) ogImg.searchParams.set('v', '2');
 const description = d0.length > 160 ? d0.slice(0, 157).replace(/\s+\S*$/, '') + '…' : d0;
 const full = title ? (title.length > 50 ? title : `${title} · ${SITE.name}`) : `${SITE.name} — ${SITE.tagline}`;
 let path = Astro.url.pathname.replace(/\.html$/, '');
@@ -19,7 +20,7 @@ const canonical = new URL(canonicalPath ?? path, Astro.site);
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>{full}</title><meta name="description" content={description}/><link rel="canonical" href={canonical}/>
 <meta property="og:title" content={full}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:type" content={ogType}/>{noindex && <meta name="robots" content="noindex"/>}<meta property="og:site_name" content={SITE.name}/>
-<meta property="og:image" content={ogImg}/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={full}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={ogImg}/><meta name="twitter:site" content="@amanbehumble"/>
+<meta property="og:image" content={ogImg}/><meta property="og:image:secure_url" content={ogImg}/><meta property="og:image:type" content="image/png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content={full}/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={full}/><meta name="twitter:description" content={description}/><meta name="twitter:image" content={ogImg}/><meta name="twitter:image:alt" content={full}/><meta name="twitter:site" content="@amanbehumble"/>
 <link rel="alternate" type="application/rss+xml" title="toolhype — New this week" href="/rss.xml"/>
 <link rel="icon" href="/favicon.svg"/>
 <script is:inline>document.documentElement.dataset.theme=localStorage.getItem('th:theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>

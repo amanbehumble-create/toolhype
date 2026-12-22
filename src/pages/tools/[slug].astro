@@ -205,7 +205,7 @@ const faq: [string, string][] = [
   <p class="answer"><b>In short:</b> {t.name} is {kind}. {lead}{t.buzz.status === 'live' ? ` X Buzz Score: ${t.buzz.score}/100 (${countLabel(t.buzz.mentions7d, 'post', 'posts')} in 7 days).` : ''}</p>
   <p><b>Verdict:</b> {t.verdict}</p>{t.riskNote && <p class="muted"><b>Note:</b> {t.riskNote}</p>}<p><b>Use this if</b> {t.useThisIf}</p>
   <div class="meta">{t.useCases.filter((c) => getCommunity(c)).map((c) => <a class="chip c" href={`/c/${c}`}>c/{c}</a>)}<span class="chip">{t.pricing}</span></div>
-  <p class="muted" style="font-size:.8rem;margin:.4rem 0 0">Added to toolhype on <time datetime={t.addedAt}>{new Date(t.addedAt + 'T00:00:00Z').toLocaleDateString('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' })}</time>{isNewTool && <> · <a href="/new">See all new tools this week</a></>}</p>
+  <p class="muted" style="font-size:.8rem;margin:.4rem 0 0">Added to toolhype on <time datetime={t.addedAt}>{new Date(t.addedAt + 'T00:00:00Z').toLocaleDateString('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' })}</time>{({ producthunt: ' via Product Hunt', ph: ' via Product Hunt', github: ' via GitHub', x: ' via X', hackernews: ' via Hacker News', submission: ' via a community submission', launch: ' via an official launch', 'producthunt + x': ' via Product Hunt and X' } as Record<string, string>)[t.source] ?? ''}{isNewTool && <> · <a href="/new">See all new tools this week</a></>}</p>
   <p><a class="btn primary" data-track="visit:tool-page" href={goUrl(t, '/tools/' + t.slug)} rel={t.affiliateUrl ? 'sponsored nofollow noopener' : 'nofollow noopener'} target="_blank">Visit {t.name} →</a></p>
   <h2 id="buzz">Live X Buzz Score</h2>
   {b.status === 'live' ? <>

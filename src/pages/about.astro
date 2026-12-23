@@ -1,18 +1,32 @@
 ---
 import Base from '../layouts/Base.astro'; import Shell from '../components/Shell.astro';
-import { crumbsLd } from '../lib/ld';
-const desc = 'toolhype is a public directory of AI tools and software, ranked by the Live X Buzz Score, with submissions, comparisons and Prompt Drop.';
+import { crumbsLd, faqLd } from '../lib/ld';
+const desc = 'What toolhype is: an AI tools directory ranked by live X buzz, with honest pricing notes, reviewed submissions and Prompt Drop.';
+const faq: [string, string][] = [
+  ['What is toolhype?', 'A public directory of AI tools and software. Each listing has a verdict, a pricing note and a Live X Buzz Score built from public posts on X.'],
+  ['How does toolhype rank tools?', 'The default order follows the Live X Buzz Score. Featured placements, when offered, are labelled and do not change that order.'],
+  ['How are new tools added?', 'A daily scan of Product Hunt, GitHub Trending and X, plus free community submissions. Submissions are reviewed before listing. New this week shows tools added in the last seven days.'],
+  ['Does toolhype make the listed tools?', 'No. Visit links go through /go/ and then to the tool\'s own site. Questions and corrections go to @amanbehumble on X.'],
+];
 ---
-<Base title="About toolhype" description={desc} jsonld={[crumbsLd([['Home', '/'], ['About', '/about']])]}>
+<Base title="About toolhype" description={desc} jsonld={[
+  crumbsLd([['Home', '/'], ['About', '/about']]),
+  { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'About toolhype', description: desc, url: 'https://toolhype.dev/about', isPartOf: { '@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev' } },
+  faqLd(faq),
+]}>
 <Shell><article class="card prose">
   <h1>About toolhype</h1>
   <p>toolhype is a public directory of AI tools and software. Each listing has a verdict, a pricing note and a <a href="/buzz">Live X Buzz Score</a> built from public posts on X. The default order on the site follows that score.</p>
   <p>Tools are grouped into communities such as <a href="/c/coding">coding</a> and <a href="/c/agents">agents</a>, with <a href="/best">best-of lists</a> and <a href="/vs">side-by-side comparisons</a>. <a href="/new">New this week</a> shows tools added in the last seven days.</p>
+  <h2>How tools get listed</h2>
+  <p>New launches come from a daily scan of Product Hunt, GitHub Trending and public posts on X. Community tools arrive through the free <a href="/submit">submit</a> form. A listing needs a working HTTPS site, honest pricing, and a privacy or terms page plus a contact method. Spam networks and brand impersonation are rejected.</p>
   <h2>Submissions</h2>
   <p>Makers can <a href="/submit">submit a tool</a> for free. Submissions are reviewed before anything is listed. A featured placement, when one is offered, is labelled and does not change the Buzz Score order.</p>
   <h2>Prompt Drop</h2>
   <p><a href="/prompts">Prompt Drop</a> is the newsletter: a weekly note on tools and a set of prompts. Signup opens on <a href="https://substack.com/@amanbehumble">Substack</a>.</p>
   <h2>Outbound links</h2>
   <p>Visit links go through <code>/go/</code> and then on to the tool's own site, with <code>ref=toolhype.dev</code> added. The directory is not the tool maker.</p>
+  <h2>FAQ</h2>
+  {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
   <p>Questions and corrections: <a href="https://x.com/amanbehumble">@amanbehumble</a> on X. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>.</p>
 </article></Shell></Base>

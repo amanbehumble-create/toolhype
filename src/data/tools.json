@@ -12565,5 +12565,260 @@
       "updatedAt": null
     },
     "logo": "/logos/octosift.png"
+  },
+  {
+    "slug": "shopify-shell",
+    "name": "Shopify Shell",
+    "url": "https://shell.app/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity",
+      "coding"
+    ],
+    "pricing": "paid (included with a Shopify plan)",
+    "verdict": "Shopify Labs app, launched 21 December 2026, where a team of AI agents builds custom software around a business: storefront pages, internal apps, scheduled routines and reports, on top of Shopify checkout and payments. Changes start as drafts you review before they go live, and Shell shares products, orders and customers with the Shopify admin. Available on Mac and web; Shopify says Labs products do not yet have Shopify Support coverage. Checked 22 Dec 2026: included with every Shopify plan, so you need a Shopify account rather than a separate Shell subscription.",
+    "useThisIf": "you already sell on Shopify, or want Shopify checkout, and want agents to build the extra software your business needs.",
+    "alternatives": [
+      "lovable",
+      "bolt",
+      "replit"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/shopify-shell.png"
+  },
+  {
+    "slug": "claude-3d-builds",
+    "name": "Claude 3D Builds",
+    "url": "https://claude.com/resources/articles/claude-3d-builds",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "productivity"
+    ],
+    "pricing": "paid (Claude Pro, Max or Ultra)",
+    "verdict": "Anthropic beta, launched 21 December 2026, that turns a description, photo, sketch or CAD file into a 3D model you can edit, simulate and export as STL, 3MF or STEP for printing or other CAD tools. Stress tests and physics views are estimates only; Anthropic says to test anything that holds weight or affects safety in real life. Checked 22 Dec 2026: available on Claude Pro, Max and Ultra, not the free plan. Pro is $20/month billed monthly, or $17/month on annual billing.",
+    "useThisIf": "you want to design a printable part or simple object in Claude and already pay for Pro, Max or Ultra.",
+    "alternatives": [
+      "claude",
+      "midjourney"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/claude-3d-builds.png"
+  },
+  {
+    "slug": "luma-build",
+    "name": "Luma Build",
+    "url": "https://lumalabs.ai/build",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "video"
+    ],
+    "pricing": "paid (eligible Luma plans; uses Luma credits)",
+    "verdict": "Luma Labs beta, launched 21 December 2026: an in-canvas app store where you find, remix or describe a creative tool and Luma's agents build a first working version on your board. Early apps include Blockout Buddy, Timeline Editor, Shotroom and an image editor. Checked 22 Dec 2026: early access is rolling out to eligible paid plans, building and running apps uses Luma credits, and enterprise workspaces need an admin to turn the beta on. The public store feed can be browsed without an account.",
+    "useThisIf": "you already work in Luma and want custom photo, video or 3D tools on the same canvas without writing code.",
+    "alternatives": [
+      "midjourney",
+      "runway"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/luma-build.png"
+  },
+  {
+    "slug": "pi-roam",
+    "name": "Pi Roam",
+    "url": "https://pi.dev/roam",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "open-source",
+    "verdict": "Earendil's open-source multiplayer agent workspace, released in public alpha on 21 December 2026. It runs on a machine you control, with a macOS desktop app or a browser, and lets invited people join a shared session with roles from Viewer to Admin. The alpha has no sandboxing, so agents run with full access to the host machine. Checked 22 Dec 2026: Pi Roam itself is free to self-host; Radius roaming is an optional paid Earendil service, and Windows and Linux desktop apps are still in development.",
+    "useThisIf": "you want a self-hosted, multiplayer agent workspace and can accept alpha limits, including unsandboxed agents.",
+    "alternatives": [
+      "orca",
+      "claude-code",
+      "openlegion"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/pi-roam.png"
+  },
+  {
+    "slug": "subq-savant-1-5",
+    "name": "SubQ Savant 1.5",
+    "url": "https://subq.ai/subq-savant",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid",
+    "verdict": "Subquadratic's 4M-token context model, released 21 December 2026 as the successor to Savant 1.4. The company says 1.5 keeps the same window and list price, with stronger tool calling and long-horizon agent work. Artificial Analysis reported a Coding Agent Index score of 51.3. Checked 22 Dec 2026: list price is $0.10 per 1M input tokens and $0.50 per 1M output tokens, with a 50% launch discount through 27 December; docs still mark 1.5 as early access. Call it as subq-savant-1.5.",
+    "useThisIf": "you need to reason over a whole codebase or a large document set in one request and can use a paid API.",
+    "alternatives": [
+      "claude-haiku-5-5",
+      "mistral-5",
+      "gemini-helium"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/subq-savant-1-5.png"
+  },
+  {
+    "slug": "organ",
+    "name": "Organ",
+    "url": "https://organ.app/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "paid ($39–$299/mo, 7-day trial)",
+    "verdict": "Agent team that runs company jobs such as product, marketing and ops, with a separate checker agent that reviews finished work against your brief. Merges, publishing and first emails wait for approval by default. Operated by MicroAI LLC; privacy and terms are live, with support at support@organ.app. Checked 22 Dec 2026 on organ.app/pricing: eligible new subscribers get a 7-day trial with $10 usage credit, then Solo $39/mo, Operator $99/mo or Studio $299/mo, each including a monthly usage credit. Extra runtime and tokens are billed as overage.",
+    "useThisIf": "you want a paid agent team to draft company work, with a second agent checking it before you approve.",
+    "alternatives": [
+      "openlegion",
+      "skyvern"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/organ.png"
+  },
+  {
+    "slug": "cola",
+    "name": "Cola",
+    "url": "https://colaos.ai/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "chat"
+    ],
+    "pricing": "freemium",
+    "verdict": "MARSWAVE desktop AI companion for macOS and Windows that chats, remembers context and can act on tasks. The site says it is free to start; continued use is a paid membership or credit top-up. Privacy and terms are published by MARSWAVE PTE. LTD., last updated 1 December 2026, with contact at support@marswave.ai. Checked 22 Dec 2026 from Cola's public billing packages: Breeze $10/mo, Wander $30/mo, Flow $99/mo, Flagship $299/mo, plus one-time credit packs from $50. Annual plans are also listed.",
+    "useThisIf": "you want a desktop AI companion with memory and are willing to pay for a membership or credits after the free start.",
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "granola"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/cola.png"
+  },
+  {
+    "slug": "email-bounce-decoder",
+    "name": "Email Bounce Decoder",
+    "url": "https://www.sh.consulting/tools/bounce-decoder",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "marketing"
+    ],
+    "pricing": "free",
+    "verdict": "Free browser tool from SH Consulting that reads a pasted bounce message, SMTP reply or sending-platform event and explains why the email was rejected and what to do next. It runs in the browser, needs JavaScript, and covers hundreds of provider codes. Not an AI model. Checked 22 Dec 2026: no signup, privacy policy and terms are live, and contact is hello@sh.consulting.",
+    "useThisIf": "an email bounced and you want a plain-language reading of the SMTP error without sending the message to a server.",
+    "alternatives": [
+      "utobo-email"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/email-bounce-decoder.png"
+  },
+  {
+    "slug": "image-cleanup-ai",
+    "name": "Image Cleanup AI",
+    "url": "https://imagecleanupai.com/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser tool that removes text, objects, logos or backgrounds from images you upload, with auto-detect plus a manual brush. The homepage advertises free use, but the pricing page is clearer: guests get 5 credits a day, free exports are capped at 1024px, and HD downloads need a paid plan or credit pack. Checked 22 Dec 2026 on imagecleanupai.com/price: Starter $9.9/mo, Pro $29.9/mo, Business $79/mo, plus one-time packs from $9.9. Paid checkout buttons currently say purchases are paused. Use it only on images you have the right to edit; do not treat watermark or logo removal as permission to strip marks you do not own. Privacy, terms and support@imagecleanupai.com are listed.",
+    "useThisIf": "you need to clean text or objects out of your own screenshots or product photos and can live with a small free daily allowance.",
+    "alternatives": [
+      "objectremover",
+      "midjourney"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-22",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/image-cleanup-ai.png"
   }
 ]

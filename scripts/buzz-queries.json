@@ -444,5 +444,15 @@
   "starizon-ai": "(\"Starizon AI\" OR url:starizon.ai) -is:retweet",
   "citehere": "(CiteHere OR url:citehere.com) -is:retweet",
   "renderalpha": "(RenderAlpha OR url:renderalpha.com) -is:retweet",
-  "octosift": "(Octosift OR url:octosift.com) -is:retweet"
+  "octosift": "(Octosift OR url:octosift.com) -is:retweet",
+  "claude-opus-5-6": "(\"opus 5.6\" OR \"claude opus 5.6\" OR \"sonnet 5.6\" OR claude-opus-5-6 OR claude-sonnet-5-6) -is:retweet",
+  "kimi-k3-2-flash": "(\"kimi k3.2\" OR \"k3.2 flash\" OR \"kimi-k3.2-flash\" OR \"kimi k3.2 flash\") -is:retweet",
+  "muse-network": "(\"muse network\" OR (muse (\"agent-to-agent\" OR \"shared spaces\" OR \"muses of\"))) -is:retweet",
+  "voxtral-3-1": "(\"voxtral 3.1\" OR \"voxtral-3.1\" OR voxtral-mini-transcribe-3-1 OR \"voxtral mini tts 3.1\") -is:retweet",
+  "gpt-ada": "(\"gpt-ada\" OR \"gpt ada\" OR (voyager openai (ada OR gpt)) OR \"openai voyager\") -is:retweet -NASA -\"star trek\"",
+  "linnk": "(linnk OR url:linnk.ai OR \"linnk.ai\") -is:retweet",
+  "echonative": "(echonative OR url:echonative.com OR \"echo native\" podcast) -is:retweet",
+  "nolyn": "(nolyn OR url:nolyn.ai OR \"nolyn.ai\") -is:retweet",
+  "zeuxis": "(zeuxis OR url:zeuxis.app OR \"zeuxis.app\") -is:retweet",
+  "instaseer-mcp": "(instaseer OR url:instaseer.com OR \"instaseer mcp\") -is:retweet"
 }

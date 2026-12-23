@@ -17,9 +17,9 @@ const PRICING = /^(free|freemium|paid|open-source|open-weight|pricing not publis
 const useCaseOk = new Set([...communities.map((c) => c.slug), 'writing']);
 const cats = new Set(communities.map((c) => c.slug));
 
-if (tools.length !== 446) fail(`expected 446 tools, found ${tools.length}`);
+if (tools.length !== 456) fail(`expected 456 tools, found ${tools.length}`);
 if (buzz.method !== 'v1') fail(`buzz method is ${buzz.method}`);
-const SCAN = '2026-12-21T01:22:19.011Z';
+const SCAN = '2026-12-23T01:12:08.160Z';
 if (buzz.computedAt !== SCAN) fail('board computedAt ' + buzz.computedAt + ' should be ' + SCAN);
 const slugs = new Map();
 const urls = new Map();

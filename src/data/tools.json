@@ -12565,5 +12565,293 @@
       "updatedAt": null
     },
     "logo": "/logos/octosift.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (in Claude Pro, Max and Ultra)",
+    "verdict": "Anthropic's 21 December 2026 flagship, released with Claude Sonnet 5.6. Opus 5.6 is aimed at long-running coding and knowledge work, with stronger vision for charts, documents and 3D, and the same API price as Opus 5.5 ($4 / $20 per million input/output tokens). Sonnet 5.6 is the new default on Claude's free plan. Anthropic says safeguards can redirect some biology, cyber, cryptography and LLM-pretraining requests to an earlier model. Checked 23 Dec 2026: Opus 5.6 is on paid Claude plans; free accounts get Sonnet 5.6.",
+    "useThisIf": "you already pay for Claude and want the new Opus for long coding, document or visual work, knowing some high-risk requests may be refused or redirected.",
+    "alternatives": [
+      "claude",
+      "claude-fable-5-2",
+      "gpt-6-3-astra"
+    ],
+    "source": "launch",
+    "logo": "/logos/claude-opus-5-6.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Moonshot AI's first Flash model, launched 22 December 2026 for everyday work: 1M-token context, native image and video input, and a stated focus on speed and cost. Moonshot says K3.1 Pro is still stronger on harder tasks. Rolling out in Kimi.ai, the Kimi apps, Kimi Work and Kimi Code. Announced API price, when access opens: $0.30 / $1.20 per million input/output tokens. Checked 23 Dec 2026: the API docs still say kimi-k3.2-flash is not on the public API yet.",
+    "useThisIf": "you want a cheaper, faster Kimi model for everyday chat, extraction or coding subtasks, and you can wait for public API access.",
+    "alternatives": [
+      "kimi",
+      "gemini-helium",
+      "mistral-5"
+    ],
+    "source": "launch",
+    "logo": "/logos/kimi-k3-2-flash.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "muse-network",
+    "name": "Muse Network",
+    "url": "https://muse.ai/",
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "Meta feature launched 21 December 2026 that lets your Muse agent coordinate with the Muse agents of people you trust: calendars, follow-ups and shared spaces. Meta says Muse-to-Muse chat is encrypted, you choose who connects and what can be shared, and you can review the conversation. Available in the Muse app, with WhatsApp rollout announced but no date given. Checked 23 Dec 2026: the Muse site does not publish a separate Network price.",
+    "useThisIf": "you already use Meta's Muse and want your agent to coordinate plans with family, friends or colleagues without handing over your whole calendar.",
+    "alternatives": [
+      "muse-realtime-voice",
+      "claude-duet"
+    ],
+    "source": "launch",
+    "logo": "/logos/muse-network.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "voxtral-3-1",
+    "name": "Voxtral 3.1",
+    "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "productivity"
+    ],
+    "pricing": "paid",
+    "verdict": "Mistral's 21 December 2026 public-preview audio family: Mini Transcribe 3.1 ($0.0035/min, 54 languages), Mini Transcribe Realtime 3.1 ($0.008/min), Small Transcribe 3.1 ($0.004/min) and Mini TTS 3.1 ($13 per million characters, 39 languages, voice cloning). Available on the Mistral API and AI Studio. This is a paid API release, not a free consumer app.",
+    "useThisIf": "you need Mistral-hosted speech-to-text or text-to-speech with published per-minute and per-character prices.",
+    "alternatives": [
+      "fish-audio-realtime1-mini",
+      "elevenlabs",
+      "scribe-v3"
+    ],
+    "source": "launch",
+    "logo": "/logos/voxtral-3-1.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "gpt-ada",
+    "name": "GPT-Ada",
+    "url": "https://openai.com/index/voyager/",
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents",
+      "design"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "OpenAI model announced 21 December 2026 as the first model in the invite-only Voyager program for selected companies and research groups. OpenAI says partners can use GPT-Ada in Codex, the API and partner platforms, and published demos in chip design, software, games and science. The launch page does not list a public price or general availability. Checked 23 Dec 2026: access is by application, not a public ChatGPT model.",
+    "useThisIf": "your organisation can apply to OpenAI Voyager and you need early access to GPT-Ada for research or engineering work that public models are not offered for.",
+    "alternatives": [
+      "gpt-6-3-astra",
+      "claude-opus-5-6",
+      "gemini-helium"
+    ],
+    "source": "launch",
+    "logo": "/logos/gpt-ada.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "linnk",
+    "name": "Linnk",
+    "url": "https://linnk.ai/",
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "writing"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI document translator for PDF, Word, slides, scans and other files, with layout kept in place and 154 languages claimed. Also summarises, converts and answers questions about a file. Checked 23 Dec 2026: free preview of the first 3 pages without signup; paid plans on the pricing page start around $7–$15/month depending on billing, with file-size and page limits. Files are deleted within 72 hours according to the site. Privacy, terms and support pages are published.",
+    "useThisIf": "you need a full PDF, Word or slide file translated with tables and layout kept, and a 3-page preview is enough to judge quality first.",
+    "alternatives": [
+      "pdf-translate",
+      "deeptutor"
+    ],
+    "source": "submission",
+    "logo": "/logos/linnk.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "echonative",
+    "name": "EchoNative",
+    "url": "https://echonative.com/",
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "iPhone app that turns English podcasts into listening and speaking practice: synced subtitles, replay, word lookup, and recorded shadowing with pronunciation feedback. Checked 23 Dec 2026: playback and saved subtitles are free; AI features need sign-in and a trial or Pro. US Pro is $9.99/month or $59.99/year, with a 7-day trial for eligible users. Requires iOS 26.4+. Privacy and terms pages are published; contact is hello@echonative.com.",
+    "useThisIf": "you learn English from podcasts on an iPhone and want line-by-line replay, translation and spoken practice in one app.",
+    "alternatives": [
+      "fish-audio",
+      "elevenlabs"
+    ],
+    "source": "submission",
+    "logo": "/logos/echonative.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "nolyn",
+    "name": "Nolyn",
+    "url": "https://www.nolyn.ai/tools/tiktok-video-analyzer",
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "video"
+    ],
+    "pricing": "freemium",
+    "verdict": "TikTok video analyser that compares a public video with an account's recent posts and groups comments. Nolyn says public data does not include watch time or retention. Checked 23 Dec 2026: free plan includes 100 one-time credits; paid plans on the pricing page are Plus $19/month, Pro $49/month and Scale $199/month. Privacy policy, terms and support@nolyn.ai are published.",
+    "useThisIf": "you run a TikTok account and want a public-data read of one video against recent posts before you copy the format.",
+    "alternatives": [
+      "octosift",
+      "citehere"
+    ],
+    "source": "submission",
+    "logo": "/logos/nolyn.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "zeuxis",
+    "name": "Zeuxis",
+    "url": "https://zeuxis.app/",
+    "category": "design",
+    "useCases": [
+      "design",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "Browser image editor for changing poster or photo text and other details from a written instruction. Checked 23 Dec 2026: new accounts get 60 credits; a standard text edit uses 20 credits. One-time credit packs start at $12 for 1,000 credits, with no subscription. Privacy, terms and support@zeuxis.app are published. AI edits can change nearby details, so check small print before posting.",
+    "useThisIf": "you have a finished poster or photo and need to change a headline or other text without rebuilding the design file.",
+    "alternatives": [
+      "ideogram",
+      "canva",
+      "krea"
+    ],
+    "source": "submission",
+    "logo": "/logos/zeuxis.png"
+  },
+  {
+    "affiliateUrl": null,
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "addedAt": "2026-12-23",
+    "slug": "instaseer-mcp",
+    "name": "Instaseer MCP",
+    "url": "https://www.instaseer.com/mcp",
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "MCP connection for Instaseer, an Instagram research tool. The pitch is to compare engagement across saved public Instagram reports from an AI assistant and trace findings back to posts. Checked 23 Dec 2026: free checks cover the latest 25 posts; paid plans start at $9/month, with credit packs also sold. Privacy, terms and a contact page for operator Ultracode Apps are published.",
+    "useThisIf": "you already save Instaseer Instagram reports and want an assistant to compare engagement across them.",
+    "alternatives": [
+      "nolyn",
+      "octosift"
+    ],
+    "source": "submission",
+    "logo": "/logos/instaseer-mcp.png"
   }
 ]

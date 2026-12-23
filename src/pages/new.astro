@@ -29,7 +29,7 @@ const ld = [listLd('New AI tools this week', tools), crumbsLd([['Home', '/'], ['
 <p class="muted">New AI tools added in the last 7 days. Also in <a href="/prompts">Prompt Drop</a>. <a href="/rss.xml">RSS</a></p>
 {tools.length > 0 && <div class="card answer" style="margin:.8rem 0">
   <p style="margin:0 0 .5rem">{answer}</p>
-  <ul style="margin:0;padding-left:1.1rem">{newest.map((t) => <li><a href={`/tools/${t.slug}`}>{t.name}</a> <a class="chip c" href={`/c/${t.category}`} style="margin-left:.35rem;font-size:.7rem">c/{t.category}</a> <span class="muted">(added {t.addedAt}{SRC[t.source] && <> via {SRC[t.source]}</>})</span>: {t.useThisIf ? `use it if ${t.useThisIf}` : t.verdict}</li>)}</ul>
+  <ul style="margin:0;padding-left:1.1rem">{newest.map((t) => <li><a href={`/tools/${t.slug}`}>{t.name}</a> <a class="chip c" href={`/c/${t.category}`} style="margin-left:.35rem;font-size:.7rem">c/{t.category}</a> <span class="chip" style="margin-left:.25rem;font-size:.7rem">{t.pricing}</span> <span class="muted">(added {t.addedAt}{SRC[t.source] && <> via {SRC[t.source]}</>})</span>: {t.useThisIf ? `use it if ${t.useThisIf}` : t.verdict}</li>)}</ul>
   <p class="muted" style="font-size:.75rem;margin:.5rem 0 0">Buzz scores updated {hkt(BUZZ_AT)}.</p>
 </div>}
 {tools.length ? <Feed tools={tools} defaultSort="new"/> : <p class="card">No new tools this week yet. The daily scan adds them here.</p>}</Shell>

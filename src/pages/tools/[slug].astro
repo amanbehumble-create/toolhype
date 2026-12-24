@@ -166,6 +166,10 @@ const padWholeFacts = (start: string, t: Tool): string => {
   for (const b of bits) { if (d.length >= 120) break; const next = `${d} ${b}`.replace(/\s+/g, ' ').trim(); if (next.length <= 160) d = next; }
   return d;
 };
+// Per-page meta descriptions for tool pages whose generated description stays too short for a search snippet.
+const META_OVERRIDE: Record<string, string> = {
+  'ai-cost': 'AI//COST: Free site that compares LLM API prices, with no sign-up. It tracks about 350 models from 35 providers.',
+};
 const metaWithFacts = (t: Tool): string => {
   const md = metaDescription(t.name, t.verdict, t);
   // Short complete first sentence chosen above: pad with whole facts only.
@@ -198,7 +202,7 @@ const faq: [string, string][] = [
   ...(altNames.length ? [[`What are alternatives to ${t.name}?`, `Alternatives include ${altNames.join(', ')}.`] as [string, string]] : []),
 ];
 ---
-<Base title={`${t.name}: review, use cases & alternatives`} description={metaWithFacts(t)} ogImage={`/og/tool-${t.slug}.png`} jsonld={[appLd(t), faqLd(faq), crumbsLd([['Home', '/'], ...(cat ? [[`Best ${cat.name} tools`, `/best/${cat.slug}`] as [string, string]] : []), [t.name, `/tools/${t.slug}`]])]}>
+<Base title={`${t.name}: review, use cases & alternatives`} description={META_OVERRIDE[t.slug] ?? metaWithFacts(t)} ogImage={`/og/tool-${t.slug}.png`} jsonld={[appLd(t), faqLd(faq), crumbsLd([['Home', '/'], ...(cat ? [[`Best ${cat.name} tools`, `/best/${cat.slug}`] as [string, string]] : []), [t.name, `/tools/${t.slug}`]])]}>
 <Shell><article class="card prose">
   <div style="display:flex;gap:1rem;align-items:center"><div class="vote" data-vote={t.slug}><button aria-label="Upvote">▲</button><span class="n">0</span></div>
   {t.logo ? <img class="avatar logo" src={t.logo} alt={`${t.name} logo`} width="56" height="56" /> : <div class="avatar">{t.name[0]}</div>}<h1 style="margin:0">{t.name}</h1></div>

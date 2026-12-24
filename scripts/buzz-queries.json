@@ -444,5 +444,14 @@
   "starizon-ai": "(\"Starizon AI\" OR url:starizon.ai) -is:retweet",
   "citehere": "(CiteHere OR url:citehere.com) -is:retweet",
   "renderalpha": "(RenderAlpha OR url:renderalpha.com) -is:retweet",
-  "octosift": "(Octosift OR url:octosift.com) -is:retweet"
+  "octosift": "(Octosift OR url:octosift.com) -is:retweet",
+  "ideogram-4-6-layerize": "(\"ideogram layerize\" OR \"4.6 layerize\" OR \"ideogram 4.6 layerize\" OR (ideogram layerize)) -is:retweet",
+  "things-mcp": "(\"things mcp\" OR (things @culturedcode) OR (things culturedcode) OR (things \"mcp\" (\"cultured code\" OR cultured OR \"things 3\" OR \"to-do app\" OR \"todo app\"))) -is:retweet",
+  "osaurus-ios": "((osaurus (iphone OR ipad OR ios OR mobile OR testflight)) OR url:osaurus.ai/ios) -is:retweet",
+  "playyy": "(@Playyy_ai OR url:playyy.ai OR \"playyy.ai\" OR \"playyy agent\" OR (playyy (design OR \"product hunt\" OR producthunt OR canvas OR slides OR launch))) -is:retweet",
+  "agentos": "((agentos (devcore OR \"company brain\" OR tryagentos)) OR url:tryagentos.net OR \"tryagentos.net\") -is:retweet",
+  "spriteai": "(\"spriteai.io\" OR url:spriteai.io OR (spriteai (spritesheet OR \"sprite sheet\" OR generator OR tileset OR game OR pixel))) -is:retweet -\"spriteai pack\"",
+  "musely": "(url:musely.ai OR \"musely.ai\" OR (musely (voiceover OR \"voice clone\" OR \"ai creator\" OR \"ai studio\"))) -is:retweet -melasma",
+  "vocula": "(url:vocula.ai OR \"vocula.ai\" OR (vocula (\"audio generator\" OR \"sound effects\" OR audiobook OR voices))) -is:retweet",
+  "santa-visit-video": "(\"santa visit video\" OR santavisitvideo OR url:santavisitvideo.com) -is:retweet"
 }

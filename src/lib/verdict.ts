@@ -65,7 +65,7 @@ function removeSafetyChecks(s: string): string {
 }
 
 const MON = '(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?';
-const DATE = `(?:\\d{1,2}\\s+)?${MON}\\s+\\d{1,2},?\\s+\\d{4}|${MON}\\s+\\d{4}|\\b\\d{4}\\b`;
+const DATE = `\\d{4}-\\d{2}-\\d{2}|(?:\\d{1,2}\\s+)?${MON}\\s+\\d{1,2},?\\s+\\d{4}|${MON}\\s+\\d{4}|\\b\\d{4}\\b`;
 
 const NOTE = /HTTPS\s*200|\breturned 404\b|\b404s\b|did not redirect|redirect away|\bdomain (?:was |is )?registered\b|\bdomain since\b|domain is only about a month|not already in the catalog|on-page reply|read-only safety check|\bsubmitted by the\b|\bsubmitted to toolhype\b|\bsubmitted nov\b|\bsubmitted from\b/i;
 

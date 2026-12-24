@@ -12565,5 +12565,264 @@
       "updatedAt": null
     },
     "logo": "/logos/octosift.png"
+  },
+  {
+    "slug": "ideogram-4-6-layerize",
+    "name": "Ideogram 4.6 Layerize",
+    "url": "https://ideogram.ai/models/4.6-layerize",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design"
+    ],
+    "pricing": "paid (usage-based)",
+    "verdict": "Ideogram model, launched 22 December 2026, that takes a flat image such as a finished poster, flyer or ad and splits it into separate editable layers, with objects on their own layers, rebuilt backgrounds and text turned into editable type. Available in the Ideogram app, the Ideogram API and launch partners such as fal, Runware and ComfyUI. Ideogram's launch posts price it at $0.04 per image plus $0.03 per layer, capped at $0.94, with no subscription required. Ideogram also says it ranks #1 for image layerization on Rapidata; that is the company's own claim. Checked 24 Dec 2026.",
+    "useThisIf": "you only have a flattened design and need to move, resize or retype parts of it without the original layered file.",
+    "alternatives": [
+      "ideogram",
+      "ideogram-4-6-dev",
+      "canva"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/ideogram-4-6-layerize.png"
+  },
+  {
+    "slug": "things-mcp",
+    "name": "Things MCP",
+    "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "paid (requires the Things app)",
+    "verdict": "Cultured Code's Model Context Protocol support for the Things to-do app, released 22 December 2026 as a public beta in Things 3.26. A local MCP server on the Mac lets AI apps such as ChatGPT or Claude read, create, edit and organize to-dos and projects; a cloud MCP server lets ChatGPT, Claude or Grok add to-dos from iPhone, iPad or the web, but cannot read existing data. AI connections are off unless you turn them on, setup is manual, and Cultured Code warns that enabling the local server gives the AI app and its provider full access to your Things data. Checked 24 Dec 2026: Things itself is a paid app sold per platform on the App Store.",
+    "useThisIf": "you already use Things on a Mac and want an AI assistant to sort your Inbox or plan projects, and you accept sharing that data with the AI provider.",
+    "alternatives": [
+      "notion",
+      "claude",
+      "chatgpt"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/things-mcp.png"
+  },
+  {
+    "slug": "osaurus-ios",
+    "name": "Osaurus for iPhone and iPad",
+    "url": "https://osaurus.ai/ios",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "free",
+    "verdict": "Free iPhone and iPad companion for Osaurus, the local AI agent app for Mac and Windows, released as a public beta around 22–23 December 2026 (Product Hunt listing 22 Dec PT; Osaurus's own post dated 23 Dec). You pair the phone with your computer by QR code, then chat with or call your desktop agents, watch running workflows on the Lock Screen, and have an agent call you back when a long task finishes. All models, memory and chats stay on the computer; the link is end-to-end encrypted and needs no account. Limits: TestFlight beta, iOS or iPadOS 26 or later, and the computer must be on with Osaurus running. Checked 24 Dec 2026.",
+    "useThisIf": "you run local agents in Osaurus on a Mac or PC and want to check on or talk to them from your phone.",
+    "alternatives": [
+      "antigravity",
+      "claude-code",
+      "cursor"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/osaurus-ios.png"
+  },
+  {
+    "slug": "playyy",
+    "name": "Playyy",
+    "url": "https://playyy.ai/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "marketing"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI design agent on one canvas for editable designs, slide decks and websites, launched on Product Hunt on 23 December 2026 (PT), where it was among the top posts that day. You brief the agent, it drafts posts, posters, slides or a landing page as layered, editable elements, and you can export decks to PowerPoint or PDF; it also offers product-photo jobs such as on-model shots and background cleanup. The homepage says free to start with no credit card. Checked 24 Dec 2026 on playyy.ai/pricing: Basic $18/mo (a first-month $9 offer was shown), Pro $48/mo, Mega $98/mo. Privacy, terms and hi@playyy.ai are linked.",
+    "useThisIf": "you want one brief turned into a matching set of social posts, slides or a landing page that you can still edit element by element.",
+    "alternatives": [
+      "canva",
+      "gamma",
+      "krea"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/playyy.png"
+  },
+  {
+    "slug": "agentos",
+    "name": "AgentOS",
+    "url": "https://tryagentos.net/",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "freemium",
+    "verdict": "Devcore's shared workspace that turns a team's email, Slack, docs and calls into one AI knowledge base, with answers that cite their source. You can ask it inside AgentOS or connect it to ChatGPT, Claude or Cursor over MCP, and you choose which apps each agent can read or write. Checked 24 Dec 2026: privacy and terms live (effective 29 Oct 2026), contact hello@devvcore.com. Pricing page: Free $0 (200 credits a month, no card), Starter $20/mo, Pro $99/mo, Team $299/mo.",
+    "useThisIf": "your team wants the AI assistants you already use to answer from your own email, docs and calls, with citations.",
+    "alternatives": [
+      "the-brains",
+      "gbrain",
+      "ai-context-flow"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/agentos.png"
+  },
+  {
+    "slug": "spriteai",
+    "name": "SpriteAI.io",
+    "url": "https://spriteai.io/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "fun"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI sprite and game-asset maker for 2D developers: turn a prompt or character reference into grid-snapped pixel art, animated sprite sheets, tilesets, UI kits and matched sound effects, with exports and metadata for Unity, Godot and RPG Maker. Free browser tools such as a pixel art editor and sprite sheet slicer need no generation credits. Checked 24 Dec 2026: run by SparkMesh LLC (Wyoming) with privacy, terms and support@spriteai.io listed. The Free plan is $0 with 15 welcome credits plus daily check-in credits and includes commercial game rights; paid plans are Starter $12/mo, Pro $29/mo and Studio $79/mo, and one-time packs start at $5.",
+    "useThisIf": "you are making a 2D or pixel-art game and want consistent character sprites and animations without drawing every frame.",
+    "alternatives": [
+      "spritefuse",
+      "forgesprite",
+      "midjourney"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/spriteai.png"
+  },
+  {
+    "slug": "musely",
+    "name": "Musely",
+    "url": "https://musely.ai/",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "audio",
+      "writing"
+    ],
+    "pricing": "freemium",
+    "verdict": "All-in-one AI creator studio: describe what you need in plain language and Musely routes you to the right generator for images, photo edits, songs, voiceovers, voice clones, transcripts, short videos or writing. Checked 24 Dec 2026: privacy policy and terms live, contact listed as contact@musely.ai on the homepage. Pricing page: Free (5 text generations a day and 25 multimedia credits every 30 days, no card), Writer from $4.99/mo billed annually, Creator from $9.99/mo billed annually. The pricing page still shows an expired 'Black Friday extended, ends Dec 7' banner. Only clone voices you have permission to use.",
+    "useThisIf": "you want one place for quick images, voiceovers, music and copy instead of separate tools for each.",
+    "alternatives": [
+      "canva",
+      "elevenlabs",
+      "suno"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/musely.png"
+  },
+  {
+    "slug": "vocula",
+    "name": "Vocula",
+    "url": "https://vocula.ai/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio"
+    ],
+    "pricing": "freemium",
+    "verdict": "AI audio generator that turns one sentence, or a script, book, video or audio file, into a finished recording that combines voices, sound effects and music, aimed at ads, voiceovers, audiobooks, podcasts and stories. You can then ask for changes in plain language, such as a softer voice or added waves, and it re-records that part. Checked 24 Dec 2026: privacy (updated 18 Dec 2026) and terms list contact@vocula.ai. New accounts need an invite code. Pricing: 2 free minutes to start, then one-time minute packs of 20 minutes for $4.90, 1 hour for $9.90 or 3 hours for $24.90; minutes last 12 months.",
+    "useThisIf": "you want a short ad, story or podcast-style clip with voices, sound effects and music produced together from one description.",
+    "alternatives": [
+      "elevenlabs",
+      "suno",
+      "fish-audio"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/vocula.png"
+  },
+  {
+    "slug": "santa-visit-video",
+    "name": "Santa Visit Video",
+    "url": "https://santavisitvideo.com/",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "fun"
+    ],
+    "pricing": "paid ($7.99 per video, one-time packs)",
+    "verdict": "Seasonal AI video maker that turns one photo of a living room or front door into a 15-second night-vision home-camera style clip of Santa leaving a gift and whispering up to two children's names and a wish. It asks for a room photo with no people in it, and you read Santa's exact words before anything is generated. Checked 24 Dec 2026: privacy (updated 22 Dec 2026), terms, contact page and support@santavisitvideo.com live. Paid only: $7.99 for one video or $19.99 for three, no subscription; a separate free Santa greeting clip is offered. Very seasonal, so most useful in December.",
+    "useThisIf": "you want a personalized Christmas-morning Santa clip for kids made from a photo of your own home, and you are happy to pay per video.",
+    "alternatives": [
+      "heygen",
+      "kling-4-5-preview"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-24",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/santa-visit-video.png"
   }
 ]

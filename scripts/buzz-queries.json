@@ -453,5 +453,11 @@
   "spriteai": "(\"spriteai.io\" OR url:spriteai.io OR (spriteai (spritesheet OR \"sprite sheet\" OR generator OR tileset OR game OR pixel))) -is:retweet -\"spriteai pack\"",
   "musely": "(url:musely.ai OR \"musely.ai\" OR (musely (voiceover OR \"voice clone\" OR \"ai creator\" OR \"ai studio\"))) -is:retweet -melasma",
   "vocula": "(url:vocula.ai OR \"vocula.ai\" OR (vocula (\"audio generator\" OR \"sound effects\" OR audiobook OR voices))) -is:retweet",
-  "santa-visit-video": "(\"santa visit video\" OR santavisitvideo OR url:santavisitvideo.com) -is:retweet"
+  "santa-visit-video": "(\"santa visit video\" OR santavisitvideo OR url:santavisitvideo.com) -is:retweet",
+  "21st": "(url:21st.dev OR \"21st.dev\" OR @21st_dev OR (21st.dev (taste OR agent OR design)) OR (21st (\"coding agent\" OR \"design taste\" OR \"product hunt\") (claude OR cursor OR codex))) -is:retweet",
+  "n8n-werk": "(\"n8n werk\" OR \"n8n-io/werk\" OR url:github.com/n8n-io/werk OR (werk n8n (agent OR workspace OR desktop))) -is:retweet",
+  "hy4-1-flash": "(\"hy4.1 flash\" OR \"hy4.1-flash\" OR \"hy 4.1 flash\" OR \"Hy4.1 flash\") -is:retweet",
+  "genrok": "(genrok OR url:genrok.ai OR \"genrok.ai\" OR @genrok) -is:retweet",
+  "hypedesk": "(hypedesk OR url:hypedesk.io OR \"hypedesk.io\" OR @hypedeskio) -is:retweet",
+  "llm-handover": "(\"llm-handover\" OR \"llm handover\" OR url:volansaquilae.com/llm-handover OR (volansaquilae (handover OR retirement))) -is:retweet"
 }

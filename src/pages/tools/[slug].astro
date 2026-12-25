@@ -169,6 +169,7 @@ const padWholeFacts = (start: string, t: Tool): string => {
 // Per-page meta descriptions for tool pages whose generated description stays too short for a search snippet.
 const META_OVERRIDE: Record<string, string> = {
   'ai-cost': 'AI//COST: Free site that compares LLM API prices, with no sign-up. It tracks about 350 models from 35 providers.',
+  orca: 'Orca: Free MIT app from Stably for running Claude Code, Codex and other coding agents in parallel, each in its own git worktree.',
 };
 const metaWithFacts = (t: Tool): string => {
   const md = metaDescription(t.name, t.verdict, t);

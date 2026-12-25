@@ -12824,5 +12824,180 @@
       "updatedAt": null
     },
     "logo": "/logos/santa-visit-video.png"
+  },
+  {
+    "slug": "21st",
+    "name": "21st",
+    "url": "https://21st.dev",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "design"
+    ],
+    "pricing": "freemium",
+    "verdict": "Design-taste layer for coding agents, relaunched 23 Dec 2026 and ranked #1 on Product Hunt on 24 Dec 2026. You save real app screens, landing pages and components with a written reason, and Claude Code, Codex, Cursor or another MCP client reads that project Taste before it designs. Agents can put directions side by side on a canvas, and Design Bug Bot reviews UI in pull requests. The homepage lists Starter as free (2 projects, 2 unlocks a day, 5 Design Bug Bot reviews) and Professional at $10 per editor a month billed yearly; the 23 Dec changelog also lists Professional at $15 a month. Contact on the site is support@21st.dev. Taste is stored on 21st, and the repo only keeps a small link file.",
+    "useThisIf": "your coding agent keeps shipping generic UI and you want it to read saved references and written preferences before it designs.",
+    "alternatives": [
+      "cursor",
+      "claude-code",
+      "magic-patterns"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-25",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/21st.png"
+  },
+  {
+    "slug": "n8n-werk",
+    "name": "n8n Werk",
+    "url": "https://github.com/n8n-io/werk",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "coding"
+    ],
+    "pricing": "open-source",
+    "verdict": "Free Apache-2.0 desktop agent workspace from n8n Labs, listed on Product Hunt on 24 Dec 2026 as a research preview. It runs coding agents in parallel, hands recurring work to bots, and lets you comment on diagrams, prototypes and files in the thread. You bring an Anthropic or OpenAI plan, an API key, Gemini or a local model, and can connect tools such as Linear, Slack and Notion. Installers are on the GitHub repo for Apple Silicon Macs and Linux, with experimental Windows support. n8n's own README claims higher pass rates than Claude Code, Codex and Antigravity; those are n8n's figures. By default Werk sends usage data and crash reports to n8n, and that can be turned off. This is a separate desktop app from the n8n workflow platform already listed.",
+    "useThisIf": "you want an open-source desktop workspace for several coding agents and bots, using models you already pay for.",
+    "alternatives": [
+      "orca",
+      "claude-code",
+      "n8n"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-25",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/n8n-werk.png"
+  },
+  {
+    "slug": "hy4-1-flash",
+    "name": "Tencent Hy4.1 Flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "productivity",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Tencent Hunyuan's follow-up to Hy4 Flash, released and open-weighted on 24 Dec 2026. The model card lists 220B total parameters, including 64B Engram parameters, with 12B active per token, text and image input, and a 1M-token context. Tencent says post-training improved slide, document and spreadsheet work, single-prompt frontend builds, and computer use in WorkBuddy, where it reports 74.9% on OSWorld 2.1, up 6.8 points from Hy4 Flash; those scores are Tencent's. Weights are on Hugging Face, ModelScope and AtomGit under the Tencent Hy License, with an INT4 build. Tencent Cloud said the existing hy4-flash API id would be silently upgraded to Hy4.1 Flash from 14:00 Beijing time on 24 Dec 2026, with pricing unchanged. This is a new model version, not a rename of the Hy4 Flash listing.",
+    "useThisIf": "you want Tencent's cheaper open-weight Hy model for office work, frontend drafts or everyday computer use, and you can use its apps, API or self-hosted weights.",
+    "alternatives": [
+      "hy4-flash",
+      "deepseek-v4-1-flash-1214",
+      "claude-haiku-5-5"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-25",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/hy4-1-flash.png"
+  },
+  {
+    "slug": "genrok",
+    "name": "Genrok",
+    "url": "https://genrok.ai",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "video"
+    ],
+    "pricing": "paid ($29/mo and up)",
+    "verdict": "AI ad maker for e-commerce teams, announced in a 24 Dec 2026 press release. You paste a product link or describe the product, and Genrok plans the angle, script, presenter, voice-over and visuals for creator-style videos and static ads, in 87 languages according to the site. The homepage says there is no free plan: Starter is $29 a month for 260 credits, with higher plans at $79, $199, $499 and $999, and extra usage at $15 per 100 credits. A static ad is listed at 5 to 6 credits and UGC video at 2.43 to 9.72 credits per second. Privacy and terms pages are live, with contact at support@genrok.ai. Useful for testing many ad angles from one product page, but every finished ad is paid usage.",
+    "useThisIf": "you sell online and want finished UGC-style video and static ads from a product page, and you are ready to pay a monthly plan.",
+    "alternatives": [
+      "heygen",
+      "jasper",
+      "copy-ai"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-25",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/genrok.png"
+  },
+  {
+    "slug": "hypedesk",
+    "name": "HypeDesk",
+    "url": "https://hypedesk.io/",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "agents"
+    ],
+    "pricing": "paid ($49 once for 12 months, launch price)",
+    "verdict": "A checked database of launch platforms, directories, newsletters, subreddits and awesome lists. An MCP connection lets Claude, Cursor or another assistant shortlist places, draft each submission within the form limits, and track what you approved. The homepage on 25 Dec 2026 said 1,345 places, checked daily, and that 235 of 1,166 launch platforms and directories are open to browse for free. Full access is paid once for 12 months: Pro launch price $49 (regular $99) and Agency $149 (regular $399), with a 14-day refund. Contact is a@hypedesk.io. It helps with launch paperwork; it does not post votes or reviews, and you still sign in and approve what goes out.",
+    "useThisIf": "you are launching a product and want a checked list of directories, with an AI assistant that drafts submissions only after you approve them.",
+    "alternatives": [
+      "rankspot",
+      "openseo",
+      "akii-seo-optimizer"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-25",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/hypedesk.png"
+  },
+  {
+    "slug": "llm-handover",
+    "name": "llm-handover",
+    "url": "https://www.volansaquilae.com/llm-handover/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "verdict": "Free Apache-2.0 Python command-line tool from Volans Aquilae for apps that hard-code model IDs. It scans a project for model names, checks them against bundled retirement dates with no API key, and can replay your own test prompts on the old model and the provider's named replacement to flag broken JSON, missing keys, dropped tool calls and other changes. Install with pip, pipx or uvx; version 0.1.0 is on PyPI. The local scan is free. Replay calls use your own provider keys and can cost money. The public demo is labelled illustrative. Contact is info@volansaquilae.com. Useful before a model retirement, not a chatbot.",
+    "useThisIf": "you maintain an LLM app or agent and need to find retiring model IDs, then test the replacement on your own prompts before you switch.",
+    "alternatives": [
+      "relai",
+      "claude-code",
+      "codex"
+    ],
+    "source": "submission",
+    "addedAt": "2026-12-25",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/llm-handover.png"
   }
 ]

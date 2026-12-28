@@ -1,0 +1,116 @@
+{
+ "week": "2026-w52",
+ "computedAt": "2026-12-24T01:32:26.002Z",
+ "rows": [
+  {
+   "slug": "suno",
+   "name": "Suno",
+   "score": 65,
+   "mentions7d": 23487,
+   "mentions24h": 3196,
+   "velocity": 0.94,
+   "label": "steady",
+   "verdict": "Make full songs with vocals and lyrics from a text prompt, in the browser or the iOS and Android apps. The newest model is v6 (fuller vocals, tighter arrangements), and beyond one-shot songs you can remix, split stems, sing with your own recorded voice and train custom models on your recordings; Premier adds Suno Studio, a browser DAW with MIDI and effects. Free gives 50 credits a day on the free models, but no song downloads, no commercial rights and no stem separation. Pro is $10/mo ($8 billed yearly) for 2,500 credits, 20 downloads a month and commercial use; Premier is $30/mo ($24 yearly) for 10,000 credits and 60 downloads. Subscription credits do not roll over. Read the commercial-use terms before releasing songs, and don't prompt for real artists' voices.",
+   "why": "23,487 X posts in 7 days (3196 in the last 24h, 0.94x velocity)."
+  },
+  {
+   "slug": "claude",
+   "name": "Claude",
+   "score": 64,
+   "mentions7d": 100731,
+   "mentions24h": 15255,
+   "velocity": 1.06,
+   "label": "steady",
+   "verdict": "Anthropic's general assistant at claude.ai, on the web and in official iOS, Android and desktop apps. Individual plans on Anthropic's pricing page (checked Nov 30, 2026) are Free at $0, Pro at $17/month with annual billing ($200 billed up front) or $20 if billed monthly, Max at $100/month, and Ultra at $200/month, plus tax. Free includes chat, web search, file creation, code execution, memory, Artifacts, Claude Design, Slides and Docs, with limited usage every 5 hours and every week, and access to Sonnet and Haiku (not Opus). Pro adds more usage, Claude Code, more Claude models including Opus, research, Projects, Claude in Chrome and Microsoft 365, Claude Data plus Sheets and Whiteboards (beta), the ability to hand off and schedule tasks, and Fable paid with usage credits. Max includes five times Pro usage every 5 hours and every week, Fable up to half the weekly limit, $100 a month in API credits, early access and priority at busy times. Ultra includes ten times Pro usage every week, $200 a month in API credits, and no 5-hour limit for verified accounts. Context windows are listed as up to 1M tokens, varying by model. Prices and plans can change. API and Enterprise pricing is separate.",
+   "why": "100,731 X posts in 7 days (15255 in the last 24h, 1.06x velocity)."
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT",
+   "score": 63,
+   "mentions7d": 295153,
+   "mentions24h": 41825,
+   "velocity": 0.98,
+   "label": "steady",
+   "verdict": "OpenAI's general assistant at chatgpt.com, on the web and in official apps. Individual plans are Free, Go, Plus and Pro. Go is a lower-cost paid plan with higher limits than Free for image generation, file uploads and data analysis, plus access to projects, tasks, custom GPTs and Library; OpenAI's help center (checked Nov 27, 2026) points to its pricing page for the current local price, and notes that ads are being tested with some Go users in select regions. Plus is $20/month and, on OpenAI's pricing page the same day, includes advanced reasoning with GPT-6.2, expanded messages and uploads, image creation, deep research, memory, Projects, scheduled tasks, custom GPTs and expanded Codex usage. Pro is sold as three monthly tiers — Pro 100 at $100, Pro 200 at $200 and Pro 500 at $500 — with Pro reasoning powered by GPT-6 Astra, a 400K GPT Reasoning context window (256K on Go and Plus), Dot (an always-on agent), and higher Codex and ChatGPT Work limits. Model availability changes; use the model picker on your account. API usage is billed separately.",
+   "why": "295,153 X posts in 7 days (41825 in the last 24h, 0.98x velocity)."
+  },
+  {
+   "slug": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "score": 63,
+   "mentions7d": 66971,
+   "mentions24h": 7408,
+   "velocity": 0.74,
+   "label": "steady",
+   "verdict": "OpenAI's new flagship model, released 11 Dec 2026 in ChatGPT, Codex and the API as gpt-6.3-astra, about three weeks after GPT-6.2 Astra. For the first time in the Astra line it understands audio and video directly, so it can pick up tone, background sounds and small movements that transcripts or still frames miss; in the Responses API a video_read tool lets it revisit parts of a recording. A new persistent mode in Codex and, in beta, the Responses API lets it work on one request for hours, up to 24 hours per turn in the API. OpenAI reports 67.3% on Terminal-Bench 4.1 and says Plus, Pro and Business users get 3x the GPT-6.3 Astra usage they had on 6.2. It is rolling out to Plus, Pro, Business, Edu and Enterprise users, not the free plan. API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 cached input and $40 per million output tokens. Benchmark figures are OpenAI's own.",
+   "why": "66,971 X posts in 7 days (7408 in the last 24h, 0.74x velocity)."
+  },
+  {
+   "slug": "grok",
+   "name": "Grok",
+   "score": 62,
+   "mentions7d": 348817,
+   "mentions24h": 58196,
+   "velocity": 1.19,
+   "label": "steady",
+   "verdict": "xAI's assistant at grok.com and in the iOS and Android apps, with a free tier and paid plans through The X Subscription. It can chat, search the live web and X, show its reasoning, generate images and short videos in the same thread (Imagine), talk by voice, read files and images, and, on higher plans, run several agents in parallel on harder questions. You sign in with an X or email account; history syncs across devices. Free is limited. Plus is $8/month ($80/year) and includes Grok Chat, Voice, Imagine and Build, plus Cursor and X Premium features, but not Grok Bot. Premium is $30/month ($300/year) with 4x the Plus usage pool, Grok Bot, the latest Grok models, faster replies, image and video generation, and cloud agents. Super is $100/month ($1,000/year) with 15x Plus usage, 1080p 15-second videos and priority access; Ultra is $200/month ($2,000/year) with 50x Plus usage. Usage is a shared weekly pool across Grok and Cursor; you can buy top-ups or wait for the refresh. Existing SuperGrok, Cursor and X Premium plans still work if you do not switch. It is no longer only an X-search chatbot, though live X integration is still a main difference from ChatGPT or Claude.",
+   "why": "348,817 X posts in 7 days (58196 in the last 24h, 1.19x velocity)."
+  },
+  {
+   "slug": "canva",
+   "name": "Canva",
+   "score": 62,
+   "mentions7d": 33402,
+   "mentions24h": 5311,
+   "velocity": 1.12,
+   "label": "steady",
+   "verdict": "Design tool for social graphics, decks, docs and short video, with Magic Studio AI features. On Nov 25, 2026 Canva launched Canva MCP, an official remote MCP server so assistants can create and edit Canva designs and export them (PDF, PNG, JPG, PPTX, MP4 and others). Current plan names and prices are on canva.com/pricing; the public pricing page could not be read in a plain browser on Nov 26, 2026, so dollar amounts are not listed here.",
+   "why": "33,402 X posts in 7 days (5311 in the last 24h, 1.12x velocity)."
+  },
+  {
+   "slug": "claude-code",
+   "name": "Claude Code",
+   "score": 61,
+   "mentions7d": 82168,
+   "mentions24h": 12614,
+   "velocity": 1.08,
+   "label": "steady",
+   "verdict": "Anthropic's coding agent: you hand it a bug fix, test, or longer migration, set its permissions, and steer it from a desktop app, the terminal, an IDE, Slack, or the web. The product page checked 3 Dec 2026 lists macOS, Linux and Windows, plus terminal, web, iOS, Android, GitHub, VS Code, JetBrains and Slack. Pricing checked that day on claude.com/pricing: Claude Code is included in all paid Claude plans and shares the same usage pool as Claude chat; it is not included on Free. Pro is $20/month, or $17/month when billed annually ($200 up front). Max is $100/month, with 5x Pro usage every 5 hours and every week and $100/month in API credits. Ultra is $200/month, with 10x Pro weekly usage, no 5-hour limit, and $200/month in API credits. Team standard seats are $20 per seat per month billed annually or $25 billed monthly; premium seats are $100 / $125. Enterprise is $20 per seat per month billed annually (20-seat minimum) plus usage at API rates. The previous URL www.anthropic.com/claude-code now redirects here.",
+   "why": "82,168 X posts in 7 days (12614 in the last 24h, 1.08x velocity)."
+  },
+  {
+   "slug": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "score": 61,
+   "mentions7d": 13904,
+   "mentions24h": 2437,
+   "velocity": 1.26,
+   "label": "steady",
+   "verdict": "Google's 18 Nov 2026 Gemini 4 model, aimed at fast end-to-end software engineering, knowledge work and science. API price is $3 in / $15 out per million tokens ($0.15 cached input) with a 1M-token context window. It is rolling out in the Gemini API and AI Studio on the paid tier, in Gemini for business, and to Google AI Pro and Ultra subscribers in Antigravity and the Gemini app — not described as a free-tier default. Google reports a 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level and #1 on that firm's Coding Agent Index; treat those as Google's claims. In Antigravity it can also orchestrate parallel Gemini 4 Hydrogen subagents.",
+   "why": "13,904 X posts in 7 days (2437 in the last 24h, 1.26x velocity)."
+  },
+  {
+   "slug": "kling-4-5-preview",
+   "name": "Kling 4.5 Preview",
+   "score": 61,
+   "mentions7d": 17355,
+   "mentions24h": 1783,
+   "velocity": 0.68,
+   "label": "steady",
+   "verdict": "Kling AI's preview of its next video model, released 14 Dec 2026 to subscribers on the Kling website and through MCP, with API access for select enterprise customers and developers. It generates up to 45 seconds of video in a single pass from text or an image, with lengths from 3 to 45 seconds and aspect ratios from 21:9 to 9:16. Kling highlights better motion and camera control, more nuanced character performances, and upgraded dialogue, music and sound effects in more than 18 languages. A new Draft Mode makes a lower-cost 480p draft so you can test an idea before rendering the final 1080p video. It is a preview ahead of the full Kling 4.5 release, and it is not in the mobile app yet. Access needs a paid Kling subscription; Kling has not published separate credit pricing for the preview. Through fal, 1080p is listed at $0.197 per second and 480p drafts at $0.049 per second.",
+   "why": "17,355 X posts in 7 days (1783 in the last 24h, 0.68x velocity)."
+  },
+  {
+   "slug": "capcut",
+   "name": "CapCut",
+   "score": 60,
+   "mentions7d": 33000,
+   "mentions24h": 4970,
+   "velocity": 1.05,
+   "label": "steady",
+   "verdict": "ByteDance's video editor for short-form clips, on phone, desktop and the web. The free plan covers basic editing and free templates, which is why most TikTok, Reels and Shorts creators start here. Paid plans add premium templates and effects, 1 TB of cloud storage and monthly AI credits for the AI features, including video generation with ByteDance's Seedance 2.5 and the cheaper Seedance 2.0 Mini, billed per second of video. CapCut's pricing page lists Pro at US$19.99 (1,200 AI credits a month) and Ultra at US$79 (8,645 credits), with extra credits for sale; it says these are reference prices and your final price depends on your account, region and platform. New users can try Pro free for 7 days without a card. Some templates and effects need Pro, so check before you build a whole edit around one.",
+   "why": "33,000 X posts in 7 days (4970 in the last 24h, 1.05x velocity)."
+  }
+ ]
+}

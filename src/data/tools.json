@@ -12999,5 +12999,151 @@
       "updatedAt": null
     },
     "logo": "/logos/llm-handover.png"
+  },
+  {
+    "slug": "ling-3-3-flash",
+    "name": "Ling-3.3-flash",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Ant Group's inclusionAI lab announced the open-source release of Ling-3.3-flash on 26 Dec 2026. The Hugging Face model card lists a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token, text, image and video input, and a 1M-token context. Weights are MIT licensed on Hugging Face and ModelScope. Ant Group's own figures put it at 41 on the Artificial Analysis Intelligence Index v5.1.1, up from 30 for Ling-3.2-flash, and say long-context code-generation throughput reached up to 2.75 times the previous Flash model; those scores are Ant Group's. The same press release lists API pricing of RMB 2.2 per million input tokens and RMB 8.8 per million output tokens, with cached input at RMB 0.22. The Hugging Face card was created on 24 Dec 2026, two days before the public announcement. This is a new model version, not a rename of an existing Ling listing.",
+    "useThisIf": "you want Ant Group's latest open-weight Flash model for agent, coding or multimodal work, and you can host a 560B MoE or pay the listed API rates.",
+    "alternatives": [
+      "hy4-1-flash",
+      "deepseek-v4-1-flash-1214",
+      "qwen4-35b-a3b"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-28",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/ling-3-3-flash.png"
+  },
+  {
+    "slug": "blood-browser",
+    "name": "Blood Browser",
+    "url": "https://bloodbrowser.context.dev",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "verdict": "MIT-licensed headless browser from Context.dev, written from scratch in the Blood language, with the GitHub repo created on 25 Dec 2026 and a Product Hunt listing on 27 Dec 2026 that ranked third that day. It is aimed at scraping and automation: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and an MCP server, with no Chromium inside. The project describes a 26 MB binary for Linux and Apple silicon Macs, and says Windows x64 needs AVX2. Context.dev's own benchmarks claim it is faster and lighter than headless Chromium on its test pages; those numbers are the project's. The same site says Blood is pre-alpha, the TLS code has not been audited, and pages that block automated browsers will block this one. Useful as a small automation browser, not as a daily Chrome replacement.",
+    "useThisIf": "you want a small open-source headless browser for scraping or agent automation, and you can accept a young engine that does not try to look exactly like Chrome.",
+    "alternatives": [
+      "agent-browser",
+      "scrapewise",
+      "moli"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-28",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/blood-browser.png"
+  },
+  {
+    "slug": "allstaff",
+    "name": "Allstaff",
+    "url": "https://allstaff.ai",
+    "affiliateUrl": null,
+    "category": "agents",
+    "useCases": [
+      "agents",
+      "productivity"
+    ],
+    "pricing": "paid (AED 330.53 per agent/mo)",
+    "verdict": "Workspace for hiring ready-made AI employees, such as an accountant, sales development rep or support specialist, then connecting tools and reviewing the work. RankSift listed the launch on 27 Dec 2026, and the official MCP registry published the Allstaff server the same day. The homepage says agents run on Anthropic's Claude, each workspace has its own database, and you choose whether routine work can run or must wait for approval. The pricing page lists AED 330.53 per agent per month, with 4,000 AI credits included and top-up packs if you need more. Privacy and terms pages are live; privacy was updated 27 Dec 2026 and lists contact as adnan@allstaff.ai. Useful if you want named role agents with an approval step, not a general chatbot.",
+    "useThisIf": "you want to hire a role-based AI employee for books, sales or support, and you are ready to pay a monthly price per agent.",
+    "alternatives": [
+      "crewai",
+      "manus",
+      "genspark"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-28",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/allstaff.png"
+  },
+  {
+    "slug": "askmycal",
+    "name": "AskMyCal",
+    "url": "https://askmycal.com",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "paid ($3.95/mo, 14-day free trial)",
+    "verdict": "Calendar connector that lets Claude, ChatGPT and other AI apps read and update an iCloud, Nextcloud, Fastmail or other CalDAV calendar. The official MCP registry published the server on 26 Dec 2026. The site says events are not stored, the calendar password is encrypted, and Google Calendar is still coming soon. ChatGPT support is listed for Business, Enterprise, Edu and Pro with limits, not ChatGPT Plus. New accounts get 14 days free with no card; after that Personal is $3.95 a month or $39 a year, and Plus is $7.95 a month or $59 a year. A founder offer of $29 for the first year of Plus is limited to the first 100 subscribers by 8 Jan 2027. Privacy, terms and support@askmycal.com are on the site.",
+    "useThisIf": "you keep your calendar in iCloud, Nextcloud or Fastmail and want Claude or another supported AI app to read and update it.",
+    "alternatives": [
+      "image-to-calendar",
+      "notion",
+      "claude"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-28",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/askmycal.png"
+  },
+  {
+    "slug": "happyshrimp-2",
+    "name": "HappyShrimp 2.0",
+    "url": "https://www.happyshrimp.ai/",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "fun"
+    ],
+    "pricing": "paid (API)",
+    "verdict": "Alibaba's HappyShrimp music model, version 2.0, listed on Alibaba Cloud Model Studio and the Qianwen AI platform on 25 Dec 2026. The official model page says it supports text-to-music, reference-to-music and music editing, with up to 3 reference clips, and generates 10 seconds to 10 minutes of 44.1 kHz MP3 and WAV. China reporting the same day said the 2.0 release also raised the single-generation length to 10 minutes and opened API access. Alibaba Cloud lists API pricing of CNY 0.2 per track without reference audio and CNY 0.4 with reference audio, billed per track regardless of length. The consumer site happyshrimp.ai is live and labelled Beta; a public pricing page on that site returned 404 when checked on 28 Dec 2026, so consumer plan prices are not listed here. Use other people's voices or songs only with permission.",
+    "useThisIf": "you want Alibaba's latest music model for songs or longer background tracks, and you can use the consumer site or the Alibaba Cloud API.",
+    "alternatives": [
+      "suno",
+      "fish-audio",
+      "elevenlabs"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-28",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/happyshrimp-2.png"
   }
 ]

@@ -1,9 +1,15 @@
 ---
 import Base from '../layouts/Base.astro'; import Shell from '../components/Shell.astro';
-import { crumbsLd } from '../lib/ld';
-const desc = 'What toolhype stores when you submit a tool, subscribe to Prompt Drop, or follow a listing link.';
+import { crumbsLd, faqLd } from '../lib/ld';
+const desc = 'What toolhype stores for tool submissions, Prompt Drop signup, listing clicks and page activity. Raw IP addresses are not stored.';
+const faq: [string, string][] = [
+  ['Does toolhype store my IP address?', 'No. Submissions, listing clicks and page activity keep a hash that changes each day, plus a country when the network provides one. The raw IP address is not stored.'],
+  ['Where do I enter my email for Prompt Drop?', 'Newsletter signup opens Substack. The address is entered on Substack, not stored by toolhype.'],
+  ['What does a listing visit record?', 'A visit goes through /go/ and then to the tool site. The redirect can log the tool, the destination, the page you came from, the referring host, a country, and a daily hash. Unknown /go/ paths are not redirected.'],
+  ['Does toolhype set cookies?', "toolhype's own scripts do not set cookies. Pages also load Cloudflare Web Analytics. Theme, upvotes and a few other preferences stay in the browser."],
+];
 ---
-<Base title="Privacy" description={desc} jsonld={[crumbsLd([['Home', '/'], ['Privacy', '/privacy']])]}>
+<Base title="Privacy" description={desc} jsonld={[crumbsLd([['Home', '/'], ['Privacy', '/privacy']]), faqLd(faq), { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Privacy', description: desc, url: 'https://toolhype.dev/privacy', isPartOf: { '@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev' } }]}>
 <Shell><article class="card prose">
   <h1>Privacy</h1>
   <p>toolhype is a public directory. This page describes what the site itself handles. It is not a legal compliance statement.</p>
@@ -18,5 +24,7 @@ const desc = 'What toolhype stores when you submit a tool, subscribe to Prompt D
   <p>Pages also load Cloudflare Web Analytics. toolhype's own scripts do not set cookies.</p>
   <h2>What stays in the browser</h2>
   <p>The site keeps a few preferences on your device: the light or dark theme, an upvote, whether you dismissed the Prompt Drop bar, and a short referral code for the visit. Those stay in the browser.</p>
+  <h2>FAQ</h2>
+  {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
   <p>Questions: <a href="https://x.com/amanbehumble">@amanbehumble</a>. See also <a href="/about">About</a> and <a href="/terms">Terms</a>.</p>
 </article></Shell></Base>

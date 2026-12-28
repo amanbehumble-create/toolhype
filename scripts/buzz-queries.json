@@ -78,7 +78,7 @@
   "instabox": "(url:instabox.sh OR \"instabox.sh\" OR @instabox OR (instabox (agent OR agents OR vm OR vms OR sandbox OR \"cloud machine\" OR npx OR claude OR codex))) -is:retweet",
   "manimgx": "(manimgx OR \"manim gx\" OR url:manimgx.academa.ai OR academa-labs/manimgx) -is:retweet",
   "voyager": "(url:voyager.so OR \"voyager.so\" OR (Voyager (\"creative work\" OR harness OR @anvisha OR moda))) -is:retweet -NASA -\"star trek\" -voyager1 -Voyager2",
-  "gakku": "(gakku OR \"gakku.ai\" OR url:gakku.ai OR (\"AI learning coach\" Raku)) -is:retweet",
+  "gakku": "(url:gakku.ai OR \"gakku.ai\" OR (gakku (\"learning coach\" OR \"AI learning\" OR Raku OR tutor))) -is:retweet",
   "higgsfield": "(higgsfield OR @higgsfield_ai OR url:higgsfield.ai) -is:retweet",
   "base44": "(base44 OR @base44 OR url:base44.com) -is:retweet",
   "kling-ai": "(\"kling ai\" OR klingai OR @Kling_ai OR url:klingai.com) -is:retweet",
@@ -305,7 +305,7 @@
   "spreadsheet-to-app": "(spreadsheettoapp OR url:spreadsheettoapp.ai OR \"spreadsheet to app\") -is:retweet",
   "reelsdk": "(reelsdk OR url:reelsdk.com OR \"bitgate/reelsdk-mcp\") -is:retweet",
   "queststudio": "(queststudio OR url:queststudio.io) -is:retweet",
-  "tiquo": "(tiquo OR url:tiquo.co) -is:retweet",
+  "tiquo": "(url:tiquo.co OR \"tiquo.co\" OR (tiquo (app OR tool OR AI OR launch))) -is:retweet",
   "aicertmock": "(aicertmock OR url:aicertmock.com OR \"ai cert mock\") -is:retweet",
   "myclaw": "(myclaw OR \"my claw 3\" OR url:myclaw.ai) -is:retweet",
   "airbot": "((airbot OR airbots) (airspeed OR whatsapp OR imessage OR crm OR \"chief of staff\") OR url:airbots.ai OR url:goairspeed.com/airbots) -is:retweet",
@@ -459,5 +459,10 @@
   "hy4-1-flash": "(\"hy4.1 flash\" OR \"hy4.1-flash\" OR \"hy 4.1 flash\" OR \"Hy4.1 flash\") -is:retweet",
   "genrok": "(genrok OR url:genrok.ai OR \"genrok.ai\" OR @genrok) -is:retweet",
   "hypedesk": "(hypedesk OR url:hypedesk.io OR \"hypedesk.io\" OR @hypedeskio) -is:retweet",
-  "llm-handover": "(\"llm-handover\" OR \"llm handover\" OR url:volansaquilae.com/llm-handover OR (volansaquilae (handover OR retirement))) -is:retweet"
+  "llm-handover": "(\"llm-handover\" OR \"llm handover\" OR url:volansaquilae.com/llm-handover OR (volansaquilae (handover OR retirement))) -is:retweet",
+  "ling-3-3-flash": "(\"ling-3.3-flash\" OR \"ling 3.3 flash\" OR \"Ling-3.3-flash\" OR url:huggingface.co/inclusionAI/Ling-3.3-flash) -is:retweet",
+  "blood-browser": "(\"blood browser\" OR \"blood-browser\" OR url:bloodbrowser.context.dev OR \"context-dot-dev/blood-browser\" OR @context_dot_dev blood) -is:retweet",
+  "allstaff": "(allstaff OR url:allstaff.ai OR \"allstaff.ai\" OR \"allstaff ai\") -is:retweet",
+  "askmycal": "(askmycal OR url:askmycal.com OR \"askmycal.com\" OR \"ask my cal\") -is:retweet",
+  "happyshrimp-2": "(\"happyshrimp 2.0\" OR \"happyshrimp-2.0\" OR \"happy shrimp 2.0\" OR happyshrimp OR url:happyshrimp.ai) -is:retweet"
 }

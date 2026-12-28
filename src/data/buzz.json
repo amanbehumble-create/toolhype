@@ -2848,7 +2848,7 @@
   },
   "gakku": {
    "status": "live",
-   "query": "(gakku OR \"gakku.ai\" OR url:gakku.ai OR (\"AI learning coach\" Raku)) -is:retweet",
+   "query": "(url:gakku.ai OR \"gakku.ai\" OR (gakku (\"learning coach\" OR \"AI learning\" OR Raku OR tutor))) -is:retweet",
    "mentions24h": 1,
    "mentions7d": 10,
    "priorDailyAvg": 1.5,
@@ -10777,7 +10777,7 @@
   },
   "tiquo": {
    "status": "pending",
-   "query": "(tiquo OR url:tiquo.co) -is:retweet"
+   "query": "(url:tiquo.co OR \"tiquo.co\" OR (tiquo (app OR tool OR AI OR launch))) -is:retweet"
   },
   "aicertmock": {
    "status": "pending",
@@ -16375,6 +16375,26 @@
   "llm-handover": {
    "status": "pending",
    "query": "(\"llm-handover\" OR \"llm handover\" OR url:volansaquilae.com/llm-handover OR (volansaquilae (handover OR retirement))) -is:retweet"
+  },
+  "ling-3-3-flash": {
+   "status": "pending",
+   "query": "(\"ling-3.3-flash\" OR \"ling 3.3 flash\" OR \"Ling-3.3-flash\" OR url:huggingface.co/inclusionAI/Ling-3.3-flash) -is:retweet"
+  },
+  "blood-browser": {
+   "status": "pending",
+   "query": "(\"blood browser\" OR \"blood-browser\" OR url:bloodbrowser.context.dev OR \"context-dot-dev/blood-browser\" OR @context_dot_dev blood) -is:retweet"
+  },
+  "allstaff": {
+   "status": "pending",
+   "query": "(allstaff OR url:allstaff.ai OR \"allstaff.ai\" OR \"allstaff ai\") -is:retweet"
+  },
+  "askmycal": {
+   "status": "pending",
+   "query": "(askmycal OR url:askmycal.com OR \"askmycal.com\" OR \"ask my cal\") -is:retweet"
+  },
+  "happyshrimp-2": {
+   "status": "pending",
+   "query": "(\"happyshrimp 2.0\" OR \"happyshrimp-2.0\" OR \"happy shrimp 2.0\" OR happyshrimp OR url:happyshrimp.ai) -is:retweet"
   }
  }
 }

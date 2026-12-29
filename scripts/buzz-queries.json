@@ -35,7 +35,7 @@
   "claude": "(\"claude ai\" OR \"claude.ai\" OR @claudeai OR (claude anthropic)) -is:retweet",
   "gemini": "(\"google gemini\" OR \"gemini app\" OR @GeminiApp OR url:gemini.google.com) -is:retweet",
   "grok": "(grok OR url:grok.com) -is:retweet -\"@grok is this true\" -is:reply",
-  "perplexity": "(perplexity OR @perplexity_ai OR url:perplexity.ai) -is:retweet",
+  "perplexity": "(\"perplexity ai\" OR \"perplexity.ai\" OR @perplexity_ai OR url:perplexity.ai OR (perplexity (search OR comet OR research OR answer OR chatbot OR browser OR assistant OR pro))) -is:retweet",
   "cursor": "(\"cursor ai\" OR @cursor_ai OR url:cursor.com OR \"cursor ide\" OR \"cursor agent\") -is:retweet",
   "github-copilot": "(\"github copilot\" OR @GitHubCopilot) -is:retweet",
   "windsurf": "((windsurf (ai OR ide OR code OR editor OR cognition OR devin)) OR @windsurf OR url:windsurf.com OR \"devin desktop\") -is:retweet",
@@ -295,7 +295,7 @@
   "granular": "(url:granular.build OR \"granular.build\" OR Granular.Build OR (Granular (workspace OR \"boss agent\" OR \"coding subscription\") (Claude OR Codex OR Gemini OR agent))) -is:retweet",
   "clam": "(url:useclam.ai OR useclam OR \"Clam AI\" OR (Clam (Gmail OR inbox OR MCP OR Shell) (agent OR agents))) -is:retweet",
   "claude-ship": "(\"Claude Ship\" OR ClaudeShip OR url:claude.com/product/claude-ship) -is:retweet",
-  "magi-2": "((MAGI-2 OR \"MAGI 2\" OR Magi-2) (Sand OR \"sand.ai\" OR Higgsfield OR video OR 480B)) OR url:sand.ai -is:retweet",
+  "magi-2": "((MAGI-2 OR \"MAGI 2\") (Sand OR \"sand.ai\" OR Higgsfield OR video OR 480B OR 482B)) -is:retweet",
   "antigravity": "(@antigravity OR url:antigravity.google OR \"google antigravity\" OR (antigravity (agy OR gemini OR cli OR ide OR mcp OR quota OR windsurf))) -is:retweet",
   "macswarm": "(macswarm OR url:macswarm.com) -is:retweet",
   "vertov": "(url:vertov.app OR \"vertov.app\" OR (vertov (screen OR recording OR loom OR mcp OR transcript))) -is:retweet",
@@ -462,7 +462,13 @@
   "llm-handover": "(\"llm-handover\" OR \"llm handover\" OR url:volansaquilae.com/llm-handover OR (volansaquilae (handover OR retirement))) -is:retweet",
   "ling-3-3-flash": "(\"ling-3.3-flash\" OR \"ling 3.3 flash\" OR \"Ling-3.3-flash\" OR url:huggingface.co/inclusionAI/Ling-3.3-flash) -is:retweet",
   "blood-browser": "(\"blood browser\" OR \"blood-browser\" OR url:bloodbrowser.context.dev OR \"context-dot-dev/blood-browser\" OR @context_dot_dev blood) -is:retweet",
-  "allstaff": "(allstaff OR url:allstaff.ai OR \"allstaff.ai\" OR \"allstaff ai\") -is:retweet",
+  "allstaff": "(url:allstaff.ai OR \"allstaff.ai\" OR \"allstaff ai\" OR (allstaff (\"AI employees\" OR \"AI employee\" OR \"AI agents\" OR \"AI agent\" OR \"AI workers\"))) -is:retweet",
   "askmycal": "(askmycal OR url:askmycal.com OR \"askmycal.com\" OR \"ask my cal\") -is:retweet",
-  "happyshrimp-2": "(\"happyshrimp 2.0\" OR \"happyshrimp-2.0\" OR \"happy shrimp 2.0\" OR happyshrimp OR url:happyshrimp.ai) -is:retweet"
+  "happyshrimp-2": "(\"happyshrimp 2.0\" OR \"happyshrimp-2.0\" OR \"happy shrimp 2.0\" OR happyshrimp OR url:happyshrimp.ai) -is:retweet",
+  "codex-ios-previews": "(\"Codex Cloud\" (iOS OR iPhone OR iPad OR SwiftUI OR Xcode)) -is:retweet",
+  "kimi-k3-2-flash": "(\"K3.2 Flash\" OR \"kimi-k3.2-flash\") -is:retweet",
+  "thysrael-horizon": "((\"Thysrael Horizon\") OR url:horizon1123.top OR (Horizon (\"news radar\" OR \"AI briefing\" OR \"daily briefing\" OR \"新闻雷达\" OR \"custom profiles\"))) -is:retweet",
+  "not-just-x": "(farrashaykar (\"not-just-x\" OR skill) OR (\"not-just-x\" (skill OR skills OR humanizer OR \"anti-slop\" OR \"antislop\"))) -is:retweet",
+  "tablextract": "tablextract -is:retweet",
+  "nobody-webgpu": "(\"EddizEge/nobody\" OR url:lab.edizegemercan.com/play/nobody OR url:lab.edizegemercan.com/posts/nobody OR (\"Nobody\" EddizEge) OR (\"A man who does not exist\" (WebGPU OR browser))) -is:retweet"
 }

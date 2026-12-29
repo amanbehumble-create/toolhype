@@ -381,5 +381,75 @@
         "https://bolt.new"
       ]
     ]
+  },
+  "heygen-vs-synthesia": {
+    "title": "HeyGen vs Synthesia (2026): pricing, free plans & which to pick",
+    "description": "HeyGen vs Synthesia (Dec 2026): both have free plans. Compare free limits, paid plans, avatars, languages and which AI video tool to choose.",
+    "checked": "Dec 29, 2026 HKT",
+    "bottomLine": "Pick HeyGen if you are a creator or marketer who wants a custom avatar of yourself, several generative video models in one place, or 4K exports on its higher plans. Pick Synthesia if you make training or internal business videos and want role-play sessions, interactive videos and surveys alongside avatar videos. Both have limited free plans with watermarked videos.",
+    "rows": [
+      [
+        "Main focus",
+        "Creators and marketers",
+        "Business video, including learning and development, training and sales enablement"
+      ],
+      [
+        "Free plan",
+        "$0: 3 watermarked videos a month, up to 1 minute each; 1 custom video avatar and 500+ ready-made presenters; 30+ languages",
+        "Basic, $0: 500 credits a month, 10 minutes of Studio video a month, 9 AI avatars; videos are watermarked and shared by link"
+      ],
+      [
+        "First paid plan",
+        "Creator: $29/month as displayed; 600 credits, 1080p export, no HeyGen branding, 175+ languages and dialects",
+        "Starter: £19/month, or £132 billed yearly, as displayed to a viewer in the UK; downloads, no watermark, 125+ AI avatars"
+      ],
+      [
+        "Higher individual plan",
+        "Pro: $49/month as displayed; 1,000 credits, 4K export, videos up to 30 minutes",
+        "Pro: £69/month, with temporary promotional discounts when checked; 5 personal avatars, interactive videos, 180+ AI avatars"
+      ],
+      [
+        "Training features",
+        "Avatar and generative video creation, with business integrations on the Business plan",
+        "Interactive role-play sessions and surveys; Basic, Starter and Pro include 10 role-play sessions a month"
+      ],
+      [
+        "Team plans",
+        "Business: $149/month plus $20 per additional seat; SAML/SSO and LMS integrations",
+        "Team and custom Enterprise plans; Enterprise lists unlimited videos"
+      ]
+    ],
+    "faq": [
+      [
+        "Are HeyGen and Synthesia free?",
+        "Both have a free plan. HeyGen Free allows 3 watermarked videos a month of up to 1 minute each. Synthesia Basic includes 500 credits a month and 10 minutes of Studio video a month, with watermarked videos shared by link."
+      ],
+      [
+        "Which is better for training videos, HeyGen or Synthesia?",
+        "Synthesia is geared toward business training: its plans include role-play sessions, and Pro adds interactive videos. HeyGen is aimed more at creators and marketers, although its Business plan supports LMS integrations."
+      ],
+      [
+        "Can I get videos without a watermark?",
+        "Yes, on paid plans. HeyGen Creator removes HeyGen branding and exports in 1080p. Synthesia Starter adds downloads and removes the Synthesia logo."
+      ]
+    ],
+    "sources": [
+      [
+        "HeyGen pricing",
+        "https://www.heygen.com/pricing"
+      ],
+      [
+        "HeyGen home page",
+        "https://www.heygen.com/"
+      ],
+      [
+        "Synthesia pricing",
+        "https://www.synthesia.io/pricing"
+      ],
+      [
+        "Synthesia home page",
+        "https://www.synthesia.io/"
+      ]
+    ]
   }
 }

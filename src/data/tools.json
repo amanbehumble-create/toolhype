@@ -1863,8 +1863,8 @@
       "video",
       "marketing"
     ],
-    "pricing": "paid",
-    "verdict": "Enterprise AI avatar videos for training and comms.",
+    "pricing": "freemium",
+    "verdict": "Enterprise AI avatar videos for training and comms. Its free Basic plan includes 500 credits and 10 minutes of Studio video a month, with watermarked videos; paid Starter and Pro plans add downloads and remove the watermark (checked on the official pricing page, 29 Dec 2026).",
     "useThisIf": "you produce corporate training videos.",
     "alternatives": [
       "heygen"
@@ -13145,5 +13145,178 @@
       "updatedAt": null
     },
     "logo": "/logos/happyshrimp-2.png"
+  },
+  {
+    "slug": "codex-ios-previews",
+    "name": "Codex Cloud iOS Previews",
+    "url": "https://learn.chatgpt.com/docs/cloud",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding"
+    ],
+    "pricing": "paid (ChatGPT Plus, Pro or Business)",
+    "source": "x",
+    "verdict": "OpenAI added live iPhone and iPad app previews to Codex Cloud on 28 Dec 2026 (UTC). You describe the app in Codex Cloud, on desktop or mobile, and try an interactive preview beside the chat without setting up Xcode first. The preview runs in a browser and supports a subset of SwiftUI; you still need a Mac with Xcode to build, sign and install the native app. Available to ChatGPT Plus, Pro and Business users with Codex Cloud access.",
+    "useThisIf": "you want to prototype and try an iPhone or iPad app idea directly from your iPhone or another device.",
+    "alternatives": [
+      "replit",
+      "lovable",
+      "codex"
+    ],
+    "addedAt": "2026-12-29",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/codex-ios-previews.png"
+  },
+  {
+    "slug": "kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "coding",
+      "agents"
+    ],
+    "pricing": "paid (API)",
+    "source": "x",
+    "verdict": "Moonshot AI's faster, lower-cost Kimi model. Moonshot announced API availability on 28 Dec 2026 (UTC); the model had already started rolling out in the Kimi apps before that. It has a 1M-token context window and accepts images and video. API pricing is $0.30 per million input tokens, $0.006 for cached input and $1.20 per million output tokens. Moonshot itself says K3.1 Pro is still stronger on more demanding tasks.",
+    "useThisIf": "you need a cheaper Kimi model for high-volume document processing, extraction or fast assistant and coding tasks.",
+    "alternatives": [
+      "kimi",
+      "deepseek-v4-1-flash-1214",
+      "gpt-6-2-sol"
+    ],
+    "addedAt": "2026-12-29",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/kimi-k3-2-flash.png"
+  },
+  {
+    "slug": "thysrael-horizon",
+    "name": "Horizon by Thysrael",
+    "url": "https://github.com/Thysrael/Horizon",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "source": "github",
+    "verdict": "An open-source (MIT) personal news radar that collects items from RSS, Hacker News, Reddit, Telegram, X, GitHub and other sources, then filters and deduplicates them into a daily AI-written briefing. It was trending on GitHub on 29 Dec 2026. Version 2.1.0, released 28 Dec 2026, added Bluesky and GitHub Trending sources, Arabic and French briefings, and WeCom delivery. You set it up yourself and connect an AI provider, which can have its own usage costs.",
+    "useThisIf": "you follow too many news sources and are willing to configure your own daily briefing.",
+    "alternatives": [
+      "perplexity",
+      "hackertube",
+      "notion"
+    ],
+    "addedAt": "2026-12-29",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/thysrael-horizon.png"
+  },
+  {
+    "slug": "not-just-x",
+    "name": "not-just-x",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "affiliateUrl": null,
+    "category": "marketing",
+    "useCases": [
+      "marketing",
+      "writing"
+    ],
+    "pricing": "open-source",
+    "source": "github",
+    "verdict": "An open-source (MIT) agent skill that finds and rewrites writing habits that sound machine-made, while aiming to preserve facts and voice. Its GitHub repository was created on 28 Dec 2026. It supports English, Indonesian and Mandarin Chinese and covers captions, product pages, documents, UI strings and code comments. The project is marked beta, so review the edited text yourself.",
+    "useThisIf": "you use an AI agent and want to remove stiff, repetitive AI phrasing from drafts.",
+    "alternatives": [
+      "jasper",
+      "claude",
+      "chatgpt"
+    ],
+    "addedAt": "2026-12-29",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/not-just-x.png"
+  },
+  {
+    "slug": "tablextract",
+    "name": "tablextract",
+    "url": "https://github.com/context-dot-dev/tablextract",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "productivity"
+    ],
+    "pricing": "open-source",
+    "source": "github",
+    "verdict": "An open-source (MIT) library that turns HTML tables and text-based PDF tables into JSON using a 39 KB model. Its GitHub repository was created on 27 Dec 2026 (UTC). It runs offline in Node.js and browsers without an API key, and includes a command-line tool. PDFs need a separate pdfjs-dist dependency and selectable text; scanned pages must go through OCR first.",
+    "useThisIf": "you are a JavaScript developer who needs to extract tables locally without sending documents to an API.",
+    "alternatives": [
+      "pdfeditor-ae",
+      "blood-browser",
+      "claude"
+    ],
+    "addedAt": "2026-12-29",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/tablextract.png"
+  },
+  {
+    "slug": "nobody-webgpu",
+    "name": "Nobody by Ediz Ege Mercan",
+    "url": "https://lab.edizegemercan.com/play/nobody/",
+    "affiliateUrl": null,
+    "category": "fun",
+    "useCases": [
+      "fun",
+      "design"
+    ],
+    "pricing": "open-source",
+    "source": "github",
+    "verdict": "An interactive browser artwork featuring a fictional man drawn live with TypeScript, WebGPU and Web Audio. Its open-source (MIT) GitHub repository was created on 27 Dec 2026 (UTC); the author based the face measurements on AI-generated portraits. You can pull his cheek, throw water, change the weather or move a slider to age him from 8 to 90. It is a creative demo rather than a productivity tool, and your browser needs WebGPU.",
+    "useThisIf": "you want to play with an interactive character demo or study a complete WebGPU project.",
+    "alternatives": [
+      "magicspeak",
+      "blood-browser"
+    ],
+    "addedAt": "2026-12-29",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/nobody-webgpu.png"
   }
 ]

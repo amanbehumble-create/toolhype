@@ -11,8 +11,18 @@ const all = getIssues();
 const older = all.find((x) => x.n === i.n - 1);
 const newer = all.find((x) => x.n === i.n + 1);
 const cats = [...new Set(i.prompts.map((p) => p.category))];
+// Use whole prompt titles in the meta description instead of cutting off mid-word.
+const metaLead = i.prompts.length + ' beginner-friendly AI prompts from X posts with 100+ likes, ready to copy';
+let issueDesc = metaLead + '.';
+{
+  const chosen: string[] = [];
+  for (const p of i.prompts.slice(0, 3)) {
+    const next = metaLead + ': ' + [...chosen, p.title].join(', ') + '.';
+    if (next.length <= 160) { chosen.push(p.title); issueDesc = next; }
+  }
+}
 ---
-<Base title={i.title} description={`${i.prompts.length} beginner-friendly AI prompts from X posts with 100+ likes, ready to copy: ${i.prompts.slice(0, 3).map((p) => p.title.toLowerCase()).join(', ')} and more.`.slice(0, 158)} ogType="article" jsonld={[issueLd(i, url)]}>
+<Base title={i.title} description={issueDesc} ogType="article" jsonld={[issueLd(i, url)]}>
 <Shell active="prompts"><article class="prose">
 <div class="muted" style="font:500 .75rem var(--mono)"><a href="/prompts">PROMPT DROP</a> · ISSUE #{i.n} · {i.date}</div>
 <h1>{i.title}</h1><p>{i.intro}</p>{i.rule && <p class="muted" style="font-size:.85rem"><b>Selection rule:</b> {i.rule}</p>}

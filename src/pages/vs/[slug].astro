@@ -9,9 +9,9 @@ const notes = (vsNotes as Record<string, Notes>)[p.slug];
 const s = (t: Tool) => t.buzz.score ?? null;
 const louder = s(a) != null && s(b) != null ? (s(a)! === s(b)! ? null : s(a)! > s(b)! ? a : b) : null;
 const shared = a.useCases.filter((c) => b.useCases.includes(c));
-const free = (t: Tool) => t.pricing !== 'paid' && !t.pricing.startsWith('paid');
+const free = (t: Tool) => t.pricing !== 'pricing not published' && t.pricing !== 'paid' && !t.pricing.startsWith('paid');
 const summary = `${a.name}: ${a.verdict} ${b.name}: ${b.verdict} Pick ${a.name} if ${a.useThisIf.replace(/\.$/, '')}; pick ${b.name} if ${b.useThisIf.replace(/\.$/, '')}.`;
-const buzzLine = louder ? `${louder.name} has more buzz on X right now (${s(louder)}/100 vs ${s(louder === a ? b : a)}/100 as of ${hkt(BUZZ_AT)}).` : `Both have similar X buzz (${s(a) ?? 'pending'} vs ${s(b) ?? 'pending'}).`;
+const buzzLine = s(a) == null || s(b) == null ? (s(a) == null && s(b) == null ? 'X Buzz Scores for both tools are still pending.' : 'The X Buzz Score for ' + (s(a) == null ? a.name : b.name) + ' is still pending.') : louder ? `${louder.name} has more buzz on X right now (${s(louder)}/100 vs ${s(louder === a ? b : a)}/100 as of ${hkt(BUZZ_AT)}).` : `Both have similar X buzz (${s(a) ?? 'pending'} vs ${s(b) ?? 'pending'}).`;
 const faq: [string, string][] = [
   [`What is the difference between ${a.name} and ${b.name}?`, summary],
   [`Is ${a.name} or ${b.name} free?`, `${a.name} is ${a.pricing}; ${b.name} is ${b.pricing}.` + (free(a) && free(b) ? ' Both can be started without paying.' : '')],
@@ -19,6 +19,10 @@ const faq: [string, string][] = [
   [`Should I use ${a.name} or ${b.name}?`, notes?.bottomLine ?? `Use ${a.name} if ${a.useThisIf} Use ${b.name} if ${b.useThisIf}`],
   ...(notes?.faq ?? []),
 ];
+// Default meta description: use only complete sentences that fit within 160 characters.
+const metaLead = a.name + ' vs ' + b.name + ' compared: ' + a.pricing + ' vs ' + b.pricing + ', use cases and live X buzz.';
+const metaDefault = [metaLead + ' ' + buzzLine, metaLead + ' See who should pick each tool.', metaLead, a.name + ' vs ' + b.name + ': compare pricing and use cases.'].find((d) => d.length <= 160)
+  ?? (a.name + ' vs ' + b.name + ': compare pricing and use cases.');
 const rows: [string, string, string][] = [
   ['Category', getCommunity(a.category)?.name ?? a.category, getCommunity(b.category)?.name ?? b.category],
   ['Pricing', a.pricing, b.pricing],
@@ -30,7 +34,7 @@ const rows: [string, string, string][] = [
   ['Website', a.url, b.url],
 ];
 ---
-<Base title={notes?.title ?? `${a.name} vs ${b.name}: pricing, use cases & buzz`} description={notes?.description ?? `${a.name} vs ${b.name} compared: ${a.pricing} vs ${b.pricing}, use cases and live X buzz. ${buzzLine}`} ogImage={`/og/vs-${p.slug}.png`} jsonld={[faqLd(faq), appLd(a), appLd(b), crumbsLd([['Home', '/'], ['Comparisons', '/vs'], [`${a.name} vs ${b.name}`, `/vs/${p.slug}`]])]}>
+<Base title={notes?.title ?? `${a.name} vs ${b.name}: pricing, use cases & buzz`} description={notes?.description && notes.description.length > 160 ? (notes.description.match(/^.{60,160}?[.!?](?=\s)/)?.[0] ?? metaDefault) : (notes?.description ?? metaDefault)} ogImage={`/og/vs-${p.slug}.png`} jsonld={[faqLd(faq), appLd(a), appLd(b), crumbsLd([['Home', '/'], ['Comparisons', '/vs'], [`${a.name} vs ${b.name}`, `/vs/${p.slug}`]])]}>
 <Shell active="vs"><article class="card prose">
   <h1>{a.name} vs {b.name}</h1><p class="muted">Updated {new Date(BUZZ_AT).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "Asia/Hong_Kong" })}</p>
   <p><b>Short answer:</b> {notes?.bottomLine ? <>{notes.bottomLine} </> : <>{summary} </>}{buzzLine}</p>

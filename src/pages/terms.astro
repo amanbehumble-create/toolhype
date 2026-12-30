@@ -1,12 +1,20 @@
 ---
 import Base from '../layouts/Base.astro'; import Shell from '../components/Shell.astro';
-import { crumbsLd } from '../lib/ld';
-const desc = 'How to use toolhype: a directory of AI tools, with submissions, Prompt Drop and links out to each tool.';
+import { crumbsLd, faqLd } from '../lib/ld';
+import { getTools } from '../lib/data';
+const n = getTools().length;
+const desc = `How toolhype listings, rankings, submissions and outbound links work. The directory currently lists ${n} AI tools.`;
+const faq: [string, string][] = [
+  ['Does a featured spot change a tool\'s rank?', 'No. Featured placements are labelled and do not change the Live X Buzz Score order.'],
+  ['Are prices on toolhype guaranteed?', 'No. Prices and features are editorial notes from public pages and can go out of date. Check the tool\'s own site before you rely on a plan or a price.'],
+  ['Does submitting a tool guarantee a listing?', 'No. A submission asks for a review. It does not promise a listing, a rank, or a feature.'],
+  ['Where do Visit links go?', 'Visit links leave toolhype through /go/ and open the tool\'s own website. toolhype does not run those products.'],
+];
 ---
-<Base title="Terms" description={desc} jsonld={[crumbsLd([['Home', '/'], ['Terms', '/terms']])]}>
+<Base title="Terms" description={desc} jsonld={[crumbsLd([['Home', '/'], ['Terms', '/terms']]), faqLd(faq), { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Terms', description: desc, url: 'https://toolhype.dev/terms', isPartOf: { '@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev' } }]}>
 <Shell><article class="card prose">
   <h1>Terms</h1>
-  <p>toolhype is a public directory of AI tools and software. These notes describe how the site works. They are not a contract and they do not claim that the site meets any particular law.</p>
+  <p>toolhype is a public directory of AI tools and software. These notes describe how the site works. They are not a contract and they do not claim that the site meets any particular law. The catalog currently lists {n} tools.</p>
   <h2>Listings</h2>
   <p>Verdicts, prices and scores are editorial notes from public pages and public posts on X. They can be incomplete or out of date. Check the tool's own site before you rely on a price, a plan or a feature. Rank order follows the <a href="/buzz">Live X Buzz Score</a> unless a page says otherwise. Featured placements are labelled and do not change that order.</p>
   <h2>Links</h2>
@@ -15,5 +23,7 @@ const desc = 'How to use toolhype: a directory of AI tools, with submissions, Pr
   <p>Sending a tool through <a href="/submit">the form</a> asks for a review. It does not promise a listing, a rank, or a feature. Don't submit a tool you don't have the right to describe.</p>
   <h2>Prompt Drop</h2>
   <p><a href="/prompts">Prompt Drop</a> is the newsletter. Subscribing happens on <a href="https://substack.com/@amanbehumble">Substack</a>.</p>
+  <h2>FAQ</h2>
+  {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
   <p>See <a href="/about">About</a> and <a href="/privacy">Privacy</a>. Questions: <a href="https://x.com/amanbehumble">@amanbehumble</a>.</p>
 </article></Shell></Base>

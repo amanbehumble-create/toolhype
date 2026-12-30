@@ -470,5 +470,10 @@
   "thysrael-horizon": "((\"Thysrael Horizon\") OR url:horizon1123.top OR (Horizon (\"news radar\" OR \"AI briefing\" OR \"daily briefing\" OR \"新闻雷达\" OR \"custom profiles\"))) -is:retweet",
   "not-just-x": "(farrashaykar (\"not-just-x\" OR skill) OR (\"not-just-x\" (skill OR skills OR humanizer OR \"anti-slop\" OR \"antislop\"))) -is:retweet",
   "tablextract": "tablextract -is:retweet",
-  "nobody-webgpu": "(\"EddizEge/nobody\" OR url:lab.edizegemercan.com/play/nobody OR url:lab.edizegemercan.com/posts/nobody OR (\"Nobody\" EddizEge) OR (\"A man who does not exist\" (WebGPU OR browser))) -is:retweet"
+  "nobody-webgpu": "(\"EddizEge/nobody\" OR url:lab.edizegemercan.com/play/nobody OR url:lab.edizegemercan.com/posts/nobody OR (\"Nobody\" EddizEge) OR (\"A man who does not exist\" (WebGPU OR browser))) -is:retweet",
+  "seedworld": "(\"SeedWorld\" OR \"seedworld\" OR url:seed.bytedance.com/seedworld OR url:seed.bytedance.com/en/seedworld OR (SeedWorld (ByteDance OR \"world model\" OR programmable))) -is:retweet",
+  "minicpm-o-5-5": "(\"MiniCPM-o 5.5\" OR \"MiniCPM-o-5.5\" OR \"MiniCPM-o-5_5\" OR \"minicpm o 5.5\" OR url:huggingface.co/openbmb/MiniCPM-o-5_5) -is:retweet",
+  "dt-ocr-1": "(\"DT-OCR-1.0\" OR \"DT-OCR\" OR \"dtocr\" OR url:huggingface.co/inclusionAI/DT-OCR-1.0 OR \"ant-research/DT-OCR\") -is:retweet",
+  "llada-3-live": "(\"LLaDA3.0-Live\" OR \"LLaDA 3.0 Live\" OR \"LLaDA3.0 Live\" OR url:huggingface.co/inclusionAI/LLaDA3.0-Live) -is:retweet",
+  "stint-browser": "(\"Stint Browser\" OR \"vdsd82/stint\" OR url:github.com/vdsd82/stint OR url:vdsd82.github.io/stint OR (stint (headless OR browser OR rust OR playwright OR crawler))) -is:retweet"
 }

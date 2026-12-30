@@ -13318,5 +13318,152 @@
       "updatedAt": null
     },
     "logo": "/logos/nobody-webgpu.png"
+  },
+  {
+    "slug": "seedworld",
+    "name": "SeedWorld",
+    "url": "https://seed.bytedance.com/en/seedworld",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "design"
+    ],
+    "pricing": "pricing not published",
+    "verdict": "ByteDance Seed launched SeedWorld on 29 Dec 2026 as a programmable world model that simulates interactive worlds with native sound and lets you steer camera paths, object motion and events. SeedWorld 1.0 Preview is open first to invited enterprise partners, with a waitlist for others, and public pricing is not listed. Benchmark claims on the launch page are ByteDance's own.",
+    "useThisIf": "you want a controllable world simulation for games, design or robot training, and you can join the preview waitlist.",
+    "alternatives": [
+      "world-labs-atlas",
+      "genie-4",
+      "magi-2"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-30",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/seedworld.png"
+  },
+  {
+    "slug": "minicpm-o-5-5",
+    "name": "MiniCPM-o 5.5",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "affiliateUrl": null,
+    "category": "chat",
+    "useCases": [
+      "chat",
+      "audio",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "OpenBMB's open-weight full-duplex omni model, with the Hugging Face repository created on 28 Dec 2026. It is a 35B mixture-of-experts model with about 3B active parameters that can watch live video and audio, speak, and call tools at the same time. Weights and code are Apache 2.0, with BF16, GGUF, GPTQ and AWQ builds. OpenBMB reports on-device runs on an M4 iPad after quantization, and its benchmark scores are the lab's own. A hosted playground is linked from the model card; hosted API prices were not listed there when checked on 30 Dec 2026.",
+    "useThisIf": "you want an open model that can listen, look and speak at once, and you can run the weights yourself or try the linked playground.",
+    "alternatives": [
+      "gemini-live-duplex-1",
+      "gpt-live-1-2",
+      "llada-3-live"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-30",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/minicpm-o-5-5.png"
+  },
+  {
+    "slug": "dt-ocr-1",
+    "name": "DT-OCR-1.0",
+    "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "coding"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Ant Digital Technologies' 0.8B document OCR model, with the Hugging Face repository created on 28 Dec 2026. It reads printed text, turns formulas into LaTeX and reconstructs tables. Full-page PDF parsing uses the companion GitHub pipeline with a separate layout model. The weights are Apache 2.0. The model card's OmniDocBench scores are Ant Digital's own, and OCR can still miss characters or reading order, so check important values against the source.",
+    "useThisIf": "you need to turn PDFs or page images into Markdown or JSON and can run a small open model yourself.",
+    "alternatives": [
+      "tablextract",
+      "pdf-translate",
+      "pdfeditor-ae"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-30",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/dt-ocr-1.png"
+  },
+  {
+    "slug": "llada-3-live",
+    "name": "LLaDA3.0-Live",
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio",
+      "chat",
+      "agents"
+    ],
+    "pricing": "open-weight",
+    "verdict": "Ant Group inclusionAI's open full-duplex speech model for Chinese and English, with the Hugging Face repository created on 28 Dec 2026. It can keep listening while it speaks, handle a brief interruption, and pass a spoken request to an external agent. The Thinker is a 7.9B mixture-of-experts model that activates about 1.3B parameters per token; the Talker streams 24 kHz audio. The model card lists Apache 2.0. Reported latency and benchmark scores are the authors' own. It can mishear names and numbers, so check tool actions before they run.",
+    "useThisIf": "you want an open voice model that can listen and talk at the same time, and you can host the Thinker and Talker yourself.",
+    "alternatives": [
+      "gemini-live-duplex-1",
+      "fish-audio",
+      "elevenlabs"
+    ],
+    "source": "launch",
+    "addedAt": "2026-12-30",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/llada-3-live.png"
+  },
+  {
+    "slug": "stint-browser",
+    "name": "Stint Browser",
+    "url": "https://github.com/vdsd82/stint",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "verdict": "An Apache 2.0 headless browser written in Rust, with the GitHub repository created on 28 Dec 2026 and a Product Hunt listing on 29 Dec 2026. It loads pages, runs JavaScript in V8, and returns text, HTML, Markdown, JSON or screenshots, with Playwright, Puppeteer, Selenium and MCP support and no Chromium inside. The project says it is young and covers only part of the web platform. Its speed table is the author's own loopback benchmark, not an independent test.",
+    "useThisIf": "you want a small open-source browser for scripts, crawlers or agents, and you can accept incomplete page support.",
+    "alternatives": [
+      "blood-browser",
+      "agent-browser",
+      "moli"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-30",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/stint-browser.png"
   }
 ]

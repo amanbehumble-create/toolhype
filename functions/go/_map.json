@@ -470,5 +470,10 @@
  "thysrael-horizon": "https://github.com/Thysrael/Horizon",
  "not-just-x": "https://github.com/farrashaykar/not-just-x",
  "tablextract": "https://github.com/context-dot-dev/tablextract",
- "nobody-webgpu": "https://lab.edizegemercan.com/play/nobody/"
+ "nobody-webgpu": "https://lab.edizegemercan.com/play/nobody/",
+ "seedworld": "https://seed.bytedance.com/en/seedworld",
+ "minicpm-o-5-5": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+ "dt-ocr-1": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+ "llada-3-live": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+ "stint-browser": "https://github.com/vdsd82/stint"
 }

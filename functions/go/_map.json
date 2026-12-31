@@ -475,5 +475,10 @@
  "minicpm-o-5-5": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
  "dt-ocr-1": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
  "llada-3-live": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
- "stint-browser": "https://github.com/vdsd82/stint"
+ "stint-browser": "https://github.com/vdsd82/stint",
+ "left-on-readme": "https://rajsb.github.io/left-on-readme/",
+ "workflou": "https://workflou.com",
+ "tesser": "https://tesser.sh",
+ "wet-pixels": "https://github.com/DeadInternetStudios/wet-pixels",
+ "bloodmotion": "https://bikinmotion.id/motion-engine"
 }

@@ -13465,5 +13465,151 @@
       "updatedAt": null
     },
     "logo": "/logos/stint-browser.png"
+  },
+  {
+    "slug": "left-on-readme",
+    "name": "Left on README",
+    "url": "https://rajsb.github.io/left-on-readme/",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "productivity"
+    ],
+    "pricing": "open-source",
+    "verdict": "A free, MIT-licensed local report launched on Product Hunt on 30 Dec 2026. It reads chats that Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI and Grok Build save on your computer, then shows reply times, questions you never answered, repeated prompts, token use and an estimated API-price bill. It runs on macOS or Linux with Node.js 22.15 or newer, uploads nothing, and needs no account. Windows is not supported yet. The author says it misses about one real question in four, and subscription users did not pay the API prices on the bill.",
+    "useThisIf": "you want a private look at how you work with coding agents and what those chats would cost at API prices, without sending the logs anywhere.",
+    "alternatives": [
+      "claude-code",
+      "codex",
+      "orca"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-31",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/left-on-readme.png"
+  },
+  {
+    "slug": "workflou",
+    "name": "workflou",
+    "url": "https://workflou.com",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "productivity"
+    ],
+    "pricing": "paid ($15/month)",
+    "verdict": "A code-reading app that launched on Product Hunt on 30 Dec 2026 and won Launch of the Day. It reads a connected repo and explains, in plain English, what happens when someone signs up or pays, what can stop that path, and which lines to send to a coding AI. Sample apps on the site can be opened without an account. Paid plans start at $15 a month for one person; a Mac self-hosted app is listed at $99 one-time. It describes the code it was given, so a stale or incomplete repo will produce a stale map.",
+    "useThisIf": "an AI wrote your app and you need a plain-English map of sign-up, payment or other flows before you ask the AI to change them.",
+    "alternatives": [
+      "claude-code",
+      "cursor",
+      "orca"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-31",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/workflou.png"
+  },
+  {
+    "slug": "tesser",
+    "name": "Tesser",
+    "url": "https://tesser.sh",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "freemium",
+    "verdict": "Disposable cloud Linux machines for coding agents and git worktrees, launched on Product Hunt on 30 Dec 2026. Each worktree can get its own VM for a dev server, tests or a build, while you keep editing on your laptop and ports forward to localhost. The free plan includes $5 of credit, no card, and up to 3 machines; paid plans start at $20 a month plus usage. Machines sleep when idle. Your files sync over SSH; the control plane stores machine ids, ports and states, not the repo itself.",
+    "useThisIf": "several coding agents on one laptop keep fighting over ports or CPU, and you want each worktree to run on its own cloud machine.",
+    "alternatives": [
+      "orca",
+      "claude-code",
+      "cursor"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-31",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/tesser.png"
+  },
+  {
+    "slug": "wet-pixels",
+    "name": "Wet Pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "coding",
+      "fun"
+    ],
+    "pricing": "open-source",
+    "verdict": "An MIT-licensed agent skill and Python toolkit for 2D pixel art, with the GitHub repository created on 30 Dec 2026. You point Claude Code or Codex at the repo, then use /pixel or $pixel to draw, animate and export sprite sheets. Drawing and export need Python 3.10+ and Pillow; lit captures also need Godot 4.8. The 0.2.0 release is an alpha, and some lighting and weather effects are marked experimental. It had about 1,960 GitHub stars within hours of the repo going public.",
+    "useThisIf": "you want a coding agent to help make consistent pixel-art sprites and sprite sheets, and you can work with an alpha toolkit.",
+    "alternatives": [
+      "spritefuse",
+      "forgesprite",
+      "spriteai"
+    ],
+    "source": "github",
+    "addedAt": "2026-12-31",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/wet-pixels.png"
+  },
+  {
+    "slug": "bloodmotion",
+    "name": "Bloodmotion",
+    "url": "https://bikinmotion.id/motion-engine",
+    "affiliateUrl": null,
+    "category": "video",
+    "useCases": [
+      "video",
+      "coding"
+    ],
+    "pricing": "open-source",
+    "verdict": "An Apache 2.0 HTML-to-video renderer, with the GitHub repository created on 26 Dec 2026 and a Product Hunt listing on 30 Dec 2026. It draws HTML, CSS, SVG, canvas, WebGL and GSAP pages to MP4, WebM, MOV or GIF without Chrome or Puppeteer, and is aimed at scripts and coding agents. The project lists gaps such as HDR, some CSS, and HTML drawn into a canvas. Speed tables on the site are the author's own machine tests, not an independent benchmark. ffmpeg is required.",
+    "useThisIf": "you want to turn HyperFrames-style HTML pages into video from the command line and can live with the engine's current drawing limits.",
+    "alternatives": [
+      "hyperframes",
+      "blood-browser",
+      "opusclip"
+    ],
+    "source": "producthunt",
+    "addedAt": "2026-12-31",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/bloodmotion.png"
   }
 ]

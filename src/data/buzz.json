@@ -16930,6 +16930,26 @@
   "stint-browser": {
    "status": "pending",
    "query": "(\"Stint Browser\" OR \"vdsd82/stint\" OR url:github.com/vdsd82/stint OR url:vdsd82.github.io/stint OR (stint (headless OR browser OR rust OR playwright OR crawler))) -is:retweet"
+  },
+  "left-on-readme": {
+   "status": "pending",
+   "query": "(\"left-on-readme\" OR \"Left on README\" OR url:rajsb.github.io/left-on-readme OR url:github.com/rajsb/left-on-readme OR \"rajsb/left-on-readme\") -is:retweet"
+  },
+  "workflou": {
+   "status": "pending",
+   "query": "(workflou OR url:workflou.com) -is:retweet"
+  },
+  "tesser": {
+   "status": "pending",
+   "query": "(\"tesser.sh\" OR url:tesser.sh OR (Tesser (worktree OR worktrees OR \"coding agent\" OR \"cloud machine\" OR \"disposable\" OR VM OR vms))) -is:retweet -OCR -tesseract"
+  },
+  "wet-pixels": {
+   "status": "pending",
+   "query": "(\"wet-pixels\" OR \"Wet Pixels\" OR \"wet pixels\" OR url:github.com/DeadInternetStudios/wet-pixels OR DeadInternetStudios) -is:retweet"
+  },
+  "bloodmotion": {
+   "status": "pending",
+   "query": "(bloodmotion OR \"blood motion\" OR url:bikinmotion.id/motion-engine OR url:github.com/bikinmotion/bloodmotion OR \"bikinmotion/bloodmotion\") -is:retweet"
   }
  }
 }

@@ -13611,5 +13611,121 @@
       "updatedAt": null
     },
     "logo": "/logos/bloodmotion.png"
+  },
+  {
+    "slug": "unsloth-creative-studio",
+    "name": "Unsloth Creative Studio",
+    "url": "https://unsloth.ai/docs/new/changelog",
+    "affiliateUrl": null,
+    "category": "design",
+    "useCases": [
+      "design",
+      "audio",
+      "video"
+    ],
+    "pricing": "open-source",
+    "verdict": "A free, open-source creative workspace inside Unsloth Desktop, announced in the Unsloth changelog on 30 Dec 2026 and listed on Product Hunt on 31 Dec 2026. It generates and edits images, turns a picture into a video with sound, copies a voice, writes songs and splits stems, all on your own Mac, Windows or Linux machine. Local models keep prompts and files on the device; a cloud model is used only if you choose one. The changelog says the studio is free and works offline. Voice copy asks you to use only voices you have permission to use. The main unsloth.ai pages sit behind a Cloudflare check from some networks; the changelog and GitHub repo are the public pages that loaded cleanly.",
+    "useThisIf": "you want local image, video and audio generation in one desktop app and can install Unsloth Desktop on Mac, Windows or Linux.",
+    "alternatives": [
+      "comfyui",
+      "suno",
+      "elevenlabs"
+    ],
+    "source": "producthunt",
+    "addedAt": "2027-01-01",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/unsloth-creative-studio.png"
+  },
+  {
+    "slug": "yapshelf",
+    "name": "YapShelf",
+    "url": "https://yapshelf.pranaybathini.com",
+    "affiliateUrl": null,
+    "category": "productivity",
+    "useCases": [
+      "productivity",
+      "chat"
+    ],
+    "pricing": "open-source",
+    "verdict": "A free, GPL-3.0 Chrome extension listed on Product Hunt on 30 Dec 2026. It saves chats from ChatGPT, Claude, Gemini, Grok, Perplexity, DeepSeek and Copilot on your own computer, groups related chats, and lets Claude, Cursor or another MCP client search that library. There is no account, no YapShelf server and no tracking. The privacy policy says the library stays in the browser and in a backup folder you choose, and that folder is not encrypted by default. Capture on Gemini, Grok, DeepSeek, Perplexity and Copilot covers only the messages the page has already loaded. The GitHub repo was created on 26 Dec 2026.",
+    "useThisIf": "your useful AI answers are scattered across several chat apps and you want a local library you can search later, including from another AI app.",
+    "alternatives": [
+      "claude-mem",
+      "notion",
+      "living-brain"
+    ],
+    "source": "producthunt",
+    "addedAt": "2027-01-01",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/yapshelf.png"
+  },
+  {
+    "slug": "anvil",
+    "name": "Anvil",
+    "url": "https://anvil-ide.vercel.app",
+    "affiliateUrl": null,
+    "category": "coding",
+    "useCases": [
+      "coding",
+      "agents"
+    ],
+    "pricing": "open-source",
+    "verdict": "A free, MIT-licensed desktop app listed on Product Hunt on 30 Dec 2026. You pick an open model and a dataset, watch the loss curve, then compare the trained model with the one you started from. Claude Code, Codex or another coding agent can start runs and read the metrics, within limits you set. It runs on Apple Silicon or Intel Macs and 64-bit Linux; Windows is not ready. Checkpoints stay on disk and there is no Anvil account. The maker says NVIDIA, SSH and rented-GPU paths have mostly been tested with simulated hardware, and the Mac build is not notarized. Contact is through GitHub issues and the security policy on sjanney/Anvil.",
+    "useThisIf": "you want to try a small local fine-tune and let a coding agent repeat the runs, without sending the training files to a hosted platform.",
+    "alternatives": [
+      "claude-code",
+      "codex",
+      "orca"
+    ],
+    "source": "producthunt",
+    "addedAt": "2027-01-01",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/anvil.png"
+  },
+  {
+    "slug": "stem-fission",
+    "name": "Stem Fission",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "affiliateUrl": null,
+    "category": "audio",
+    "useCases": [
+      "audio"
+    ],
+    "pricing": "open-source",
+    "verdict": "An MIT-licensed music source-separation model from Meta, listed on Product Hunt on 31 Dec 2026. The GitHub repo was created on 23 Dec 2026. It splits a song into vocals, drums, bass and other, and a separate model removes reverb from isolated vocals. v1-Large is the default; v1-Small is the smaller on-device model and needs about 4 GB of VRAM at bf16, while Large needs about 7 GB. Python 3.11 or later is required, and a GPU is strongly recommended. The repo says this is a research artifact and that feature work is not planned. Weights are on Hugging Face at facebook/stem-fission.",
+    "useThisIf": "you want to split a song into stems on your own machine and can run the Python tool with a GPU.",
+    "alternatives": [
+      "vocalremove",
+      "elevenlabs",
+      "suno"
+    ],
+    "source": "producthunt",
+    "addedAt": "2027-01-01",
+    "featured": false,
+    "buzz": {
+      "score": null,
+      "status": "pending",
+      "mentions7d": null,
+      "updatedAt": null
+    },
+    "logo": "/logos/stem-fission.png"
   }
 ]

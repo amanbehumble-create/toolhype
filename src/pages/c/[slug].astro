@@ -1,12 +1,25 @@
 ---
 import Base from '../../layouts/Base.astro'; import Shell from '../../components/Shell.astro'; import Feed from '../../components/Feed.astro';
-import { getCommunities, toolsIn, communityTitle, communityLink, toolCount, type Community } from '../../lib/data'; import { listLd } from '../../lib/ld';
+import { getCommunities, toolsIn, communityTitle, communityLink, toolCount, catLabel, type Community } from '../../lib/data'; import { listLd, faqLd, crumbsLd } from '../../lib/ld';
 export const getStaticPaths = () => getCommunities().map((c) => ({ params: { slug: c.slug }, props: { c } }));
 const { c } = Astro.props as { c: Community }; const tools = toolsIn(c.slug);
 const title = communityTitle(c);
+const label = catLabel(c.name);
+const n = tools.length;
+const top = tools.slice(0, 3);
+// Keep the meta description within 160 characters so search snippets are not cut off.
+const metaFor = (k: number) => `${title}: ${n} ${n === 1 ? 'tool' : 'tools'}${top.length ? `, including ${top.slice(0, k).map((t) => t.name).join(', ')}` : ''}. ${c.description}`;
+const description = [3, 2, 1].map(metaFor).find((d) => d.length <= 160) ?? `${title} ranked by live X buzz. ${toolCount(n)} listed on toolhype.`;
+const faq: [string, string][] = [
+  [`What is c/${c.slug}?`, `${c.description} This page lists the ${toolCount(n)} toolhype tracks for ${label}, in the same feed used across the directory.`],
+  [`Which ${label} tools are listed here?`, n ? `${top.map((t) => t.name).join(', ')}${n > 3 ? ` and ${n - 3} more` : ''}. Open a tool for its verdict, pricing note and X Buzz Score.` : 'No tools are listed in this community yet.'],
+  [`How is this different from the best ${label} list?`, `c/${c.slug} is the community feed. The ranked list at /best/${c.slug} orders the same tools by Live X Buzz Score and adds a comparison table.`],
+];
 ---
-<Base title={title} description={`${c.description} ${title} ranked by live X buzz.`} ogImage={`/og/c-${c.slug}.png`} jsonld={[listLd(title, tools)]}>
+<Base title={title} description={description} ogImage={`/og/c-${c.slug}.png`} jsonld={[listLd(title, tools), faqLd(faq), crumbsLd([['Home', '/'], [c.name, `/c/${c.slug}`]]), { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: `https://toolhype.dev/c/${c.slug}`, isPartOf: { '@type': 'WebSite', name: 'toolhype', url: 'https://toolhype.dev' } }]}>
 <Shell active={c.slug}>
   <div slot="about" class="card"><h3>About c/{c.slug}</h3><p class="muted">{c.description}</p><p class="muted"><b>{toolCount(tools.length)}</b></p><button class="btn" disabled title="Coming with sign-in">Join</button></div>
-  <h1>{title}</h1><p class="muted">{c.description} <a href={`/best/${c.slug}`}>See the ranked list of {communityLink(c)} →</a></p><Feed tools={tools}/>
+  <h1>{title}</h1><p class="muted">{c.description} <a href={`/best/${c.slug}`}>See the ranked list of {communityLink(c)} →</a></p>
+  <h2>FAQ</h2>{faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
+  <Feed tools={tools}/>
 </Shell></Base>

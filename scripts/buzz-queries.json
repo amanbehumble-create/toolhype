@@ -480,5 +480,9 @@
   "workflou": "(workflou OR url:workflou.com) -is:retweet",
   "tesser": "(\"tesser.sh\" OR url:tesser.sh OR (Tesser (worktree OR worktrees OR \"coding agent\" OR \"cloud machine\" OR \"disposable\" OR VM OR vms))) -is:retweet -OCR -tesseract",
   "wet-pixels": "(\"wet-pixels\" OR \"Wet Pixels\" OR \"wet pixels\" OR url:github.com/DeadInternetStudios/wet-pixels OR DeadInternetStudios) -is:retweet",
-  "bloodmotion": "(bloodmotion OR \"blood motion\" OR url:bikinmotion.id/motion-engine OR url:github.com/bikinmotion/bloodmotion OR \"bikinmotion/bloodmotion\") -is:retweet"
+  "bloodmotion": "(bloodmotion OR \"blood motion\" OR url:bikinmotion.id/motion-engine OR url:github.com/bikinmotion/bloodmotion OR \"bikinmotion/bloodmotion\") -is:retweet",
+  "unsloth-creative-studio": "(\"Unsloth Creative Studio\" OR \"Creative Studio\" Unsloth OR url:unsloth.ai/creative OR url:unsloth.ai/docs/new/changelog) -is:retweet",
+  "yapshelf": "(YapShelf OR \"yap shelf\" OR url:yapshelf.pranaybathini.com OR url:github.com/pranaybathini/yapshelf OR pranaybathini/yapshelf) -is:retweet",
+  "anvil": "((Anvil (\"fine-tune\" OR finetune OR \"open models\" OR LoRA OR sjanney OR \"coding agent\")) OR url:anvil-ide.vercel.app OR url:github.com/sjanney/Anvil OR \"sjanney/Anvil\") -is:retweet",
+  "stem-fission": "(\"Stem Fission\" OR \"stem-fission\" OR url:github.com/facebookresearch/stem-fission OR url:huggingface.co/facebook/stem-fission) -is:retweet"
 }

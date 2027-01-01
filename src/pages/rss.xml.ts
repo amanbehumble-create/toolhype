@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro'; import { getTools, byNew } from '../lib/data'; import { getIssues } from '../lib/prompts';
 const esc = (s: string) => s.replace(/[<>&"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' })[c]!);
 export const GET: APIRoute = ({ site }) => {
-  const items = [...getTools()].sort(byNew).slice(0, 30).map((t) => `<item><title>${esc(t.name)}</title><link>${new URL('/tools/' + t.slug, site)}</link><guid>${new URL('/tools/' + t.slug, site)}</guid><pubDate>${new Date(t.addedAt).toUTCString()}</pubDate><description>${esc(t.verdict)}</description></item>`).join('');
+  const items = [...getTools()].sort(byNew).slice(0, 30).map((t) => `<item><title>${esc(t.name)}</title><link>${new URL('/tools/' + t.slug, site)}</link><guid>${new URL('/tools/' + t.slug, site)}</guid><pubDate>${new Date(t.addedAt).toUTCString()}</pubDate><description>${esc(`${t.pricing}. ${t.verdict}`)}</description></item>`).join('');
   const pi = getIssues().map((i) => `<item><title>${esc(i.title)}</title><link>${new URL('/prompts/' + i.slug, site)}</link><guid>${new URL('/prompts/' + i.slug, site)}</guid><pubDate>${new Date(i.date).toUTCString()}</pubDate><description>${esc(i.intro)}</description></item>`).join('');
   const self = new URL('/rss.xml', site).href;
   const newest = [...getTools()].sort(byNew)[0];
